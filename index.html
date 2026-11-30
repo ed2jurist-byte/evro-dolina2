@@ -308,7 +308,7 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
     <h2>Документы по вашему участку</h2>
     <div class="note warn"><b>Подписание через Яндекс Форму.</b> Нажмите «Подписать через Яндекс Форму», заполните форму «Подтверждение подписания документов – ЕД2» (ФИО, участок, кадастр, № и дата документа, код подтверждения, файл PDF). Статус «Подписано» появится после подтверждения ООО «ЭК «ЕД-2».</div>
     <div class="note" id="docs_flow_note">📤 После отправки через Яндекс Форму статус документа автоматически меняется на <b>«Отправлено»</b> (ожидает подтверждения ООО «ЭК «ЕД-2»). Если статус не обновился — нажмите «Я отправил(а) форму» под документом.</div>
-    <div id="doc_list"></div>
+    <div id="doc_list"></div><div id="signing_confirmations_list" style="margin-top:16px"></div>
     <div id="doc_unauth_block" style="display:none; margin-top:14px; text-align:center;">
       <p style="font-size:.9rem; color:var(--muted); margin-bottom:10px;">Для просмотра документов по вашему участку пройдите регистрацию.</p>
       <a class="btn" href="https://forms.yandex.ru/u/6aff18eb28697b4ecb544905" target="_blank" rel="noopener" style="text-decoration:none">📄 Подписать через Яндекс Форму</a>
@@ -558,7 +558,7 @@ function clearProfile(){
 }
 
 /* ---------- данные от локального агента ---------- */
-var D={meta:{},company:{},lots:[],tasks:{},docs:{},news:[],debts:[],elec_meters:[],water_meters:[],appeals:[]};
+var D={meta:{},company:{},lots:[],tasks:{},docs:{},news:[],debts:[],elec_meters:[],water_meters:[],appeals:[],signing_confirmations:[]};
 var TARIFFS_DATA=null;
 
 function getJSON(name,fb){
@@ -605,6 +605,7 @@ function loadAll(){
     getJSON("engineer_meters",[]),
     getJSON("water_meters",[]),
     getJSON("appeals",[]),
+    getJSON("signing_confirmations",[]),
     loadTariffs()
   ]).then(function(r){
     D.meta=r[0]||{};
@@ -617,12 +618,14 @@ function loadAll(){
     D.elec_meters=r[7]||[];
     D.water_meters=r[8]||[];
     D.appeals=r[9]||[];
-    TARIFFS_DATA=r[10]||null;
+    D.signing_confirmations=r[10]||[];
+    TARIFFS_DATA=r[11]||null;
     if(!Array.isArray(D.news)) D.news = [];
     if(!Array.isArray(D.debts)) D.debts = [];
     if(!Array.isArray(D.elec_meters)) D.elec_meters = [];
     if(!Array.isArray(D.water_meters)) D.water_meters = [];
     if(!Array.isArray(D.appeals)) D.appeals = [];
+    if(!Array.isArray(D.signing_confirmations)) D.signing_confirmations = [];
     if(!Array.isArray(D.lots)) D.lots = [];
     renderAll();
   }).catch(function(err){
@@ -916,6 +919,33 @@ function renderDocs(){
       "<span style='color:#666;font-size:.8rem'>№ "+esc(d.id)+" от "+esc(d.date)+"</span>"+
       action+
       "</div>";}).join("");
+  renderSigningConfirmations();
+}
+function renderSigningConfirmations(){
+  var box=$("signing_confirmations_list");
+  if(!box) return;
+  var p=prof();
+  if(!p){ box.innerHTML=""; return; }
+  var list=(D.signing_confirmations||[]).filter(function(s){return s && s.lot && lotMatch(s.lot, p.lot);});
+  if(!list.length){ box.innerHTML=""; return; }
+  box.innerHTML="<h3 style='color:var(--gd);margin-bottom:8px'>📋 Подтверждения подписания документов (ответы ООО «ЭК «ЕД-2»)</h3>"+
+    list.slice().reverse().map(function(s){
+      var atts=Array.isArray(s.attachments)?s.attachments:[];
+      var filesHtml="<div style='margin-top:8px; padding:8px 10px; background:#f1f8e9; border:1px dashed #81c784; border-radius:6px; font-size:.83rem;'>";
+      if(atts.length){
+        filesHtml+="<div style='font-weight:600; color:var(--gd); margin-bottom:6px;'>📎 Подтверждающие файлы ("+atts.length+"):</div><div style='display:flex; flex-wrap:wrap; gap:6px;'>"+
+          atts.map(function(f){return "<a class='btn outline' style='margin:0; padding:6px 12px; font-size:.82rem; text-decoration:none; display:inline-block; background:#fff;' href='"+esc(f.url||"#")+"' download target='_blank' rel='noopener'>📥 "+esc(f.name||"Файл")+"</a>";}).join("")+"</div>";
+      } else {
+        filesHtml+="<span style='color:#555;'>📎 Подтверждающие файлы к ответу: пока не прикреплены.</span>";
+      }
+      filesHtml+="</div>";
+      var notesHtml=s.notes?"<div style='margin-top:8px; padding:8px; background:#fff3e0; border-radius:6px; font-size:.85rem;'><b>Ответ ООО «ЭК «ЕД-2»:</b> "+esc(s.notes).replace(/\n/g,"<br>")+filesHtml+"</div>":filesHtml;
+      return "<div class='item'><b>"+esc(s.short_desc||"Документ")+"</b>"+
+        (s.status==="answered"?"<span class='badge'>Ответ получен</span>":"<span class='badge amber'>На проверке</span>")+
+        "<br><span style='color:#666;font-size:.8rem'>№ "+esc(s.id)+" · "+esc(s.date)+"</span>"+
+        (s.full_desc?"<p style='margin-top:6px;font-size:.88rem'>"+esc(s.full_desc)+"</p>":"")+
+        notesHtml+"</div>";
+    }).join("");
 }
 
 /* ---------- новости ---------- */
