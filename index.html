@@ -848,17 +848,21 @@ function renderIssues(){
     if (!atts.length && a.attachment_url) {
       atts = [{name: a.attachment || "Файл-подтверждение", url: a.attachment_url}];
     }
-    var filesHtml = "";
+    var filesHtml = "<div style='margin-top:10px; padding:8px 10px; background:#f1f8e9; border:1px dashed #81c784; border-radius:6px; font-size:.83rem;'>";
     if (atts.length) {
-      filesHtml = "<div style='margin-top:8px; display:flex; flex-wrap:wrap; gap:6px;'>" +
+      filesHtml += "<div style='font-weight:600; color:var(--gd); margin-bottom:6px;'>📎 Подтверждающие файлы к ответу ООО «ЭК «ЕД-2» (" + atts.length + "):</div>" +
+        "<div style='display:flex; flex-wrap:wrap; gap:6px;'>" +
         atts.map(function(f){
           var fname = esc(f.name || "Скачать файл");
           var furl = esc(f.url || "#");
-          return "<a class='btn outline' style='margin:0; padding:6px 12px; font-size:.82rem; text-decoration:none; display:inline-block;' href='" + furl + "' download target='_blank' rel='noopener'>📎 " + fname + "</a>";
+          return "<a class='btn outline' style='margin:0; padding:6px 12px; font-size:.82rem; text-decoration:none; display:inline-block; background:#fff;' href='" + furl + "' download target='_blank' rel='noopener'>📥 " + fname + "</a>";
         }).join("") +
       "</div>";
+    } else {
+      filesHtml += "<span style='color:#555;'>📎 Подтверждающие файлы к ответу: пока не прикреплены.</span>";
     }
-    var notesHtml = a.notes ? "<div style='margin-top:8px; padding:8px; background:#fff3e0; border-radius:6px; font-size:.85rem;'><b>Ответ ООО «ЭК «ЕД-2»:</b> " + esc(a.notes).replace(/\n/g, "<br>") + filesHtml + "</div>" : (filesHtml ? "<div style='margin-top:8px; padding:8px; background:#f0f7f0; border-radius:6px; font-size:.85rem;'><b>Подтверждающие файлы:</b>" + filesHtml + "</div>" : "");
+    filesHtml += "</div>";
+    var notesHtml = a.notes ? "<div style='margin-top:8px; padding:8px; background:#fff3e0; border-radius:6px; font-size:.85rem;'><b>Ответ ООО «ЭК «ЕД-2»:</b> " + esc(a.notes).replace(/\n/g, "<br>") + filesHtml + "</div>" : filesHtml;
     return "<div class='item' style='margin-bottom:12px;'>" +
       "<div style='display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;'>" +
         "<b>" + esc(a.short_desc || "Обращение") + "</b>" +
