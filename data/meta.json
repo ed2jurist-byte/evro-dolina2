@@ -1,9 +1,9 @@
 {
- "generated_at": "08.12.2026 12:28",
+ "generated_at": "08.12.2026 20:58",
  "source_date": "15.10.2026",
  "debtors_file": "Должники.xlsx",
  "registry_file": "реестр_собственников_КП_ЕД2_09.11.26.xlsx",
- "lots_total": 526,
+ "lots_total": 525,
  "debt_lots": 0,
  "yellow_skipped": 0,
  "unmatched": 342,
