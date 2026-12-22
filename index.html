@@ -343,7 +343,7 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
     <div class="note">Все поля обязательны. Данные сверяются с реестром собственников по <b>публичным</b> сведениям (участок, кадастровый номер, адрес). ФИО, e-mail и телефон в открытый доступ не публикуются.</div>
     <div class="row">
       <div><label>Фамилия Имя Отчество (полностью) *</label><input id="r_fio" placeholder="Иванов Иван Иванович"></div>
-      <div><label>№ участка *</label><input id="r_lot" list="lots_list" placeholder="например, 115/1"><datalist id="lots_list"></datalist></div>
+      <div><label>№ участка *</label><input id="r_lot" list="lots_list" placeholder="например, 115/1"><datalist id="lots_list"></datalist><div id="r_lot_hint" style="font-size:12px;color:#1565c0;margin-top:4px;display:none;"></div></div>
     </div>
     <div class="row">
       <div><label>Кадастровый номер участка *</label><input id="r_cad" placeholder="77:22:0020229:1072"></div>
@@ -514,10 +514,14 @@ function pickByLot(obj,lot){
   Object.keys(obj||{}).forEach(function(k){ if(lotMatch(k,lot)) res=res.concat(obj[k]); });
   return res;
 }
+function findLotCards(lot){
+  var out=[];
+  (D.lots||[]).forEach(function(c){ if(c&&lotMatch(c.lot,lot)) out.push(c); });
+  return out;
+}
 function findLotCard(lot){
-  var res=null;
-  (D.lots||[]).forEach(function(c){ if(!res&&c&&lotMatch(c.lot,lot)) res=c; });
-  return res;
+  var list=findLotCards(lot);
+  return list.length?list[0]:null;
 }
 function normCad(s){return String(s||"").replace(/\s+/g,"");}
 function normAddr(s){return String(s||"").toLowerCase().replace(/[\s.,]/g,"");}
@@ -535,9 +539,12 @@ function applyLotAutofill(rawVal){
     if(addrEl.dataset.autofilled === "1"){ addrEl.value = ""; delete addrEl.dataset.autofilled; }
     return;
   }
-  var c = findLotCard(val);
-  if(c){
+  var hintEl = $("r_lot_hint");
+  var list = findLotCards(val);
+  if(list.length === 1){
+    var c = list[0];
     lotEl.style.borderColor = "#2e7d32";
+    if(hintEl){ hintEl.style.display = "none"; hintEl.innerHTML = ""; }
     if(c.cadastre){
       cadEl.value = c.cadastre;
       cadEl.dataset.autofilled = "1";
@@ -552,8 +559,18 @@ function applyLotAutofill(rawVal){
       addrEl.value = "";
       delete addrEl.dataset.autofilled;
     }
+  } else if(list.length > 1){
+    lotEl.style.borderColor = "#1565c0";
+    if(cadEl.dataset.autofilled === "1"){ cadEl.value = ""; delete cadEl.dataset.autofilled; }
+    if(addrEl.dataset.autofilled === "1"){ addrEl.value = ""; delete addrEl.dataset.autofilled; }
+    if(hintEl){
+      hintEl.style.display = "block";
+      hintEl.innerHTML = "Найдено несколько участков №" + esc(val) + " — укажите ваш кадастр или адрес: " +
+        list.map(function(x){ return esc((x.addr_short||"") + (x.cadastre?" ("+x.cadastre+")":"")); }).join(" | ");
+    }
   } else {
     lotEl.style.borderColor = "#c62828";
+    if(hintEl){ hintEl.style.display = "none"; hintEl.innerHTML = ""; }
     if(cadEl.dataset.autofilled === "1"){ cadEl.value = ""; delete cadEl.dataset.autofilled; }
     if(addrEl.dataset.autofilled === "1"){ addrEl.value = ""; delete addrEl.dataset.autofilled; }
   }
@@ -590,12 +607,24 @@ function saveProfile(){
   p.cad=normCad(p.cad);
   p.addr_full=(p.addr_base?p.addr_base+", ":"")+p.addr;
   if((D.lots||[]).length){
-    var card=findLotCard(p.lot);
-    if(!card) return show("reg_msg","err","Участок №"+p.lot+" не найден в реестре.");
-    if(card.cadastre&&normCad(card.cadastre)!==p.cad)
-      return show("reg_msg","err","Кадастровый номер не соответствует участку №"+card.lot+".");
-    if(card.addr_short&&normAddr(card.addr_short)!==normAddr(p.addr))
-      return show("reg_msg","err","Адрес участка не совпадает с реестром.");
+    var candidates=findLotCards(p.lot);
+    if(!candidates.length) return show("reg_msg","err","Участок №"+p.lot+" не найден в реестре.");
+    var card=null;
+    candidates.forEach(function(x){
+      var cadOk = !x.cadastre || normCad(x.cadastre)===p.cad;
+      var addrOk = !x.addr_short || normAddr(x.addr_short)===normAddr(p.addr);
+      if(!card && cadOk && addrOk) card=x;
+    });
+    if(!card){
+      var anyCad = candidates.some(function(x){ return x.cadastre && normCad(x.cadastre)===p.cad; });
+      if(candidates.length===1){
+        if(candidates[0].cadastre && normCad(candidates[0].cadastre)!==p.cad)
+          return show("reg_msg","err","Кадастровый номер не соответствует участку №"+candidates[0].lot+".");
+        return show("reg_msg","err","Адрес участка не совпадает с реестром.");
+      }
+      if(anyCad) return show("reg_msg","err","Адрес участка не совпадает с выбранным кадастровым номером.");
+      return show("reg_msg","err","Для участка №"+p.lot+" есть несколько записей — проверьте кадастровый номер и адрес.");
+    }
     p.id_status="Идентифицирован по реестру";
     p.lot=card.lot;
   }else{
