@@ -1,13 +1,13 @@
 {
- "generated_at": "23.12.2026 15:19",
+ "generated_at": "24.12.2026 15:41",
  "source_date": "16.12.2026",
  "debtors_file": "Должники.xlsx",
  "registry_file": "реестр_собственников_КП_ЕД2_09.11.26.xlsx",
- "lots_total": 541,
- "debt_lots": 376,
+ "lots_total": 542,
+ "debt_lots": 377,
  "yellow_skipped": 0,
- "unmatched": 11,
- "registry_issues": 19,
+ "unmatched": 10,
+ "registry_issues": 16,
  "poll_votes": 0,
  "cabinet_url": "https://ed2jurist-byte.github.io/evro-dolina2/"
 }
