@@ -347,7 +347,7 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
     </div>
     <div class="row">
       <div><label>Кадастровый номер участка *</label><input id="r_cad" placeholder="77:22:0020229:1072"></div>
-      <div><label>Контактный телефон *</label><input id="r_tel" placeholder="+7 (900) 000-00-00"></div>
+      <div><label>Контактный телефон *</label><input id="r_tel" placeholder="+79805678912"></div>
     </div>
     <label>Адрес участка — постоянная часть (заполняется автоматически)</label>
     <input id="r_addr_base" readonly>
@@ -566,6 +566,20 @@ async function sha256Email(mail){
   var digest = await crypto.subtle.digest("SHA-256", buf);
   return Array.from(new Uint8Array(digest)).map(function(b){ return b.toString(16).padStart(2, "0"); }).join("");
 }
+var PHONE_HASH_SALT = "ed2_phone_v1_2026";
+function normPhoneDigits(tel){
+  var d = String(tel || "").replace(/\D/g, "");
+  if(d.length === 11 && d.charAt(0) === "8") d = "7" + d.slice(1);
+  else if(d.length === 10) d = "7" + d;
+  return (d.length >= 10 && d.length <= 15) ? d : "";
+}
+async function sha256Phone(tel){
+  var norm = normPhoneDigits(tel);
+  if(!norm) return "";
+  var buf = new TextEncoder().encode(PHONE_HASH_SALT + ":" + norm);
+  var digest = await crypto.subtle.digest("SHA-256", buf);
+  return Array.from(new Uint8Array(digest)).map(function(b){ return b.toString(16).padStart(2, "0"); }).join("");
+}
 async function saveProfile(){
   var p={fio:$("r_fio").value.trim(),lot:$("r_lot").value.trim(),cad:$("r_cad").value.trim(),
          addr_base:$("r_addr_base").value.trim(),addr:$("r_addr").value.trim(),
@@ -612,10 +626,14 @@ async function saveProfile(){
       if(card.email_hashes.indexOf(inputHash) === -1){
         return show("reg_msg","err","Указанный e-mail не совпадает с данными реестра для участка №"+card.lot+". Если почта изменилась, обратитесь в ООО «ЭК «ЕД-2».");
       }
-      p.id_status="Идентифицирован по реестру";
-    }else{
-      p.id_status="Идентифицирован по реестру";
     }
+    if(Array.isArray(card.phone_hashes) && card.phone_hashes.length){
+      var phoneHash = await sha256Phone(p.tel);
+      if(!phoneHash || card.phone_hashes.indexOf(phoneHash) === -1){
+        return show("reg_msg","err","Указанный номер телефона не совпадает с данными реестра для участка №"+card.lot+". Укажите номер в формате +79805678912 или обратитесь в ООО «ЭК «ЕД-2».");
+      }
+    }
+    p.id_status="Идентифицирован по реестру";
     p.lot=card.lot;
   }else{
     p.id_status="Ожидает проверки ООО «ЭК «ЕД-2»";
@@ -727,7 +745,7 @@ function renderCompany(){
     "<p style='margin:6px 0'><b>Режим работы:</b> "+esc(c.hours||"Пн–Пт 09:00–18:00, обед 13:00–14:00")+"</p><div class='row'><div>"+ph+"</div><div>"+
     "• <b>Юротдел:</b> "+esc(c.email_jurist||"ed2.jurist@ya.ru")+"<br>"+
     "• <b>Бухгалтерия:</b> "+esc(c.email_buh||"ed2.buh@gmail.com")+"<br>"+
-    "• <b>Общий:</b> "+esc(c.email_direct||"ed2.info@ya.ru")+"<br>"+
+    "• <b>Общий:</b> "+esc(c.email_direct||"ed2.direct@gmail.com")+"<br>"+
     "• <b>Мессенджер MAX:</b> <a href='https://max.ru/join/7lv4MjtNdRfwkgHaLz2qJeQTWLH2syWpjs18zaFMCCM' target='_blank' style='color:var(--green); text-decoration:underline;'>Присоединиться к каналу</a></div></div>";
   $("requisites").innerHTML=
     "<b>Наименование:</b> "+esc(c.name||"ООО «ЭК «Европейская Долина-2»")+"<br>"+
