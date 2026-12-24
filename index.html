@@ -354,26 +354,6 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
     <label>Адрес участка — переулок/улица и дом *</label>
     <input id="r_addr" placeholder="пер. 1-й Моравский, 2/2">
     <label>Действующий e-mail *</label><input id="r_mail" type="email" placeholder="you@mail.ru">
-    <div class="row" style="margin-top:14px; align-items: start;">
-      <div>
-        <label>Есть ли у вас прямой договор с АО «Мосэнергосбыт»? *</label>
-        <select id="r_mosenergo" required>
-          <option value="">— не знаю / не заполнено —</option>
-          <option value="no">Нет, оплачиваю через ООО «ЭК «ЕД-2»</option>
-          <option value="yes">Да, есть прямой договор</option>
-        </select>
-      </div>
-      <div id="r_mosenergo_details" style="display:none; background:#e8f5e9; border:1px solid #a5d6a7; border-radius:8px; padding:12px;">
-        <div style="font-size:0.82rem; color:var(--gd); font-weight:600; margin-bottom:8px;">Укажите данные прямого договора</div>
-        <label>Номер договора *</label>
-        <input id="r_mosenergo_num" placeholder="например, 77-12345/2024">
-        <label style="margin-top:8px">Дата заключения *</label>
-        <input id="r_mosenergo_date" type="date">
-      </div>
-    </div>
-    <div class="note" style="margin-top:8px">
-      <b>Зачем это нужно:</b> собственники без прямого договора с Мосэнергосбыт получают показания общего счётчика от инженера ООО «ЭК «ЕД-2». После подтверждения наличия прямого договора в вашем личном кабинете появится возможность прикрепить скан и передавать показания напрямую в Мосэнергосбыт.
-    </div>
     <div class="chk">
       <label><input type="checkbox" id="r_c1"><span><b>Согласие на обработку персональных данных (152-ФЗ).</b> Даю согласие ООО «ЭК «Европейская Долина-2» (ИНН 7751167800, КПП 770501001; фактический адрес: 108825, г. Москва, вн. тер. г. муниципальный округ Краснопахорский, пер. 4-й Дунайский, 21 — КПП КП «Европейская долина 2») на обработку следующих данных: <b>фамилия, имя, отчество; номер земельного участка; кадастровый номер участка; адрес участка; действующий адрес электронной почты; номер телефона</b>, а также сведений о показаниях приборов учёта, заявках и пропусках. Цель — идентификация собственника, ведение расчётов, информирование о задолженности и услугах, рассмотрение обращений. Действия: сбор, запись, систематизация, накопление, хранение, уточнение, использование, передача (предоставление уполномоченным лицам ООО «ЭК «ЕД-2»), блокирование, удаление, уничтожение. Согласие действует до его отзыва путём направления письма на ed2.jurist@ya.ru либо нажатия кнопки «Очистить профиль».</span></label>
       <label><input type="checkbox" id="r_c2"><span><b>Политика обработки данных.</b> Ознакомлен с Политикой обработки персональных данных ООО «ЭК «ЕД-2». Кабинет использует локальное хранилище браузера (localStorage); сторонние счётчики, cookie и внешние сервисы не применяются, данные не передаются третьим лицам автоматически.</span></label>
@@ -403,7 +383,7 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
     <h2>🚀 С чего начать (шаг 1 — Регистрация)</h2>
     <div class="order-steps">
       <div class="order-step"><span class="num">1</span>Откройте вкладку <b>«Регистрация»</b> и введите ФИО полностью и номер участка (кадастр и адрес подставятся сами).</div>
-      <div class="order-step"><span class="num">2</span>Укажите телефон, e-mail и отметьте, есть ли прямой договор с <b>АО «Мосэнергосбыт»</b>.</div>
+      <div class="order-step"><span class="num">2</span>Укажите контактный телефон и действующий e-mail.</div>
       <div class="order-step"><span class="num">3</span>Поставьте <b>три галочки</b> согласия и нажмите <b>«Зарегистрироваться»</b>.</div>
     </div>
     <button class="btn" style="margin-top:14px" data-go="reg">Перейти к регистрации</button>
@@ -417,7 +397,7 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
     </div>
     <div class="item">
       <b>💧 Счётчики</b><br>
-      Передача показаний воды (до <b>25 числа</b> каждого месяца) по кнопке <b>«Открыть форму передачи показаний»</b>. Ниже видна история показаний воды и электроэнергии (для владельцев прямых договоров Мосэнергосбыт).
+      Передача показаний воды (до <b>25 числа</b> каждого месяца) по кнопке <b>«Открыть форму передачи показаний»</b>. Ниже видны актуальные показания воды и электроэнергии по вашему участку.
     </div>
     <div class="item">
       <b>🚗 Пропуска</b><br>
@@ -579,19 +559,21 @@ function applyLotAutofill(rawVal){
 /* ---------- профиль ---------- */
 function prof(){try{return JSON.parse(localStorage.getItem("ed2_profile"))||null;}catch(e){return null;}}
 function myLot(){var p=prof();return p?normLot(p.lot):"";}
-function saveProfile(){
+var EMAIL_HASH_SALT = "ed2_email_v1_2026";
+async function sha256Email(mail){
+  var norm = String(mail || "").trim().toLowerCase();
+  var buf = new TextEncoder().encode(EMAIL_HASH_SALT + ":" + norm);
+  var digest = await crypto.subtle.digest("SHA-256", buf);
+  return Array.from(new Uint8Array(digest)).map(function(b){ return b.toString(16).padStart(2, "0"); }).join("");
+}
+async function saveProfile(){
   var p={fio:$("r_fio").value.trim(),lot:$("r_lot").value.trim(),cad:$("r_cad").value.trim(),
          addr_base:$("r_addr_base").value.trim(),addr:$("r_addr").value.trim(),
          tel:$("r_tel").value.trim(),mail:$("r_mail").value.trim(),
-         mosenergo:$("r_mosenergo").value,
-         mosenergo_num:$("r_mosenergo_num").value.trim(),
-         mosenergo_date:$("r_mosenergo_date").value,
          c1:$("r_c1").checked,c2:$("r_c2").checked,c3:$("r_c3").checked,
          reg_date:new Date().toISOString()};
-  if(!p.fio||!p.lot||!p.cad||!p.addr||!p.tel||!p.mail||!p.mosenergo)
+  if(!p.fio||!p.lot||!p.cad||!p.addr||!p.tel||!p.mail)
     return show("reg_msg","err","Заполните все обязательные поля.");
-  if(p.mosenergo === "yes" && (!p.mosenergo_num || !p.mosenergo_date))
-    return show("reg_msg","err","Пожалуйста, укажите номер и дату договора с Мосэнергосбытом.");
   if(p.fio.split(/\s+/).length<2)
     return show("reg_msg","err","Укажите фамилию, имя и отчество полностью.");
   if(!/^\d{2}:\d{2}:\d{6,7}:\d+$/.test(normCad(p.cad)))
@@ -625,7 +607,15 @@ function saveProfile(){
       if(anyCad) return show("reg_msg","err","Адрес участка не совпадает с выбранным кадастровым номером.");
       return show("reg_msg","err","Для участка №"+p.lot+" есть несколько записей — проверьте кадастровый номер и адрес.");
     }
-    p.id_status="Идентифицирован по реестру";
+    if(Array.isArray(card.email_hashes) && card.email_hashes.length){
+      var inputHash = await sha256Email(p.mail);
+      if(card.email_hashes.indexOf(inputHash) === -1){
+        return show("reg_msg","err","Указанный e-mail не совпадает с данными реестра для участка №"+card.lot+". Если почта изменилась, обратитесь в ООО «ЭК «ЕД-2».");
+      }
+      p.id_status="Идентифицирован по реестру";
+    }else{
+      p.id_status="Идентифицирован по реестру";
+    }
     p.lot=card.lot;
   }else{
     p.id_status="Ожидает проверки ООО «ЭК «ЕД-2»";
@@ -640,13 +630,11 @@ function clearProfile(){
   localStorage.removeItem("ed2_meters");
   localStorage.removeItem("ed2_elec_meters");
   localStorage.removeItem(sk);
-  ["r_fio","r_lot","r_cad","r_addr","r_tel","r_mail","r_mosenergo_num","r_mosenergo_date"].forEach(function(i){$(i).value="";});
-  $("r_mosenergo").value="";
+  ["r_fio","r_lot","r_cad","r_addr","r_tel","r_mail"].forEach(function(i){$(i).value="";});
   $("r_lot").style.borderColor="";
   delete $("r_cad").dataset.autofilled;
   delete $("r_addr").dataset.autofilled;
   $("r_c1").checked=false;$("r_c2").checked=false;$("r_c3").checked=false;
-  $("r_mosenergo_details").style.display="none";
   show("reg_msg","ok","Профиль и согласие удалены из браузера.");
   renderAll();
 }
@@ -1169,24 +1157,10 @@ function renderAll(){
       if($("r_addr")) $("r_addr").value = p.addr || "";
       if($("r_addr_base")) $("r_addr_base").value = p.addr_base || "";
       if($("r_mail")) $("r_mail").value = p.mail || "";
-      $("r_mosenergo").value=p.mosenergo||"";
-      $("r_mosenergo_num").value=p.mosenergo_num||"";
-      $("r_mosenergo_date").value=p.mosenergo_date||"";
-      $("r_mosenergo_details").style.display=(p.mosenergo==="yes")?"block":"none";
       $("r_c1").checked=!!p.c1;$("r_c2").checked=!!p.c2;$("r_c3").checked=!!p.c3;
     } catch(e) { console.error("Ошибка формы:", e); }
   }
 }
-document.getElementById("r_mosenergo").addEventListener("change", function() {
-  var box = document.getElementById("r_mosenergo_details");
-  if (this.value === "yes") {
-    box.style.display = "block";
-  } else {
-    box.style.display = "none";
-    document.getElementById("r_mosenergo_num").value = "";
-    document.getElementById("r_mosenergo_date").value = "";
-  }
-});
 document.addEventListener("click",function(e){
   var t=e.target.closest("[data-tab],[data-go],[data-vote]");
   if(!t) return;

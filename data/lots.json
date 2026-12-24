@@ -5,7 +5,10 @@
   "addr_short": "пер. 4-й Двинский, 1",
   "addr_full": "пер. 4-й Двинский, 1",
   "area": "380",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "518dba27a28b17383abfdd2fc6301f3a5314304250d022fe86e6f4c9b68be399"
+  ]
  },
  {
   "lot": "2/1",
@@ -13,7 +16,10 @@
   "addr_short": "пер. 1-й Дунайский, 17/1",
   "addr_full": "пер. 1-й Дунайский, 17/1",
   "area": "565",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1d06cd654d4dd6a66e2d78177239a33fe43205e1ef63a8ef194dde8650ab316c"
+  ]
  },
  {
   "lot": "2/2",
@@ -21,7 +27,10 @@
   "addr_short": "пер. 1-й Дунайский, 17/2",
   "addr_full": "пер. 1-й Дунайский, 17/2",
   "area": "562",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a0c697c44e39d58c5c3f162aaa67113e45684c0c8caef617543fedf19375924b"
+  ]
  },
  {
   "lot": "2б",
@@ -29,7 +38,10 @@
   "addr_short": "пер. 4-й Двинский, 2Б",
   "addr_full": "пер. 4-й Двинский, 2Б",
   "area": "507",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "df7e11fb70730585dd5393305bfb46134e5b81ddd33001f31b5e5b19dac45bf9"
+  ]
  },
  {
   "lot": "3/1",
@@ -37,7 +49,10 @@
   "addr_short": "переулок 1-й Дунайский, 19/1",
   "addr_full": "переулок 1-й Дунайский, 19/1",
   "area": "549",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0a2ad630c33948e3552391c5f4976d7f106643060bb13a193002711205b59b49"
+  ]
  },
  {
   "lot": "3/2",
@@ -45,7 +60,10 @@
   "addr_short": "пер. 1-й Дунайский, 19/2",
   "addr_full": "пер. 1-й Дунайский, 19/2",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "41771dd289823acfe62595dfe5a7ba83691037af1da158072830b656f6f97def"
+  ]
  },
  {
   "lot": "4",
@@ -53,7 +71,10 @@
   "addr_short": "пер. 2-й Двинский",
   "addr_full": "пер. 2-й Двинский",
   "area": "507",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "02ba1722617926fed49f469477311806b8a8ff3a8862904749fedd10d1208141"
+  ]
  },
  {
   "lot": "4",
@@ -61,7 +82,10 @@
   "addr_short": "ул. Двинская",
   "addr_full": "ул. Двинская",
   "area": "679",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d1e4ed276dc680c22ae9a0d19ac56940a7971dbd719c074745977857ac02aced"
+  ]
  },
  {
   "lot": "4/1",
@@ -69,7 +93,10 @@
   "addr_short": "4/1",
   "addr_full": "4/1",
   "area": "531",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8e0814f6ab5fb66850e88b4551cf2fe4e8fe325218f83023a1e6cdeddfea57de"
+  ]
  },
  {
   "lot": "4/2",
@@ -77,7 +104,10 @@
   "addr_short": "пер. 1-й Дунайский, 4/2",
   "addr_full": "пер. 1-й Дунайский, 4/2",
   "area": "534",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "52234cfb0d1c81b60c836faee83bcd8cf4eb51ac872deaf5d22afcdbcd46a432"
+  ]
  },
  {
   "lot": "4/2",
@@ -85,7 +115,11 @@
   "addr_short": "пер. 1-й Дунайский, 21/2",
   "addr_full": "пер. 1-й Дунайский, 21/2",
   "area": "525",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "5bfa60283c7d36e45e2ee10173a88d5a17a785b239dc25b6dc44645c8abd2165",
+   "63d58ae0946801778a954b460ee5640899f929414df4ce9760d844c2cd0cadcc"
+  ]
  },
  {
   "lot": "5",
@@ -93,7 +127,10 @@
   "addr_short": "пер/ 2-й Двинский, 5",
   "addr_full": "пер/ 2-й Двинский, 5",
   "area": "393",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7eba486e8bf4cb5fc88a7bcbe7bbda5f3d33addb7143f144495517a22e5528bd"
+  ]
  },
  {
   "lot": "5/2",
@@ -101,7 +138,10 @@
   "addr_short": "пер. 4-й Двинский, 5/2",
   "addr_full": "пер. 4-й Двинский, 5/2",
   "area": "396",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5b10e221a2dbfbbb5cae369cf4b04451c59b529386e2e9750d067a9ab5e0b1b8"
+  ]
  },
  {
   "lot": "5/2",
@@ -109,7 +149,10 @@
   "addr_short": "пер. 1-й Дунайский, 23/2",
   "addr_full": "пер. 1-й Дунайский, 23/2",
   "area": "518",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "49790314a97fd21c8e998576708e47eaeb84e451dd57852792adf6b73d14eb0d"
+  ]
  },
  {
   "lot": "7/1",
@@ -117,7 +160,10 @@
   "addr_short": "пер. 1-й Дунайский, 27/1",
   "addr_full": "пер. 1-й Дунайский, 27/1",
   "area": "529",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "47a00bfd687dfa6174290e620b55ed8a65c7f20d028c5ae5e3888ebbe0bb5064"
+  ]
  },
  {
   "lot": "7/2",
@@ -125,7 +171,10 @@
   "addr_short": "пер. 1-й Дунайский, 27/2",
   "addr_full": "пер. 1-й Дунайский, 27/2",
   "area": "524",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1e9a94c7d6c210ffa776dca5dabe5f036039e9ec6c5df06954f5b68fa5e1c1d4"
+  ]
  },
  {
   "lot": "7э",
@@ -133,7 +182,10 @@
   "addr_short": "ул. Моравская, 8",
   "addr_full": "ул. Моравская, 8",
   "area": "775",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "228ef7dcd712dab22ad77aa4c2bbe6938da7b91088c29a208794f57c2b1d56c6"
+  ]
  },
  {
   "lot": "8/1",
@@ -141,7 +193,10 @@
   "addr_short": "пер. 3-й Дунайский, 28/2",
   "addr_full": "пер. 3-й Дунайский, 28/2",
   "area": "509",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e86ac31d802402ce8293d02401605bbe9aaf8edea135c64da7f34b6dd83a695f"
+  ]
  },
  {
   "lot": "8/1",
@@ -149,7 +204,10 @@
   "addr_short": "пер. 1-й Дунайский, 29/1",
   "addr_full": "пер. 1-й Дунайский, 29/1",
   "area": "532",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6c17d63fa294e8e0fde0fdebb2bdf60c5699cd30c0e20ddcdb650efd632ae9b5"
+  ]
  },
  {
   "lot": "8/2",
@@ -157,7 +215,10 @@
   "addr_short": "пер. 1-й Дунайский, 29/2",
   "addr_full": "пер. 1-й Дунайский, 29/2",
   "area": "187",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b2d74b611f29d1ba9239737d2f5c94c8d0be06d88f819855e496728752ae11d9"
+  ]
  },
  {
   "lot": "9/1",
@@ -165,7 +226,10 @@
   "addr_short": "пер. 1-й Дунайский, 31/1",
   "addr_full": "пер. 1-й Дунайский, 31/1",
   "area": "526",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "681979bbffbaadedaca3bdd62fe9796d45158fb84943b83d383a6b7d517fc412"
+  ]
  },
  {
   "lot": "9/1",
@@ -173,7 +237,10 @@
   "addr_short": "пер. 2-й Дунайский, 9/1",
   "addr_full": "пер. 2-й Дунайский, 9/1",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5d4f90fe8759c2301e4fc6ac8d3c71efa8ab97f2534f723fbd6b728fffcc03cb"
+  ]
  },
  {
   "lot": "9/2",
@@ -181,7 +248,11 @@
   "addr_short": "пер. 1-й Дунайский, 31/2",
   "addr_full": "пер. 1-й Дунайский, 31/2",
   "area": "526",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "8648d7fd142a83b9e74e16e00b1a0fb90f1ed7ee3fd80e625832ff1ab5fc9443",
+   "7e8a7a3a3ab7e05273702d5a383c40dd34611028f6f197deb98b641c15f80e9a"
+  ]
  },
  {
   "lot": "10/1",
@@ -189,7 +260,10 @@
   "addr_short": "пер. 1-й Дунайский, 33/1",
   "addr_full": "пер. 1-й Дунайский, 33/1",
   "area": "527",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ba029bca65886bbf2770374d569db0a086f07961de4cd047ac08755b4c7c8d93"
+  ]
  },
  {
   "lot": "10/2",
@@ -197,7 +271,10 @@
   "addr_short": "пер. 1-й Дунайский, 33/2",
   "addr_full": "пер. 1-й Дунайский, 33/2",
   "area": "526",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f60e5c197340aeb5dcf20c2f45db96e38b0a6eeb3f08d9725c7b8fd83123d2af"
+  ]
  },
  {
   "lot": "11",
@@ -205,7 +282,10 @@
   "addr_short": "пер. 3-й Двинский, 11",
   "addr_full": "пер. 3-й Двинский, 11",
   "area": "394",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "23941634285b236dad1d575e44702326723c396cee8df92570115b8d9b74a2ed"
+  ]
  },
  {
   "lot": "11/1",
@@ -213,7 +293,10 @@
   "addr_short": "пер. 1-й Дунайский, 35/1",
   "addr_full": "пер. 1-й Дунайский, 35/1",
   "area": "476",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1d3469c8855256a683447fd24555d344b7487f9efe7f40c0b21c462fd5214adf"
+  ]
  },
  {
   "lot": "11/2",
@@ -221,7 +304,10 @@
   "addr_short": "пер. 1-й Дунайский, 35/2",
   "addr_full": "пер. 1-й Дунайский, 35/2",
   "area": "476",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d6aa6abe98b49ac96e021c1e090aa53d487b39f2e86ee6873606fc03230eee9d"
+  ]
  },
  {
   "lot": "12/1",
@@ -229,7 +315,10 @@
   "addr_short": "пер. 1-й Дунайский, 37/1",
   "addr_full": "пер. 1-й Дунайский, 37/1",
   "area": "471",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e228cb6930bacc15826e8a1941e52d27c91e95c35d7ec47c8bce945373afb21f"
+  ]
  },
  {
   "lot": "12/2",
@@ -237,7 +326,10 @@
   "addr_short": "пер. 1-й Дунайский, 37/2",
   "addr_full": "пер. 1-й Дунайский, 37/2",
   "area": "479",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "74379b540ebbedc4d39a1227f891d6f5ae84466fd8c7fd1e5c4420e77ba414b8"
+  ]
  },
  {
   "lot": "13/1",
@@ -245,7 +337,10 @@
   "addr_short": "пер. 1-й Дунайский, 39/1",
   "addr_full": "пер. 1-й Дунайский, 39/1",
   "area": "463",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d902a3e37190aa57d4e7b50093bf2514bdb7eccd70df40325462fc111b45da10"
+  ]
  },
  {
   "lot": "13/2",
@@ -253,7 +348,10 @@
   "addr_short": "пер. 1-й Дунайский, 39/2",
   "addr_full": "пер. 1-й Дунайский, 39/2",
   "area": "483",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c2ae6fef5f1ead0fe15de11eb9cd9c3cf9dcf06a854c139ea294edb3e920c3ce"
+  ]
  },
  {
   "lot": "13б",
@@ -261,7 +359,11 @@
   "addr_short": "пер. 1-й Двинский, 13Б",
   "addr_full": "пер. 1-й Двинский, 13Б",
   "area": "489",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7e0271ce745e271cfda9cd70726b49320aefc1652f127d996ec6c8e7d8a76d27",
+   "7647a9afbfac4e6b8f692e2ec15ee59f370008064e36928b7b1a32c729f25e33"
+  ]
  },
  {
   "lot": "14",
@@ -269,7 +371,10 @@
   "addr_short": "пер. пер. 1-й Дунайский, 41",
   "addr_full": "пер. пер. 1-й Дунайский, 41",
   "area": "948",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "522700f5087b5bd2b94679ce3f7562d9976d5fcc99b493c0ee66046d24871f63"
+  ]
  },
  {
   "lot": "15",
@@ -277,7 +382,10 @@
   "addr_short": "пер. 2-й Двинский, 15",
   "addr_full": "пер. 2-й Двинский, 15",
   "area": "1 014",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ebd159edb23717a01d5937ef3e59596b040761f826a8a2396ed1fe7de20534fa"
+  ]
  },
  {
   "lot": "15/1",
@@ -285,7 +393,10 @@
   "addr_short": "ул. Моравская, 15/1",
   "addr_full": "ул. Моравская, 15/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5fd10ffd736b23db12485cc65ec49aaee0679ea391a5a59dd823cd70944b4126"
+  ]
  },
  {
   "lot": "17/1",
@@ -293,7 +404,10 @@
   "addr_short": "ул. Дунайская, 17/1",
   "addr_full": "ул. Дунайская, 17/1",
   "area": "548",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c5375a97817f65596ab74910350593fff7c4f9d96a4bd50f2b6ed0097226bcee"
+  ]
  },
  {
   "lot": "17/2",
@@ -301,7 +415,10 @@
   "addr_short": "ул. Дунайская, 17/2",
   "addr_full": "ул. Дунайская, 17/2",
   "area": "548",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c5375a97817f65596ab74910350593fff7c4f9d96a4bd50f2b6ed0097226bcee"
+  ]
  },
  {
   "lot": "18",
@@ -309,7 +426,10 @@
   "addr_short": "пер. 4-й Дунайский, 18",
   "addr_full": "пер. 4-й Дунайский, 18",
   "area": "660",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ef0221adb1acf7a6140db8484602be3316c5ff82fe08b8cefcf35f8e7ffc8ca4"
+  ]
  },
  {
   "lot": "18а",
@@ -317,7 +437,10 @@
   "addr_short": "пер. 4-й Дунайский, 18А",
   "addr_full": "пер. 4-й Дунайский, 18А",
   "area": "660",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "eea3c5d0a954db7364fc6fac373a890f5c06c89bda692c2221fab63552319d70"
+  ]
  },
  {
   "lot": "19",
@@ -325,7 +448,10 @@
   "addr_short": "пер. 1-й Дунайский, 51",
   "addr_full": "пер. 1-й Дунайский, 51",
   "area": "965",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "126f88a89f15f253bad2494f7593b7779f227fa0669c302d1f188d7ef9e33aad"
+  ]
  },
  {
   "lot": "19/2",
@@ -333,7 +459,10 @@
   "addr_short": "пер. 3-й Дунайский, 19/2",
   "addr_full": "пер. 3-й Дунайский, 19/2",
   "area": "471",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8003c2e6c848a9bb9e2ebac3fc845d6e2c1a677b6e76401073ab0d3d1560a4d4"
+  ]
  },
  {
   "lot": "21",
@@ -341,7 +470,10 @@
   "addr_short": "пер. 4-й Дунайский, 21",
   "addr_full": "пер. 4-й Дунайский, 21",
   "area": "522",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "13f20d58365e2e9dfb1d1abbf59547e128d4248156db31612ddf67419c887e2f"
+  ]
  },
  {
   "lot": "22",
@@ -349,7 +481,10 @@
   "addr_short": "пер. 1-й Дунайский, 6",
   "addr_full": "пер. 1-й Дунайский, 6",
   "area": "1 151",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0e2db55d3bcc30ecbacb99f2ede5f1e8399f504c12ea0daad2854d7579c6d23e"
+  ]
  },
  {
   "lot": "23/1",
@@ -357,7 +492,10 @@
   "addr_short": "пер. 1-й Дунайский, 8/2",
   "addr_full": "пер. 1-й Дунайский, 8/2",
   "area": "513",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3e452b2cbc241e9dd37077fc3c64030844c2c3cd88bcdf2928d57136c62eb821"
+  ]
  },
  {
   "lot": "23/1",
@@ -365,7 +503,10 @@
   "addr_short": "пер. 1-й Дунайский, 23/1",
   "addr_full": "пер. 1-й Дунайский, 23/1",
   "area": "519",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "39ffa3304262f0dafd4654b39068a675da30b4a2b51b636a64898a60c60af79b"
+  ]
  },
  {
   "lot": "23/2",
@@ -373,7 +514,10 @@
   "addr_short": "пер. 1-й Дунайский, 8/1",
   "addr_full": "пер. 1-й Дунайский, 8/1",
   "area": "511",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f89ae13c730f6cf21398b30a6abba8bb5b0c48cc562ec1d4f8d14e22c3abc200"
+  ]
  },
  {
   "lot": "24",
@@ -381,7 +525,10 @@
   "addr_short": "пер. 1-й Дунайский, 10",
   "addr_full": "пер. 1-й Дунайский, 10",
   "area": "1 056",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "be89b367df80a6cb4682d0051a0deab72b3a1fde4b885549bf9e9c21163eb4c4"
+  ]
  },
  {
   "lot": "24",
@@ -389,7 +536,10 @@
   "addr_short": "пер. 4-й Дунайский, 24",
   "addr_full": "пер. 4-й Дунайский, 24",
   "area": "350",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "761a36f7e1805557e0915297a928db32dabdc9dcf70e789b454ebaba10d51c69"
+  ]
  },
  {
   "lot": "25/1",
@@ -397,7 +547,10 @@
   "addr_short": "пер. 1-й Дунайский, 12/2",
   "addr_full": "пер. 1-й Дунайский, 12/2",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "29da403bdcd24fef824083bf7f678c069ed48e5d0ccebd183a9ee6dff115af6d"
+  ]
  },
  {
   "lot": "25/2",
@@ -405,7 +558,10 @@
   "addr_short": "пер.1-й Дунайский, 12/1",
   "addr_full": "пер.1-й Дунайский, 12/1",
   "area": "536",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "97097aee39cfc59b0d0263dd9c95fbaf3a4f22597937e70d8844548b9d25414d"
+  ]
  },
  {
   "lot": "26/1",
@@ -413,7 +569,10 @@
   "addr_short": "пер. 1-й Дунайский, 14/2",
   "addr_full": "пер. 1-й Дунайский, 14/2",
   "area": "529",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1d4ed1240dc95348bee1a7cdadb723aa4bf4040179aa168f2aec36c1b7cace70"
+  ]
  },
  {
   "lot": "26/2",
@@ -421,7 +580,10 @@
   "addr_short": "пер. 1-й Дунайский, 14",
   "addr_full": "пер. 1-й Дунайский, 14",
   "area": "527",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8e77260f6219687d3d3a1c55170bc9a8d39ec524f9e584195f116c06242e6e70"
+  ]
  },
  {
   "lot": "27/1",
@@ -429,7 +591,10 @@
   "addr_short": "пер. 1-й Дунайский, 16/2",
   "addr_full": "пер. 1-й Дунайский, 16/2",
   "area": "530",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8b2052fed59307ec25d3d68c998d25cb06eba7f57404a7cd47d86245d10c126d"
+  ]
  },
  {
   "lot": "27/2",
@@ -437,7 +602,10 @@
   "addr_short": "пер. 3-й Моравский, 7/2",
   "addr_full": "пер. 3-й Моравский, 7/2",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "4f06dff60376f2e9d656413969eac2e482d7da8a45720cd3c2b231b553821c93"
+  ]
  },
  {
   "lot": "28",
@@ -445,7 +613,10 @@
   "addr_short": "пер. 1-й Дунайский, 18/2",
   "addr_full": "пер. 1-й Дунайский, 18/2",
   "area": "528",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "97293d6bb0c2cb04db9559e9301c325fecdc62cc8890dc5f13372bda9494fb74"
+  ]
  },
  {
   "lot": "29/1",
@@ -453,7 +624,10 @@
   "addr_short": "пер. 1-й Дунайский, 20/2",
   "addr_full": "пер. 1-й Дунайский, 20/2",
   "area": "528",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5e990753103e767cec88648c022619ddb1afbbbaee952c3a016c0a1cae9ef6b3"
+  ]
  },
  {
   "lot": "29/2",
@@ -461,7 +635,10 @@
   "addr_short": "пер. 1-й Дунайский, 20/1",
   "addr_full": "пер. 1-й Дунайский, 20/1",
   "area": "528",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7535f94b048313d6e5772a58e710c396df04b17587f36f03cdca662090b8cc86"
+  ]
  },
  {
   "lot": "30/1",
@@ -469,7 +646,11 @@
   "addr_short": "пер. 1-й Дунайский, 22/2",
   "addr_full": "пер. 1-й Дунайский, 22/2",
   "area": "528",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0cbb86791b883e049ad3ab3c638b9c59159f4b0049bfa288bcb37643ecee420f",
+   "ce0f2e5797b9cdc4c84fd2a5c69505e9960dbc791bd8b3d93313b1e501cd71d1"
+  ]
  },
  {
   "lot": "30/2",
@@ -477,7 +658,11 @@
   "addr_short": "пер. 1-й Дунайский, 22/1",
   "addr_full": "пер. 1-й Дунайский, 22/1",
   "area": "528",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "f7bf58a807cb100d2def038b31a7bdade2ecd7b9fa48529fa6321a1da58b2c88",
+   "d34f5b4e1a26fe9c583be1844447c9fce48849afb71442ced128c5cf24cf39bc"
+  ]
  },
  {
   "lot": "31",
@@ -485,7 +670,10 @@
   "addr_short": "пер. 1-й Дунайский, 24",
   "addr_full": "пер. 1-й Дунайский, 24",
   "area": "973",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "4940b9851d9ac42eb2c1c65cfd8d8d420c7d69f1187d957bb0c36c1d3cbed30b"
+  ]
  },
  {
   "lot": "31",
@@ -493,7 +681,10 @@
   "addr_short": "ул. Двинская, 31",
   "addr_full": "ул. Двинская, 31",
   "area": "527",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "b50a360f9a26383c0f4c02ff40d7bf008237ecd551cc856c6df4bd71d823c5d9"
+  ]
  },
  {
   "lot": "32/1",
@@ -501,7 +692,10 @@
   "addr_short": "пер. 1-й Дунайский, 28/1",
   "addr_full": "пер. 1-й Дунайский, 28/1",
   "area": "324",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ff49d32b21dda6c5108405bc3aabe383264fb3ad0e929aa328219b92f20441c6"
+  ]
  },
  {
   "lot": "32/1",
@@ -509,7 +703,10 @@
   "addr_short": "пер. 3-й Дунайский, 32/1",
   "addr_full": "пер. 3-й Дунайский, 32/1",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9139a25a9e03f2bd1bb3c944320e85c6fa2bd117f02b974c35c1dbe1e3d8f984"
+  ]
  },
  {
   "lot": "32/2",
@@ -517,7 +714,10 @@
   "addr_short": "пер. 1-й Дунайский, 26/2",
   "addr_full": "пер. 1-й Дунайский, 26/2",
   "area": "324",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0f105b58c6e1a81ae90cac436430dd60c9cf7fcc01d81e1aedaaa8fb66b49afa"
+  ]
  },
  {
   "lot": "32/3",
@@ -525,7 +725,10 @@
   "addr_short": "пер. 1-й Дунайский, 26/1",
   "addr_full": "пер. 1-й Дунайский, 26/1",
   "area": "325",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0698ba55fe596665e19dab546d25cf12ea9cec4d1e48dc7715780bb8a4f4b944"
+  ]
  },
  {
   "lot": "33",
@@ -533,7 +736,11 @@
   "addr_short": "пер. 1-й Дунайский, 32/2",
   "addr_full": "пер. 1-й Дунайский, 32/2",
   "area": "325",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "54d33e3eae6341effeb7f5bfb3d7dc036a522d38787005417bc97e63533ad458",
+   "50165faf013d4e9958838cb99200b4cd13ae95fb026f3dcc312bee56790767d1"
+  ]
  },
  {
   "lot": "33/1",
@@ -541,7 +748,10 @@
   "addr_short": "пер. 1-й Дунайский, 32",
   "addr_full": "пер. 1-й Дунайский, 32",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5eb77f11227e99d440e9dc396d43a926eb03238377f377b61a23f1fa19be3fb2"
+  ]
  },
  {
   "lot": "33/3",
@@ -549,7 +759,10 @@
   "addr_short": "пер. 1-й Дунайский, 28/2",
   "addr_full": "пер. 1-й Дунайский, 28/2",
   "area": "323",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "da3ba85f623abae603bac8c6f2cbfd51a6898bb7f2630b694a15d06801526f82"
+  ]
  },
  {
   "lot": "34/1",
@@ -557,7 +770,10 @@
   "addr_short": "пер. 1-й Дунайский, 34/1",
   "addr_full": "пер. 1-й Дунайский, 34/1",
   "area": "323",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "ca51ec03a71ba410bba3a6bcdb0505f8e017feb1652aeb96223b1040a2463029"
+  ]
  },
  {
   "lot": "35/1",
@@ -565,7 +781,10 @@
   "addr_short": "пер. 1-й Дунайский, 36/1",
   "addr_full": "пер. 1-й Дунайский, 36/1",
   "area": "324",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "bd89cae044c6c309ff5e259a94e7a8aff65652e62dfc6c40e56426987b552d49"
+  ]
  },
  {
   "lot": "35/2",
@@ -573,7 +792,10 @@
   "addr_short": "пер. 1-й Дунайский, 36/2",
   "addr_full": "пер. 1-й Дунайский, 36/2",
   "area": "324",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "bd89cae044c6c309ff5e259a94e7a8aff65652e62dfc6c40e56426987b552d49"
+  ]
  },
  {
   "lot": "35/3",
@@ -581,7 +803,10 @@
   "addr_short": "пер. 1-й Дунайский, 34/2",
   "addr_full": "пер. 1-й Дунайский, 34/2",
   "area": "324",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3c19fcf9b2df238b921dd3cf3b03f30a274f5f5cd214aecd8272103904d69fbd"
+  ]
  },
  {
   "lot": "36/1",
@@ -589,7 +814,12 @@
   "addr_short": "пер. 1-й Дунайский, 40/2",
   "addr_full": "пер. 1-й Дунайский, 40/2",
   "area": "323",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "38f9b9678fe698196a74bf05b555eb78b4bba36cc3a9e4c8bb009ba78bedf7f3",
+   "dc8bc7cd42e61f8106471e79bf692914dea77b2861cc7da2aff8f35f3fcdf748",
+   "6189bd2113c80a5bcc193dfa04b518bf313a4ecad7f2c0334256a5d65f89038f"
+  ]
  },
  {
   "lot": "36/2",
@@ -597,7 +827,10 @@
   "addr_short": "пер. 1-й Дунайский, 38/1",
   "addr_full": "пер. 1-й Дунайский, 38/1",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7ed9f6998898d2e346f4f35602d8ae64cbc4594b67e877b2807893095975d498"
+  ]
  },
  {
   "lot": "36/2/3",
@@ -605,7 +838,10 @@
   "addr_short": "пер. 1-й Дунайский, 38",
   "addr_full": "пер. 1-й Дунайский, 38",
   "area": "650",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "be3d3f4b6ab64f4ef45bd4b9eff3ce36320d79f29dc4aa4940db6a59821ba1a0"
+  ]
  },
  {
   "lot": "36/3",
@@ -613,7 +849,10 @@
   "addr_short": "пер. 1-й Дунайский, 38/2",
   "addr_full": "пер. 1-й Дунайский, 38/2",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7ed9f6998898d2e346f4f35602d8ae64cbc4594b67e877b2807893095975d498"
+  ]
  },
  {
   "lot": "37/1",
@@ -621,7 +860,10 @@
   "addr_short": "пер. 1-й Дунайский, 42/1",
   "addr_full": "пер. 1-й Дунайский, 42/1",
   "area": "276",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "4b58802fd4f80a5c42e9cd548c1252ccb7d8343bff69dc42c7aed9620723c280"
+  ]
  },
  {
   "lot": "37/2",
@@ -629,7 +871,10 @@
   "addr_short": "пер. 1-й Дунайский, 42/2",
   "addr_full": "пер. 1-й Дунайский, 42/2",
   "area": "281",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2d6e7ddd662bbe26da808fa8026db6242d496aebf805e2e62fd3f8914792f769"
+  ]
  },
  {
   "lot": "37/3",
@@ -637,7 +882,10 @@
   "addr_short": "пер. 1-й Дунайский, 40/1",
   "addr_full": "пер. 1-й Дунайский, 40/1",
   "area": "281",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3a366aa8181dad20e93a6019b0571a12dbb9175fff46a0e532225e1bd4bf38db"
+  ]
  },
  {
   "lot": "37/38",
@@ -645,7 +893,10 @@
   "addr_short": "пер. 1-й Дунайский, 44/1",
   "addr_full": "пер. 1-й Дунайский, 44/1",
   "area": "276",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2f2af0777e338aa665f2c57aa578a76f6976a5e5444d14c1668ca0a3003924f1"
+  ]
  },
  {
   "lot": "38/1",
@@ -653,7 +904,10 @@
   "addr_short": "пер. 1-й Дунайский, 46/2",
   "addr_full": "пер. 1-й Дунайский, 46/2",
   "area": "278",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1e61e0d588a067ac2fcfafecd5c8c5388dfbaf35d865dc2f61011da4e117a955"
+  ]
  },
  {
   "lot": "38/2",
@@ -661,7 +915,10 @@
   "addr_short": "пер. 1-й Дунайский, 46/1",
   "addr_full": "пер. 1-й Дунайский, 46/1",
   "area": "277",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7639f64d286f16d30651722c312bca3df36e98c6f67d68b10408d063e0102547"
+  ]
  },
  {
   "lot": "39/1",
@@ -669,7 +926,10 @@
   "addr_short": "пер. 1-й Дунайский, 48/2",
   "addr_full": "пер. 1-й Дунайский, 48/2",
   "area": "479",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ec3522d93c190276189726975a1af89be9aadcc6d02eb61cec6b69061fb3a6df"
+  ]
  },
  {
   "lot": "39/2",
@@ -677,7 +937,10 @@
   "addr_short": "пер. 1-й Дунайский, 48/1",
   "addr_full": "пер. 1-й Дунайский, 48/1",
   "area": "479",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9b9a1eebe65efd1e4c0d147be66cb393cbcca8b1d1a7ec3b20b005609a48a96b"
+  ]
  },
  {
   "lot": "39/3",
@@ -685,7 +948,10 @@
   "addr_short": "пер. 4-й Дунайский, 22",
   "addr_full": "пер. 4-й Дунайский, 22",
   "area": "600",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "25294bcc2d56980e7769f12a5f0e05300a2370b72c31801a47f45c3cc346fe88"
+  ]
  },
  {
   "lot": "40/1",
@@ -693,7 +959,10 @@
   "addr_short": "пер. 2-й Дунайский, 1/1",
   "addr_full": "пер. 2-й Дунайский, 1/1",
   "area": "531",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "480616e1ee964e91e33e38df061cb8e0746849103393898fa742077a2b1992e8"
+  ]
  },
  {
   "lot": "40/2",
@@ -701,7 +970,10 @@
   "addr_short": "пер. 2-й Дунайский, 1/2",
   "addr_full": "пер. 2-й Дунайский, 1/2",
   "area": "530",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1b7331b2a6e419ca80a09c908b8d06f8f1d54f72a7b4206355c9958b436f9e3e"
+  ]
  },
  {
   "lot": "41/1",
@@ -709,7 +981,12 @@
   "addr_short": "пер. 2-й Дунайский, 3/1",
   "addr_full": "пер. 2-й Дунайский, 3/1",
   "area": "472",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "dd7788d0600309d9b17dfb5b32c899000c4928ad37f3d1c7d08ee30434a3f173",
+   "38b9ac524657a20dafa59621d96543f68723acdbe34244dbf1cb56119af7d8f3",
+   "08ba854cdfc075698a83610527874b3f29694023e748590912884b0fcd6f0a58"
+  ]
  },
  {
   "lot": "41/2",
@@ -717,7 +994,11 @@
   "addr_short": "пер. 2-й Дунайский, 3/2",
   "addr_full": "пер. 2-й Дунайский, 3/2",
   "area": "472",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "10b0b67f47494455c2daeb09e71b1d9e0ae90235f484934bf33be2fd8b3c54d7",
+   "d5ad63f90089c9dfbdf61ae1e4dee84242ca2e7ea3c8f286f090d38f4c418adc"
+  ]
  },
  {
   "lot": "42/1",
@@ -725,7 +1006,10 @@
   "addr_short": "пер. 2-й Дунайский, 5/1",
   "addr_full": "пер. 2-й Дунайский, 5/1",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "363dc4a67da2de3f82a797c55ad08cf17f1157611bd85b168cb4cc7458e4fea2"
+  ]
  },
  {
   "lot": "42/2",
@@ -733,7 +1017,10 @@
   "addr_short": "пер. 2-й Дунайский, 5/2",
   "addr_full": "пер. 2-й Дунайский, 5/2",
   "area": "487",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "1d704a756058e9604cd374d033d80627e50977754c0ad1904dd22caed1a4b5f8"
+  ]
  },
  {
   "lot": "43/1",
@@ -741,7 +1028,10 @@
   "addr_short": "пер. 2-й Дунайский, 7/1",
   "addr_full": "пер. 2-й Дунайский, 7/1",
   "area": "495",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7765d7009c7cdc7ec3739bb1792411c7cfb95a79fb523e83e7fa9e36090ac017"
+  ]
  },
  {
   "lot": "43/2",
@@ -749,7 +1039,10 @@
   "addr_short": "пер. 2-й Дунайский, 7/2",
   "addr_full": "пер. 2-й Дунайский, 7/2",
   "area": "479",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1d795fab0967ed19cc24a3b7bf9b3fd93754efd3e7b1cc9f38368d71301b5078"
+  ]
  },
  {
   "lot": "44/2",
@@ -757,7 +1050,10 @@
   "addr_short": "пер. 2-й Дунайский, 9/2",
   "addr_full": "пер. 2-й Дунайский, 9/2",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "baaa008f9f40e0e64e5d9c4947879ea16b5147c765fe6383601c9ee89ce7940a"
+  ]
  },
  {
   "lot": "45/1",
@@ -765,7 +1061,10 @@
   "addr_short": "пер. 2-й Дунайский, 11/1",
   "addr_full": "пер. 2-й Дунайский, 11/1",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7e82dcc7282889a959546b33da19c672c6cc472a145647cd9ed06c0e5fb76192"
+  ]
  },
  {
   "lot": "45/2",
@@ -773,7 +1072,10 @@
   "addr_short": "пер. 2-й Дунайский, 11/2",
   "addr_full": "пер. 2-й Дунайский, 11/2",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "22a4bf8c965ac1563616283ff2aeb4fad9f1d16df0bb565faeae91eb18ad3712"
+  ]
  },
  {
   "lot": "46/1",
@@ -781,7 +1083,10 @@
   "addr_short": "пер. 2-й Дунайский, 13/1",
   "addr_full": "пер. 2-й Дунайский, 13/1",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0e51e040e13ddaa85a54310a3c43b96c55ff36192a2eea0f8c21b673537a7b7b"
+  ]
  },
  {
   "lot": "46/2",
@@ -789,7 +1094,10 @@
   "addr_short": "пер. 2-й Дунайский, 13/2",
   "addr_full": "пер. 2-й Дунайский, 13/2",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6b8843533ac04a84df7b3532405e49567fda3fe0a739ff5baaa5c53f2d37eb14"
+  ]
  },
  {
   "lot": "47/1",
@@ -797,7 +1105,10 @@
   "addr_short": "пер. 2-й Дунайский, 15/1",
   "addr_full": "пер. 2-й Дунайский, 15/1",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ba35aff7a206dc0cdb741c86cf3cfd96fcd040461b2a4993d65708b07807ef01"
+  ]
  },
  {
   "lot": "47/2",
@@ -805,7 +1116,10 @@
   "addr_short": "пер. 2-й Дунайский, 15/2",
   "addr_full": "пер. 2-й Дунайский, 15/2",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8139dd0a84910194fa22be6c78d0f18912cd2942fd6631526f8f29c1341f9bed"
+  ]
  },
  {
   "lot": "48/1",
@@ -813,7 +1127,10 @@
   "addr_short": "пер. 2-й Дунайский, з/у 17/1",
   "addr_full": "пер. 2-й Дунайский, з/у 17/1",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "14559c3baa0c0daba32241ec8782c6b6c0609251cf48ce4581b16caea4a0f292"
+  ]
  },
  {
   "lot": "48/2",
@@ -821,7 +1138,10 @@
   "addr_short": "пер. 2-й Дунайский, 17/2",
   "addr_full": "пер. 2-й Дунайский, 17/2",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "558084d6cb00aef829a0c750953acd59a3339de9e80fa0e706780a3a05317829"
+  ]
  },
  {
   "lot": "49/1",
@@ -829,7 +1149,11 @@
   "addr_short": "пер. 2-й Дунайский, 19/1",
   "addr_full": "пер. 2-й Дунайский, 19/1",
   "area": "480",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "c5fc52c018585f0c98223c26be920da67c38e1daf9b0d4e9d1512f507d03af46",
+   "ce99d4697b73ccb9aa4bf21fa3f9e1c3a19747a6b17a1bb8e07e5ed901e547cb"
+  ]
  },
  {
   "lot": "49/2",
@@ -837,7 +1161,10 @@
   "addr_short": "пер. 2-й Дунайский, 19/2",
   "addr_full": "пер. 2-й Дунайский, 19/2",
   "area": "494",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "aee3b75e3d8daeeed9c1cdb296e58d9b6f8216efd0e1c4ed2882345b19884ebb"
+  ]
  },
  {
   "lot": "50/1",
@@ -845,7 +1172,10 @@
   "addr_short": "пер. 2-й Дунайский, 21/1",
   "addr_full": "пер. 2-й Дунайский, 21/1",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5e0ef98cc071c53d35035dc929c63fbfdc3cc2ef967e34444a5e734aa666146a"
+  ]
  },
  {
   "lot": "50/2",
@@ -853,7 +1183,10 @@
   "addr_short": "пер. 2-й Дунайский, 21/2",
   "addr_full": "пер. 2-й Дунайский, 21/2",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0d4097418802735a5c556c091d11f7a9e3db65acf11dcaedcd9f7864ed62a7cb"
+  ]
  },
  {
   "lot": "51/1",
@@ -861,7 +1194,10 @@
   "addr_short": "пер. 2-й Дунайский, 23/1",
   "addr_full": "пер. 2-й Дунайский, 23/1",
   "area": "478",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7e549c2fd30adc5d99629c9ad1a76274436e86dc345b924ad6716f0308be9fae"
+  ]
  },
  {
   "lot": "51/2",
@@ -869,7 +1205,10 @@
   "addr_short": "переулок 2-й Дунайский, 23/2",
   "addr_full": "переулок 2-й Дунайский, 23/2",
   "area": "496",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c57378ec11331b082034b9e2d30d7cb4b80bb7ada76cb632b682022440ce7824"
+  ]
  },
  {
   "lot": "52/1",
@@ -877,7 +1216,8 @@
   "addr_short": "пер. 2-й Дунайский, 25/1",
   "addr_full": "пер. 2-й Дунайский, 25/1",
   "area": "440",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": []
  },
  {
   "lot": "52/2",
@@ -885,7 +1225,10 @@
   "addr_short": "",
   "addr_full": "",
   "area": "534",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "06a46edada903b627c53589bd2a9146e49adf3da11cdb6466ef2116fcdeaf6cc"
+  ]
  },
  {
   "lot": "53/1",
@@ -893,7 +1236,10 @@
   "addr_short": "пер. 2-й Дунайский, 27/1",
   "addr_full": "пер. 2-й Дунайский, 27/1",
   "area": "491",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9aed5074f50ef248cd0bf549aafcb3e6940426cf0a53ef748b8746f38db8d04d"
+  ]
  },
  {
   "lot": "53/2",
@@ -901,7 +1247,10 @@
   "addr_short": "пер. 2-й Дунайский, 27",
   "addr_full": "пер. 2-й Дунайский, 27",
   "area": "483",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d2cdff6533c574217d6932654e5f7bd843d10d3feeaa86675bc9427c36749a7d"
+  ]
  },
  {
   "lot": "54/1",
@@ -909,7 +1258,10 @@
   "addr_short": "пер. 2-й Дунайский, 29/1",
   "addr_full": "пер. 2-й Дунайский, 29/1",
   "area": "466",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "08742f03eca8b5a34dd9ada1d82de943ab2fe21e3ff78f46318ee8bbe7ff8102"
+  ]
  },
  {
   "lot": "54/2",
@@ -917,7 +1269,10 @@
   "addr_short": "пер. 2-й Дунайский, 29/2",
   "addr_full": "пер. 2-й Дунайский, 29/2",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "99043b79d9c10e6ec519c2c465f4686288ecf17b4d083793a717982c7c13f52e"
+  ]
  },
  {
   "lot": "55/1",
@@ -925,7 +1280,10 @@
   "addr_short": "пер/ 2-й Дунайский, 31/1",
   "addr_full": "пер/ 2-й Дунайский, 31/1",
   "area": "484",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7e4b825cd4840863a2c5c33ae9dce4c39d544ea1d180c185958934c152123bef"
+  ]
  },
  {
   "lot": "55/2",
@@ -933,7 +1291,10 @@
   "addr_short": "пер. 2-й Дунайский, 31/2",
   "addr_full": "пер. 2-й Дунайский, 31/2",
   "area": "490",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5a0402a7420106eaa4a2f4af01dc5ec4c5ceba4e97c89aee2b2f1eb7b659892a"
+  ]
  },
  {
   "lot": "56/1",
@@ -941,7 +1302,10 @@
   "addr_short": "пер. 2-й Дунайский, 33/1",
   "addr_full": "пер. 2-й Дунайский, 33/1",
   "area": "477",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "40db764ed71d30978cd3589dfbf5a6f0904c8a5dab948ed0e46c1d74e2984929"
+  ]
  },
  {
   "lot": "56/2",
@@ -949,7 +1313,10 @@
   "addr_short": "пер. 2-й Дунайский, 33/2",
   "addr_full": "пер. 2-й Дунайский, 33/2",
   "area": "497",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1749ce7d490849926b52e4520b5ad205837c63612a1fa03ab30b77137429cf98"
+  ]
  },
  {
   "lot": "57/1",
@@ -957,7 +1324,11 @@
   "addr_short": "пер. 2-й Дунайский, 35/1",
   "addr_full": "пер. 2-й Дунайский, 35/1",
   "area": "478",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b2d303d69ca2336e53e55f4f3f821ce2fb783ff188322978da7c7ccab88fc4a7",
+   "44c2640bf94ff6dc1ced88fbf552be168f052333931efbdcc06c686c690f41ed"
+  ]
  },
  {
   "lot": "58/1",
@@ -965,7 +1336,11 @@
   "addr_short": "переулок 2-й Дунайский, 2/1",
   "addr_full": "переулок 2-й Дунайский, 2/1",
   "area": "553",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f780df5f48f354248f2b5ee5c93a02a0783094f728ba8cf76be7235690fca5b9",
+   "dab4b908331044e9b03bbf3030192301299bce83f35c35151fc6568016e35789"
+  ]
  },
  {
   "lot": "58/2",
@@ -973,7 +1348,11 @@
   "addr_short": "переулок 2-й Дунайский, 2/2",
   "addr_full": "переулок 2-й Дунайский, 2/2",
   "area": "553",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f780df5f48f354248f2b5ee5c93a02a0783094f728ba8cf76be7235690fca5b9",
+   "dab4b908331044e9b03bbf3030192301299bce83f35c35151fc6568016e35789"
+  ]
  },
  {
   "lot": "59/1",
@@ -981,7 +1360,10 @@
   "addr_short": "пер. 2-й Дунайский, 4/2",
   "addr_full": "пер. 2-й Дунайский, 4/2",
   "area": "503",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "320d5c08b871710fbee56d66b6e91bb788a896c4577a32c035cea8f138a20c8f"
+  ]
  },
  {
   "lot": "59/2",
@@ -989,7 +1371,10 @@
   "addr_short": "пер. 2-й Дунайский, 4/1",
   "addr_full": "пер. 2-й Дунайский, 4/1",
   "area": "215.90",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "89845384ea002054d3e6033876ff6827feaf02fa5513cd5270bb23f4d313eacb"
+  ]
  },
  {
   "lot": "60/1",
@@ -997,7 +1382,8 @@
   "addr_short": "пер. 3-й Моравский, 5/1",
   "addr_full": "пер. 3-й Моравский, 5/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": []
  },
  {
   "lot": "60/2",
@@ -1005,7 +1391,10 @@
   "addr_short": "пер. 2-й Дунайский, 6/1",
   "addr_full": "пер. 2-й Дунайский, 6/1",
   "area": "501",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c7900d26904c0f475b4398da7681e1ddac478af11b83ba2756399304ccd59fdc"
+  ]
  },
  {
   "lot": "61/1",
@@ -1013,7 +1402,10 @@
   "addr_short": "пер. 4-й Дунайский, 4/2",
   "addr_full": "пер. 4-й Дунайский, 4/2",
   "area": "412",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "836019e6a2e3291f85371c6ee4fbeb439dd358c6989e7e4d6e05e4939ceeff4b"
+  ]
  },
  {
   "lot": "61/2",
@@ -1021,7 +1413,10 @@
   "addr_short": "пер. 2-й Дунайский, 8/1",
   "addr_full": "пер. 2-й Дунайский, 8/1",
   "area": "503",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "04607c52c61f7aac0eca8460737e3476476542b1ca6b1ccf366994e2b9283f6f"
+  ]
  },
  {
   "lot": "62/2",
@@ -1029,7 +1424,10 @@
   "addr_short": "пер. 2-й Дунайский, д. 10, корп. 1",
   "addr_full": "пер. 2-й Дунайский, д. 10, корп. 1",
   "area": "806",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c983123e1312877c282325f9a1db8c9f9881d5e103c4eff4e4a8b6e76e2f9b8b"
+  ]
  },
  {
   "lot": "63/1",
@@ -1037,7 +1435,10 @@
   "addr_short": "пер. 2-й Дунайский, 10/3",
   "addr_full": "пер. 2-й Дунайский, 10/3",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "06ac771616a9cfe943538478eed7196167d41f0eb7030c41adb37a25ebb47845"
+  ]
  },
  {
   "lot": "64/1",
@@ -1045,7 +1446,10 @@
   "addr_short": "пер. 2-й Дунайский, 12/2",
   "addr_full": "пер. 2-й Дунайский, 12/2",
   "area": "503",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "406eb4e289f84aae1c54271522a8c3f21a3ff4a53997a5e46c420a388665950e"
+  ]
  },
  {
   "lot": "64/2",
@@ -1053,7 +1457,10 @@
   "addr_short": "пер. 2-й Дунайский, 12/1",
   "addr_full": "пер. 2-й Дунайский, 12/1",
   "area": "503",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8139dd0a84910194fa22be6c78d0f18912cd2942fd6631526f8f29c1341f9bed"
+  ]
  },
  {
   "lot": "65/1",
@@ -1061,7 +1468,10 @@
   "addr_short": "пер. 2-й Дунайский, 14/2",
   "addr_full": "пер. 2-й Дунайский, 14/2",
   "area": "500",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "6b131add7cadc4f7186087a8f03818c4b6ce7edaf50d12de51b857848f2a0fd6"
+  ]
  },
  {
   "lot": "65/2",
@@ -1069,7 +1479,10 @@
   "addr_short": "пер. 2-й Дунайский, 14/1",
   "addr_full": "пер. 2-й Дунайский, 14/1",
   "area": "506",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "84865246f2887aca2fa1a10e94e4142d5e2920aef8652ae847647090e22dbfc6"
+  ]
  },
  {
   "lot": "66",
@@ -1077,7 +1490,11 @@
   "addr_short": "пер. 2-й Дунайский, 16",
   "addr_full": "пер. 2-й Дунайский, 16",
   "area": "1 007",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "0fa0756cc11dfdaa787551dc9bbf5f4381849bd1da2ec72ad5b9c917f1be618d",
+   "eead230d2e0b1bf05f105451572d5f88c8b101bb324efa39879b008b59b94336"
+  ]
  },
  {
   "lot": "67/1",
@@ -1085,7 +1502,10 @@
   "addr_short": "пер. 2-й Дунайский, 18/2",
   "addr_full": "пер. 2-й Дунайский, 18/2",
   "area": "505",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e8a4530acf4a274d2b85064cdb62fc573ebb5374f2ad2943e312fbeeb43f399f"
+  ]
  },
  {
   "lot": "67/2",
@@ -1093,7 +1513,10 @@
   "addr_short": "пер. 2-й Дунайский, 18/1",
   "addr_full": "пер. 2-й Дунайский, 18/1",
   "area": "502",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "744a6d0bfc146d848d16e295a523d9e5bc622e1d579b4c66e2ea8b08b2deef72"
+  ]
  },
  {
   "lot": "68/1",
@@ -1101,7 +1524,11 @@
   "addr_short": "пер. 2-й Дунайский, 20/1",
   "addr_full": "пер. 2-й Дунайский, 20/1",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "30e4c37f00f41a312a1d6f9fbb7c2eebef21bdd1f361f542fd7ddbe49d7d8519",
+   "f07a86c42de513f52e0c7eb10eaf5defce22dfd099920141a4d13be5b003a5c3"
+  ]
  },
  {
   "lot": "68/2",
@@ -1109,7 +1536,10 @@
   "addr_short": "пер. 2-й Дунайский, 20/1",
   "addr_full": "пер. 2-й Дунайский, 20/1",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e72c9c8a4dc8b0683c3200575ab34b26d6dbe947188207fa322ddf09c20016bd"
+  ]
  },
  {
   "lot": "69/1",
@@ -1117,7 +1547,10 @@
   "addr_short": "пер. 2-й Дунайский, 22/2",
   "addr_full": "пер. 2-й Дунайский, 22/2",
   "area": "499",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "36e238654a7a6f8944db125f06fc098b39da8efe9995ada527ba91504917f173"
+  ]
  },
  {
   "lot": "69/2",
@@ -1125,7 +1558,10 @@
   "addr_short": "пер. 2-й Дунайский, 22/1",
   "addr_full": "пер. 2-й Дунайский, 22/1",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f1c8c7146dcc84eadc53d7fae5010814a01ae6eebc48f4b72639bd87797cf683"
+  ]
  },
  {
   "lot": "70/1",
@@ -1133,7 +1569,10 @@
   "addr_short": "пер. 2-й Дунайский, 24/2",
   "addr_full": "пер. 2-й Дунайский, 24/2",
   "area": "477",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "71e33d18ece0f53afba7071879ee2971e7bd8a80a9564c51da93c3774d68d340"
+  ]
  },
  {
   "lot": "70/2",
@@ -1141,7 +1580,10 @@
   "addr_short": "пер. 2-й Дунайский, 24/1",
   "addr_full": "пер. 2-й Дунайский, 24/1",
   "area": "530",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2c703307677fdddceec7bd9f642082d8c60e98b602239b4ed40066559b5478f2"
+  ]
  },
  {
   "lot": "71/1",
@@ -1149,7 +1591,10 @@
   "addr_short": "пер. 2-й Дунайский, 26/2",
   "addr_full": "пер. 2-й Дунайский, 26/2",
   "area": "469",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b35b2f3dd84594134b3d1da439680f83e3f54a641069eb52534056fd5bcfb05e"
+  ]
  },
  {
   "lot": "71/2",
@@ -1157,7 +1602,10 @@
   "addr_short": "пер. 2-й Дунайский, 26/1",
   "addr_full": "пер. 2-й Дунайский, 26/1",
   "area": "538",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "186dd9d813847bb99a053451d3722d0ff6ccb9d86c651fed6e76f54c865e7aa6"
+  ]
  },
  {
   "lot": "72/2",
@@ -1165,7 +1613,10 @@
   "addr_short": "пер. 2-й Дунайский, 28/1",
   "addr_full": "пер. 2-й Дунайский, 28/1",
   "area": "512",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a87f41d349215985ebb935d3aba1e7a280e77cdcc657d60864c21225d080e476"
+  ]
  },
  {
   "lot": "73/1",
@@ -1173,7 +1624,10 @@
   "addr_short": "пер. 2-й Дунайский, 30/2",
   "addr_full": "пер. 2-й Дунайский, 30/2",
   "area": "483",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "05565cc8d75777f8e8efc2c14a8a0f0929798d06c120bc4c694e791c86e888f8"
+  ]
  },
  {
   "lot": "73/2",
@@ -1181,7 +1635,11 @@
   "addr_short": "пер. 2-й Дунайский, 30/1",
   "addr_full": "пер. 2-й Дунайский, 30/1",
   "area": "524",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "cadfc8a87a07756ddc700574eddd6c4a47670b02d2e48389a5fd8bb5914f2718",
+   "05565cc8d75777f8e8efc2c14a8a0f0929798d06c120bc4c694e791c86e888f8"
+  ]
  },
  {
   "lot": "74/1",
@@ -1189,7 +1647,10 @@
   "addr_short": "пер. 2-й Дунайский, 32/2",
   "addr_full": "пер. 2-й Дунайский, 32/2",
   "area": "499",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a05d55bac73124d40710f3bee549477bd14de973a9ace748ddcd4c8484f2ec71"
+  ]
  },
  {
   "lot": "74/2",
@@ -1197,7 +1658,10 @@
   "addr_short": "пер. 2-й Дунайский, 32/1",
   "addr_full": "пер. 2-й Дунайский, 32/1",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "264c9e45f159eb012c2a84ed1ab7e0ed4596b84178a881ef34e644bf48d22430"
+  ]
  },
  {
   "lot": "75/1",
@@ -1205,7 +1669,10 @@
   "addr_short": "пер. 2-й Дунайский, 34/1",
   "addr_full": "пер. 2-й Дунайский, 34/1",
   "area": "495",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5190bc484d30e02202e44a6bcd30bd839b11571cd7c2fafb65b52d0c1a341e53"
+  ]
  },
  {
   "lot": "75/2",
@@ -1213,7 +1680,10 @@
   "addr_short": "пер. 2-й Дунайский, 34/2",
   "addr_full": "пер. 2-й Дунайский, 34/2",
   "area": "496",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ce4162bdbbbf145836c165e55d46eb2ae6625f943cdfb19148ec62179dacded8"
+  ]
  },
  {
   "lot": "77",
@@ -1221,7 +1691,10 @@
   "addr_short": "пер. 3-й Дунайский, 1",
   "addr_full": "пер. 3-й Дунайский, 1",
   "area": "891",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "42e491b64c548372ad707e713e96dace72052a1f5f4567a9ee2302ab7eb21cca"
+  ]
  },
  {
   "lot": "78",
@@ -1229,7 +1702,10 @@
   "addr_short": "пер. 3-й Дунайский, 3",
   "addr_full": "пер. 3-й Дунайский, 3",
   "area": "941",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "bceeda6301c7a9350c193ed46cf79194ea438d80276f01629e274fa6c24f6765"
+  ]
  },
  {
   "lot": "79",
@@ -1237,7 +1713,10 @@
   "addr_short": "пер. 3-й Дунайский, 5",
   "addr_full": "пер. 3-й Дунайский, 5",
   "area": "941",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "861b12c3a31a41f0d9895dd26c6f253a58b76cd6ad54298a5bb37c3a0e44deb7"
+  ]
  },
  {
   "lot": "80",
@@ -1245,7 +1724,10 @@
   "addr_short": "пер. 3-й Дунайский, 7",
   "addr_full": "пер. 3-й Дунайский, 7",
   "area": "941",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "67ee3e37b16cddd17297f36c3b37b45d47d310ee073c19f6cbeffe235a4347fa"
+  ]
  },
  {
   "lot": "81",
@@ -1253,7 +1735,10 @@
   "addr_short": "пер. 3-й Дунайский, 9",
   "addr_full": "пер. 3-й Дунайский, 9",
   "area": "941",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d3815a1a0d8fd13fda493252f8d69f85f97dfd1c0384a920f382efec3447d5fc"
+  ]
  },
  {
   "lot": "82",
@@ -1261,7 +1746,10 @@
   "addr_short": "пер. 3-й Дунайский, 11",
   "addr_full": "пер. 3-й Дунайский, 11",
   "area": "941",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "41e11cae62aea776c7b179a2ecb72baff83997db4b80578073f239d0f0ec915e"
+  ]
  },
  {
   "lot": "83",
@@ -1269,7 +1757,10 @@
   "addr_short": "пер. 3-й Дунайский, 13",
   "addr_full": "пер. 3-й Дунайский, 13",
   "area": "941",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "39b0d23a96d0a98a296bf287df8633fcddd91a5a84cb845f6db76bf8edd99b9d"
+  ]
  },
  {
   "lot": "84/1",
@@ -1277,7 +1768,10 @@
   "addr_short": "пер. 3-й Дунайский, 15/1",
   "addr_full": "пер. 3-й Дунайский, 15/1",
   "area": "477",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f7b725d14e7c9d95ab55542dd387ca57e3ef23abc51f2473c5c2047a0a67101a"
+  ]
  },
  {
   "lot": "84/2",
@@ -1285,7 +1779,11 @@
   "addr_short": "пер. 3-й Дунайский, 15/2",
   "addr_full": "пер. 3-й Дунайский, 15/2",
   "area": "464",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "164389da7b13411112cb1e411491be164020f30ebe3536ccb9646a4304c2adfe",
+   "2aec474cc8c7894f965edabf10fa7ca276a7198c65c17bdeba481708f68953eb"
+  ]
  },
  {
   "lot": "85/1",
@@ -1293,7 +1791,10 @@
   "addr_short": "пер. 3-й Дунайский, 17/1",
   "addr_full": "пер. 3-й Дунайский, 17/1",
   "area": "477",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ecb540d465a9c74b8e16308d8281eb6e8c6f8910231c49f7a28ef4e5a0fc6f8b"
+  ]
  },
  {
   "lot": "85/2",
@@ -1301,7 +1802,10 @@
   "addr_short": "пер. 3-й Дунайский, 17/2",
   "addr_full": "пер. 3-й Дунайский, 17/2",
   "area": "465",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a72b134185484782ce4b4490a9fb2896123ea2d0555109731a52406f51f5a900"
+  ]
  },
  {
   "lot": "86/1",
@@ -1309,7 +1813,10 @@
   "addr_short": "пер. 3-й Дунайский, 19/1",
   "addr_full": "пер. 3-й Дунайский, 19/1",
   "area": "471",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ca913255b033830bc44ebece448e26303d08f9014b8f318d13db9ec2107b6d95"
+  ]
  },
  {
   "lot": "87/1",
@@ -1317,7 +1824,10 @@
   "addr_short": "пер. 3-й Дунайский, 21/1",
   "addr_full": "пер. 3-й Дунайский, 21/1",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fb71604caf86f39c50afdb328113f987b84ff3f0bd380fa151421b84b439e193"
+  ]
  },
  {
   "lot": "87/2",
@@ -1325,7 +1835,10 @@
   "addr_short": "пер. 3-й Дунайский, 21/2",
   "addr_full": "пер. 3-й Дунайский, 21/2",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "374b05993c5d4b908a1b5f8afd9f3461fff8d88fa718602db85fd808074a8a0c"
+  ]
  },
  {
   "lot": "88/1",
@@ -1333,7 +1846,10 @@
   "addr_short": "пер. 3-й Дунайский, 23/1",
   "addr_full": "пер. 3-й Дунайский, 23/1",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5a6dbb5ff4aff0585527515dd3c96f1c195790e40407af4095003d37dd9e737f"
+  ]
  },
  {
   "lot": "88/2",
@@ -1341,7 +1857,10 @@
   "addr_short": "пер. 3-й Дунайский, 23/2",
   "addr_full": "пер. 3-й Дунайский, 23/2",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "4c8f8274de7a2b0206f6acb5d42c0c05d2b2b2b33f2c996c82558f47219ff8e3"
+  ]
  },
  {
   "lot": "89/1",
@@ -1349,7 +1868,10 @@
   "addr_short": "пер. 3-й Дунайский, 25/1",
   "addr_full": "пер. 3-й Дунайский, 25/1",
   "area": "463",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "896904dc7aa3bac973f61f3252c00c52eead228bba118c14e6878e2d0296c319"
+  ]
  },
  {
   "lot": "89/2",
@@ -1357,7 +1879,10 @@
   "addr_short": "переулок 3-й Дунайский, 25/2",
   "addr_full": "переулок 3-й Дунайский, 25/2",
   "area": "477",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5964cc5ef0dca313f166ae761b67572c0625115dbe8f07b6c278d82f152bb016"
+  ]
  },
  {
   "lot": "90/1",
@@ -1365,7 +1890,10 @@
   "addr_short": "пер. 3-й Дунайский, 27/1",
   "addr_full": "пер. 3-й Дунайский, 27/1",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "505ff6df5f1dd2d3b881a0ae783a7807b80d878177f4beb02d525b0d30be4381"
+  ]
  },
  {
   "lot": "90/2",
@@ -1373,7 +1901,10 @@
   "addr_short": "пер. 3-й Дунайский, 27/2",
   "addr_full": "пер. 3-й Дунайский, 27/2",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e820c2cbcfff15e3180aae757a743a521bfc4f276f5900252d652e95abfaad57"
+  ]
  },
  {
   "lot": "91/1",
@@ -1381,7 +1912,10 @@
   "addr_short": "пер. 3-й Дунайский, 29/1",
   "addr_full": "пер. 3-й Дунайский, 29/1",
   "area": "470",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2af57c00c20b829232642118f519eb94694758733fc921b8e44cf544629bf8ce"
+  ]
  },
  {
   "lot": "91/2",
@@ -1389,7 +1923,10 @@
   "addr_short": "пер. 3-й Дунайский, 29/2",
   "addr_full": "пер. 3-й Дунайский, 29/2",
   "area": "470",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "f8d19700492c4931643377260d7f8c65c575a535acb7a6619f58eb499a389702"
+  ]
  },
  {
   "lot": "92/1",
@@ -1397,7 +1934,10 @@
   "addr_short": "пер. 3-й Дунайский, 31/1",
   "addr_full": "пер. 3-й Дунайский, 31/1",
   "area": "477",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e1b92c1f8ebf3b21d2b65d00b992615ec17ada02a98d549cac52260a21d12d0c"
+  ]
  },
  {
   "lot": "92/2",
@@ -1405,7 +1945,10 @@
   "addr_short": "пер. 3-й Дунайский, 31/2",
   "addr_full": "пер. 3-й Дунайский, 31/2",
   "area": "463",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0a3a2a6ec6ea6f8fd9a3727bc0e7169ada4fe57f850430f4b20077493964bc6d"
+  ]
  },
  {
   "lot": "93/1",
@@ -1413,7 +1956,11 @@
   "addr_short": "пер. 3-й Дунайский, 33/1",
   "addr_full": "пер. 3-й Дунайский, 33/1",
   "area": "455",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f30f1682235d7bce426c7125c18e310661cdfa115308d7d4b58e4ecba60213da",
+   "1b4121a4c2c3e74fc512d90a68b9f69373b87deee60af5374d5e1f1c18c2772b"
+  ]
  },
  {
   "lot": "93/1/2",
@@ -1421,7 +1968,10 @@
   "addr_short": "пер. 3-й Дунайский, 33/1",
   "addr_full": "пер. 3-й Дунайский, 33/1",
   "area": "455",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3eddcc93423803d7f8cb897bbc3074cb64a596f8fe4384867495b85e0ad67985"
+  ]
  },
  {
   "lot": "94/1",
@@ -1429,7 +1979,10 @@
   "addr_short": "пер. 3-й Дунайский, 35/1",
   "addr_full": "пер. 3-й Дунайский, 35/1",
   "area": "454",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e344a87bc06ebc56edc174406f31191d4168278ded07f4c5374ef8924835e6da"
+  ]
  },
  {
   "lot": "94/2",
@@ -1437,7 +1990,10 @@
   "addr_short": "пер. 3-й Дунайский, 35/2",
   "addr_full": "пер. 3-й Дунайский, 35/2",
   "area": "486",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "47f6b93a3ac1476e973e4ac3e9547213bbe8f1acdc1282b27abd4ef2cb543a8a"
+  ]
  },
  {
   "lot": "95/1",
@@ -1445,7 +2001,10 @@
   "addr_short": "пер. 3-й Дунайский, 37/1",
   "addr_full": "пер. 3-й Дунайский, 37/1",
   "area": "463",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "53c1a2a58b7efca179b7d8a0aece2843af6acd8e1a68170ec4a2dccba4d48601"
+  ]
  },
  {
   "lot": "95/2",
@@ -1453,7 +2012,10 @@
   "addr_short": "пер. 3-й Дунайский, 37/2",
   "addr_full": "пер. 3-й Дунайский, 37/2",
   "area": "463",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3d14dfec0c5694e1ac633b6f1f224e980e4d948b7cfa87fe048418e65dded337"
+  ]
  },
  {
   "lot": "97",
@@ -1461,7 +2023,10 @@
   "addr_short": "пер. 3-й Дунайский, 2",
   "addr_full": "пер. 3-й Дунайский, 2",
   "area": "1 335",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "02a32bc164c56ae4120347b3c6763925bad3ec255135688d1d15b30519529b81"
+  ]
  },
  {
   "lot": "98",
@@ -1469,7 +2034,10 @@
   "addr_short": "пер. 3-й Дунайский, 4",
   "addr_full": "пер. 3-й Дунайский, 4",
   "area": "1 250",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "de234336be67e54bc049ddc104e051b294a73bca363d8c4dcd27f87784863bcc"
+  ]
  },
  {
   "lot": "99",
@@ -1477,7 +2045,10 @@
   "addr_short": "пер. 3-й Дунайский, 6",
   "addr_full": "пер. 3-й Дунайский, 6",
   "area": "1 125",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a64026511c6bbbe546ec28861ea88a40424d25a5f1ae43a68024f5d0270fd94e"
+  ]
  },
  {
   "lot": "100",
@@ -1485,7 +2056,10 @@
   "addr_short": "пер. 3-й Дунайский, 8",
   "addr_full": "пер. 3-й Дунайский, 8",
   "area": "1 365",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "658a7c0ae32d3f33526308be799741164f2805b680ddad2a5ac0acc4dd184154"
+  ]
  },
  {
   "lot": "101",
@@ -1493,7 +2067,10 @@
   "addr_short": "пер. 3-й Дунайский, 10",
   "addr_full": "пер. 3-й Дунайский, 10",
   "area": "1 498",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "50b33722743ad1844e273b017ec607a9d0044ac647bf9b721fdb9281de65cfb2"
+  ]
  },
  {
   "lot": "102/1",
@@ -1501,7 +2078,10 @@
   "addr_short": "пер. 3-й Дунайский, 12/1",
   "addr_full": "пер. 3-й Дунайский, 12/1",
   "area": "884",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "046ef2c13f66ad48482e9e3587a25800b6eb0dc4fcd43b2e99b6c52af493e336"
+  ]
  },
  {
   "lot": "102/2",
@@ -1509,7 +2089,10 @@
   "addr_short": "пер. 3-й Дунайский, 12/2",
   "addr_full": "пер. 3-й Дунайский, 12/2",
   "area": "805",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ed119384ed111d3d0bdffc4e93f6a7391ddefa96d984ccd174da95a114345888"
+  ]
  },
  {
   "lot": "104/1/2",
@@ -1517,7 +2100,10 @@
   "addr_short": "пер. 3-й Дунайский, 16",
   "addr_full": "пер. 3-й Дунайский, 16",
   "area": "714",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "537d2ddea795929beec1f3d1e2e4c109530e9d694f6b3376a727566f61be9890"
+  ]
  },
  {
   "lot": "104/3/4",
@@ -1525,7 +2111,10 @@
   "addr_short": "пер. 3-й Дунайский, 16А",
   "addr_full": "пер. 3-й Дунайский, 16А",
   "area": "844",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7485afe6608d0b9bd2b122e50a8d4f11702fee0231cbebc8069a66eec719c4e4"
+  ]
  },
  {
   "lot": "105",
@@ -1533,7 +2122,10 @@
   "addr_short": "пер. 3-й Дунайский, 18",
   "addr_full": "пер. 3-й Дунайский, 18",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "06f60d5d716c500f2e34ca934161b62c842f75458a3f55084114882c7c2ab5e5"
+  ]
  },
  {
   "lot": "105/1/2",
@@ -1541,7 +2133,10 @@
   "addr_short": "пер. 3-й Дунайский, 18",
   "addr_full": "пер. 3-й Дунайский, 18",
   "area": "675",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c1a4e66ebe85c21f4eea1650d9cc0e8f31a797b49d39a33e931f9870916ad657"
+  ]
  },
  {
   "lot": "105/3",
@@ -1549,7 +2144,10 @@
   "addr_short": "пер. 3-й Дунайский, 18А",
   "addr_full": "пер. 3-й Дунайский, 18А",
   "area": "418",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "18dbcabbf6c95483bb14e9cbcdb5fb65762878d8b033a5fad591475cbe1b8d81"
+  ]
  },
  {
   "lot": "106/2",
@@ -1557,7 +2155,11 @@
   "addr_short": "ул. Дунайская, 2/1",
   "addr_full": "ул. Дунайская, 2/1",
   "area": "500",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "450f03d6a1d5e7dfd5feb46034d2a293eebc627e181ce110e9a61907206c6465",
+   "102346cac9be6cccdbb09b3ae9500d25cbf0f5d044cebf307f03008bbf524a33"
+  ]
  },
  {
   "lot": "106/3",
@@ -1565,7 +2167,10 @@
   "addr_short": "пер. 3-й Дунайский, 20/2",
   "addr_full": "пер. 3-й Дунайский, 20/2",
   "area": "464",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "049929964bec2e2a113bcdb61cb6038d0e1999ec15ce6b940a56b19355caf163"
+  ]
  },
  {
   "lot": "106/4",
@@ -1573,7 +2178,10 @@
   "addr_short": "пер. 3-й Дунайский, 20/1",
   "addr_full": "пер. 3-й Дунайский, 20/1",
   "area": "461",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "80fb9e2b1922efaaa645c3fd2b545dc790a9b3dc59af593a454854535b5532d0"
+  ]
  },
  {
   "lot": "107/1",
@@ -1581,7 +2189,10 @@
   "addr_short": "пер. 3-й Дунайский, 22/2",
   "addr_full": "пер. 3-й Дунайский, 22/2",
   "area": "493",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c265c8c7c4d90711014e3688e53a0867754075f37aa067cd58cd3a6b705c2d5b"
+  ]
  },
  {
   "lot": "107/2",
@@ -1589,7 +2200,10 @@
   "addr_short": "пер. 3-й Дунайский, 22",
   "addr_full": "пер. 3-й Дунайский, 22",
   "area": "546",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f98a8502bce9267296941976f05af90e2b662b2b2aacd4cd87553eb8c5d84892"
+  ]
  },
  {
   "lot": "108/1",
@@ -1597,7 +2211,10 @@
   "addr_short": "пер. 3-й Дунайский, 24/2",
   "addr_full": "пер. 3-й Дунайский, 24/2",
   "area": "531",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d9c2783a132f6d3e31af588df226f2778bc8a353f59ea5e495baa00b204125c7"
+  ]
  },
  {
   "lot": "108/2",
@@ -1605,7 +2222,10 @@
   "addr_short": "пер. 3-й Моравский, 17/1",
   "addr_full": "пер. 3-й Моравский, 17/1",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9413fe90c923079c7a04dd620e1614b97406802774cc182956b25bffa6540ea8"
+  ]
  },
  {
   "lot": "109/1",
@@ -1613,7 +2233,10 @@
   "addr_short": "пер. 3-й Дунайский, 26/2",
   "addr_full": "пер. 3-й Дунайский, 26/2",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ae18c84b816396a50fcf95f1a97443000e28e538b86eb298f41a054158518eb1"
+  ]
  },
  {
   "lot": "109/2",
@@ -1621,7 +2244,10 @@
   "addr_short": "пер. 3-й Дунайский, 26/1",
   "addr_full": "пер. 3-й Дунайский, 26/1",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "719bdce7db2f50b6f7b53424e79add1a8b2551ddc12e83032c31299022419ddf"
+  ]
  },
  {
   "lot": "110/1",
@@ -1629,7 +2255,10 @@
   "addr_short": "переулок 3-й Дунайский, 28/2",
   "addr_full": "переулок 3-й Дунайский, 28/2",
   "area": "509",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "89201f97e5d7bb2e10b494cc2b086f9c027c3e3b8621f76be4f34fe6d8ee677d"
+  ]
  },
  {
   "lot": "110/2",
@@ -1637,7 +2266,10 @@
   "addr_short": "пер. 3-й Дунайский, з/у 28/1",
   "addr_full": "пер. 3-й Дунайский, з/у 28/1",
   "area": "530",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "852e7d6b1a6fd324525ea36eb8eba1c9c1bf169aff250943ea5c0d227c13b991"
+  ]
  },
  {
   "lot": "111/1",
@@ -1645,7 +2277,10 @@
   "addr_short": "пер 3-й Дунайский, 30/2",
   "addr_full": "пер 3-й Дунайский, 30/2",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "924f01c073a98c9f4bb214e9e618a8dc29375320646cce8b5e20984993651edd"
+  ]
  },
  {
   "lot": "111/2",
@@ -1653,7 +2288,10 @@
   "addr_short": "пер. 3-й Дунайский, 30/1",
   "addr_full": "пер. 3-й Дунайский, 30/1",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "12c10bedc95f2c7445d52634303693364c3e21b77e723e8d2c32a405617f6089"
+  ]
  },
  {
   "lot": "112/1",
@@ -1661,7 +2299,10 @@
   "addr_short": "пер. 3-й Дунайский, 32/2",
   "addr_full": "пер. 3-й Дунайский, 32/2",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3ee45ef21ecb5a95a9466414d9eb2bc25aeb2bc8cfe062bffe8200d41f765887"
+  ]
  },
  {
   "lot": "112/2",
@@ -1669,7 +2310,10 @@
   "addr_short": "пер. 3-й Дунайский, 32/1",
   "addr_full": "пер. 3-й Дунайский, 32/1",
   "area": "520",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ee9cffae6ff30c0addc3e764486779e44d6a5510ddd325528488ab77c50e6e2c"
+  ]
  },
  {
   "lot": "113/1",
@@ -1677,7 +2321,10 @@
   "addr_short": "пер. 3-й Дунайский, 34/2",
   "addr_full": "пер. 3-й Дунайский, 34/2",
   "area": "521",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8391df09efd3c7e4047f17210e1cffd0494f52f091d2ec23be83455ccd115433"
+  ]
  },
  {
   "lot": "113/2",
@@ -1685,7 +2332,10 @@
   "addr_short": "пер. 3-й Дунайский, 34/1",
   "addr_full": "пер. 3-й Дунайский, 34/1",
   "area": "519",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8a7249355e4415012c917beeac36333cc5c5e492a55f58ca60be786175a4c940"
+  ]
  },
  {
   "lot": "114",
@@ -1693,7 +2343,11 @@
   "addr_short": "пер. 3-й Дунайский, 36",
   "addr_full": "пер. 3-й Дунайский, 36",
   "area": "1 040",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6f76a1fad9a5421086c537a646d0b620d0212f32348b7d152b342d5409dceaa7",
+   "9a2e21cfdf9c914bcdbf5423491ce98626f4f4ddceba4c050272773f40e2bd9e"
+  ]
  },
  {
   "lot": "115/1",
@@ -1701,7 +2355,10 @@
   "addr_short": "пер. 3-й Дунайский, 38/1",
   "addr_full": "пер. 3-й Дунайский, 38/1",
   "area": "511",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7cc34debd352bfaca9607fb90404d651830540e692cf8bd8cdc8a5bf65e3dd23"
+  ]
  },
  {
   "lot": "115/2",
@@ -1709,7 +2366,10 @@
   "addr_short": "пер. 3-й Дунайский, 38/2",
   "addr_full": "пер. 3-й Дунайский, 38/2",
   "area": "511",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7cc34debd352bfaca9607fb90404d651830540e692cf8bd8cdc8a5bf65e3dd23"
+  ]
  },
  {
   "lot": "117/1",
@@ -1717,7 +2377,11 @@
   "addr_short": "пер. 4-й Дунайский, 1/1",
   "addr_full": "пер. 4-й Дунайский, 1/1",
   "area": "410",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "be1981cdfbb2d4439ac7d5f72a25dfe1820e9d14ea332111ddb39cfca38dc997",
+   "7a85db4808ab732555ef7146f7d28ee6d5f29f8d54f27299145048fb0a4d8933"
+  ]
  },
  {
   "lot": "117/2",
@@ -1725,7 +2389,10 @@
   "addr_short": "пер. 4-й Дунайский, 1/2",
   "addr_full": "пер. 4-й Дунайский, 1/2",
   "area": "398",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "83038809c3e0825a7930119648a2a759c4b8d1a55cffb0489a4495fc98093588"
+  ]
  },
  {
   "lot": "118",
@@ -1733,7 +2400,10 @@
   "addr_short": "пер. 4-й Дунайский, 3",
   "addr_full": "пер. 4-й Дунайский, 3",
   "area": "931",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "02e978d1bc41846e131c5680974b843bc5ceed276c41041d4dd76053cdc28dec"
+  ]
  },
  {
   "lot": "119/1",
@@ -1741,7 +2411,11 @@
   "addr_short": "пер. 4-й Дунайский, 5/1,16",
   "addr_full": "пер. 4-й Дунайский, 5/1,16",
   "area": "512",
-  "owners": 3
+  "owners": 3,
+  "email_hashes": [
+   "fc904e8d87fac8f8f7417c840f7874ad8cfe81c1de85aaf7f54de139a82a5635",
+   "01f54c38fb29e63cf6283454e6889b2034a4a259fb084bd0b0d28200b837d72d"
+  ]
  },
  {
   "lot": "119/2",
@@ -1749,7 +2423,10 @@
   "addr_short": "пер. 4-й Дунайский, 5/2",
   "addr_full": "пер. 4-й Дунайский, 5/2",
   "area": "543",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6350ecca202a2aaa024df3bec817459662bf3d0b0d1e95ca01746f690f815ff6"
+  ]
  },
  {
   "lot": "120/1",
@@ -1757,7 +2434,10 @@
   "addr_short": "пер. 4-й Дунайский, 7/1",
   "addr_full": "пер. 4-й Дунайский, 7/1",
   "area": "589",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0f9f6c2fb3cadaa1074a595235bbee2130c7e817863bb04211f5c9754b116632"
+  ]
  },
  {
   "lot": "120/2",
@@ -1765,7 +2445,10 @@
   "addr_short": "пер. 4-й Дунайский, 7/2",
   "addr_full": "пер. 4-й Дунайский, 7/2",
   "area": "589",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "583ad6c097dadd2bddea36f57825495f92b5021129e4c3d6f77889f60e0b567b"
+  ]
  },
  {
   "lot": "121/3",
@@ -1773,7 +2456,10 @@
   "addr_short": "пер. 4-й Дунайский, 11/1",
   "addr_full": "пер. 4-й Дунайский, 11/1",
   "area": "448",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2718a70f56b0165152fef68fa682223fdfac6fb0b408028938f7dc8d0bb4e3fe"
+  ]
  },
  {
   "lot": "122/1",
@@ -1781,7 +2467,10 @@
   "addr_short": "пер. 4-й Дунайский, 11/2",
   "addr_full": "пер. 4-й Дунайский, 11/2",
   "area": "461",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6011c5473d9f7bd5ac3659912f6741f419b64ee8e91e18c846d3ac0cbabf3f9b"
+  ]
  },
  {
   "lot": "122/2",
@@ -1789,7 +2478,11 @@
   "addr_short": "пер. 4-й Дунайский, 13/1",
   "addr_full": "пер. 4-й Дунайский, 13/1",
   "area": "475",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "2c7282ba034ea8d2c979e0aad554602a194b751d99700007c8534fb699cd31a4",
+   "6d8583448d9e8ffd4fe851b8f636aff098aff8d47ed3f1044e4542aea68abf19"
+  ]
  },
  {
   "lot": "122/3",
@@ -1797,7 +2490,10 @@
   "addr_short": "пер. 4-й Дунайский, 13/2",
   "addr_full": "пер. 4-й Дунайский, 13/2",
   "area": "475",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2c7282ba034ea8d2c979e0aad554602a194b751d99700007c8534fb699cd31a4"
+  ]
  },
  {
   "lot": "123/1",
@@ -1805,7 +2501,10 @@
   "addr_short": "пер. 4-й Дунайский, 15/1",
   "addr_full": "пер. 4-й Дунайский, 15/1",
   "area": "502",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "54b6523c307c3b0a8e63e47766fc13a0ea62f1b1fbeee8f28a8b51aceca6fa12"
+  ]
  },
  {
   "lot": "123/2",
@@ -1813,7 +2512,10 @@
   "addr_short": "переулок 4-й Дунайский, 15/2",
   "addr_full": "переулок 4-й Дунайский, 15/2",
   "area": "516",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d6200cac73391f2d0963a216fbb72d719dff12730897dd09466f584e828b9ce8"
+  ]
  },
  {
   "lot": "123/3-124/1",
@@ -1821,7 +2523,10 @@
   "addr_short": "пер. 4-й Дунайский, 17",
   "addr_full": "пер. 4-й Дунайский, 17",
   "area": "1 074",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1de1d36632940623d8292d03059848fadfa6efb8908104ffc1aa361db1d8b7fc"
+  ]
  },
  {
   "lot": "125/1",
@@ -1829,7 +2534,10 @@
   "addr_short": "пер. 4-й Дунайский, 21/2",
   "addr_full": "пер. 4-й Дунайский, 21/2",
   "area": "837",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6612b38a9c3944eca36bf19f697b7c569853edabef863d7e867fccee645a580a"
+  ]
  },
  {
   "lot": "125/2",
@@ -1837,7 +2545,11 @@
   "addr_short": "пер. 4-й Дунайский, 21/1",
   "addr_full": "пер. 4-й Дунайский, 21/1",
   "area": "685",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "527e1b9a5afec0a117b72ebe46eff2585664f52a0d1d136d7e8cb832cae16939",
+   "792a99df1530521f3331d856eb691a609e742c8a46675851bba717fb3fb9035e"
+  ]
  },
  {
   "lot": "126/1",
@@ -1845,7 +2557,10 @@
   "addr_short": "пер. 4-й Дунайский, 14А",
   "addr_full": "пер. 4-й Дунайский, 14А",
   "area": "627",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5a0671d652a1cf7ddb04c94aeab10918210a2cc964dee436ce032c38233f3f08"
+  ]
  },
  {
   "lot": "127/1",
@@ -1853,7 +2568,10 @@
   "addr_short": "пер. 4-й Дунайский, 2/2",
   "addr_full": "пер. 4-й Дунайский, 2/2",
   "area": "568",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6ab39f6e1b42c05e778438485228e610c9657bd19167bd293726a4e196393da7"
+  ]
  },
  {
   "lot": "127/2",
@@ -1861,7 +2579,10 @@
   "addr_short": "пер. 4-й Дунайский, 15/2",
   "addr_full": "пер. 4-й Дунайский, 15/2",
   "area": "516",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "015408e17609244ebdcd255607d82a316cec1ba96604da019762288610d48d05"
+  ]
  },
  {
   "lot": "128/1",
@@ -1869,7 +2590,10 @@
   "addr_short": "пер. 4-й Дунайский, 4/2",
   "addr_full": "пер. 4-й Дунайский, 4/2",
   "area": "412",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "72df6f491e614e67afdebcb13aff0a2548f2b9c747529ebcfeccf63c4c33a1c0"
+  ]
  },
  {
   "lot": "128/2",
@@ -1877,7 +2601,10 @@
   "addr_short": "пер. 4-й Дунайский, 4/1",
   "addr_full": "пер. 4-й Дунайский, 4/1",
   "area": "424",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "4a2314922a1e056d350922c631a0fb3dcef1e51c60978faea1ab02f855a7fa0d"
+  ]
  },
  {
   "lot": "130/1",
@@ -1885,7 +2612,11 @@
   "addr_short": "пер. 1-й Моравский, 1",
   "addr_full": "пер. 1-й Моравский, 1",
   "area": "693",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8dcd43de730e81a0d858a7dd57dbb02fc98bd3cd3f90afaa6fe632fac2aca77d",
+   "8421babf8fe07ad28f65ab16f2d4d3cee973c12b0063baf5c2c82d02a86230ec"
+  ]
  },
  {
   "lot": "130/2/3",
@@ -1893,7 +2624,10 @@
   "addr_short": "пер. 1-й Моравский, 1А, Б",
   "addr_full": "пер. 1-й Моравский, 1А, Б",
   "area": "600",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f660e2788c396c448ff71ded3a258905f9ed18cc329ba5215a856c70e7e0d4ba"
+  ]
  },
  {
   "lot": "131",
@@ -1901,7 +2635,10 @@
   "addr_short": "пер. 1-й Моравский, 3",
   "addr_full": "пер. 1-й Моравский, 3",
   "area": "2 221",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1a590c2d6d9d11bc281057b8631c463fed0254bc4f2ae1a08400d2e608b475f0"
+  ]
  },
  {
   "lot": "132",
@@ -1909,7 +2646,10 @@
   "addr_short": "пер/ 1-й Моравский, 5",
   "addr_full": "пер/ 1-й Моравский, 5",
   "area": "1 722",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "23dd81e9ca5ebf232bf824f6fe6ce6ef4e7a7a7a6da9a955ccdd650a3942072b"
+  ]
  },
  {
   "lot": "133",
@@ -1917,7 +2657,10 @@
   "addr_short": "пер. 1-й Моравский, з/у 7",
   "addr_full": "пер. 1-й Моравский, з/у 7",
   "area": "1 971",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "69bdff311c866df5ffe67ef9c53dd1f0c59b54fd8adf6da144d078784f054f96"
+  ]
  },
  {
   "lot": "134",
@@ -1925,7 +2668,10 @@
   "addr_short": "пер. 1-й Моравский, 9",
   "addr_full": "пер. 1-й Моравский, 9",
   "area": "3 057",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "eeef7e939e4335ab0961500895eef02f88595768c5c8b5194639eb5c70d9b5eb"
+  ]
  },
  {
   "lot": "135",
@@ -1933,7 +2679,8 @@
   "addr_short": "пер. 1-й Моравский, 11",
   "addr_full": "пер. 1-й Моравский, 11",
   "area": "1 331",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": []
  },
  {
   "lot": "137",
@@ -1941,7 +2688,10 @@
   "addr_short": "пер. 1-й Моравский, 15",
   "addr_full": "пер. 1-й Моравский, 15",
   "area": "1 600",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0cbd49c198e0798a1f73812fe3d5cf8d94afe695c7a9c06be9f52c2bd68c9275"
+  ]
  },
  {
   "lot": "138/1",
@@ -1949,7 +2699,10 @@
   "addr_short": "ул. Дунайская, 4/2",
   "addr_full": "ул. Дунайская, 4/2",
   "area": "851",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "cfb60459f45cce9f2d9cf7cd3d95cf7d2931f50db5fb064f3af70ff39e2200a8"
+  ]
  },
  {
   "lot": "139/1",
@@ -1957,7 +2710,10 @@
   "addr_short": "пер. 1-й Моравский, 17/1",
   "addr_full": "пер. 1-й Моравский, 17/1",
   "area": "490",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5a6dbb5ff4aff0585527515dd3c96f1c195790e40407af4095003d37dd9e737f"
+  ]
  },
  {
   "lot": "139/2",
@@ -1965,7 +2721,10 @@
   "addr_short": "пер. 1-й Моравский, 17/2",
   "addr_full": "пер. 1-й Моравский, 17/2",
   "area": "483",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "df5f818ab708b81d127d332648fe581965b2d17613fd6baa2b21f9e5d2b81def"
+  ]
  },
  {
   "lot": "140/1",
@@ -1973,7 +2732,10 @@
   "addr_short": "пер. 1-й Моравский, 19/1",
   "addr_full": "пер. 1-й Моравский, 19/1",
   "area": "482",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "229bd78a0270dd832afa4684f4809f02c0e40d77ec6a0cf34ce1089521541421"
+  ]
  },
  {
   "lot": "140/2",
@@ -1981,7 +2743,10 @@
   "addr_short": "пер. 1-й Моравский, 19/2",
   "addr_full": "пер. 1-й Моравский, 19/2",
   "area": "491",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fba1adf532add606e59d103d1027c66adb152e9d7b0daac59b4944be5c751038"
+  ]
  },
  {
   "lot": "141/1",
@@ -1989,7 +2754,10 @@
   "addr_short": "пер. 4-й Дунайский, 6/1",
   "addr_full": "пер. 4-й Дунайский, 6/1",
   "area": "452",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0d4826f92ac79ad64b09e49393f6fa91b0b5d61bd93170a7b7d7f862e37c9315"
+  ]
  },
  {
   "lot": "141/2",
@@ -1997,7 +2765,10 @@
   "addr_short": "пер. 4-й Дунайский, 6/2",
   "addr_full": "пер. 4-й Дунайский, 6/2",
   "area": "422",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "020718a7f79e0db2d7cb29a5db12a38c1d21961c3d410eac3309cba0a92c680f"
+  ]
  },
  {
   "lot": "141/3",
@@ -2005,7 +2776,10 @@
   "addr_short": "пер. 1-й Моравский, 21/1",
   "addr_full": "пер. 1-й Моравский, 21/1",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a3cc42cd0ccabe2d7f126465c2f33a3fd86508f27c37ab7eb5c44e3f66f5a611"
+  ]
  },
  {
   "lot": "141/4",
@@ -2013,7 +2787,10 @@
   "addr_short": "пер. 1-й Моравский, 21/2",
   "addr_full": "пер. 1-й Моравский, 21/2",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "229bd78a0270dd832afa4684f4809f02c0e40d77ec6a0cf34ce1089521541421"
+  ]
  },
  {
   "lot": "142/1",
@@ -2021,7 +2798,10 @@
   "addr_short": "пер. 1-й Моравский, 23/1",
   "addr_full": "пер. 1-й Моравский, 23/1",
   "area": "531",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d75ed6687d9396a1dbc6daf123caffc399b3fc6511fa12618c66dae3e44e2105"
+  ]
  },
  {
   "lot": "142/2",
@@ -2029,7 +2809,10 @@
   "addr_short": "пер. 1-й Моравский, 23/2",
   "addr_full": "пер. 1-й Моравский, 23/2",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "930ea5578f723b1c5ad4f604fbbabf6383fe5c7279f6e0b216d8f3e14aed7b1d"
+  ]
  },
  {
   "lot": "142/2/3",
@@ -2037,7 +2820,10 @@
   "addr_short": "пер. 4-й Дунайский, 19/1",
   "addr_full": "пер. 4-й Дунайский, 19/1",
   "area": "1 133",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b3f7c4956b5df574a41fa9e6c3ab8512973e0bd97972add7e2b3999f2b827c4f"
+  ]
  },
  {
   "lot": "142/3",
@@ -2045,7 +2831,10 @@
   "addr_short": "пер. 4-й Дунайский, 8",
   "addr_full": "пер. 4-й Дунайский, 8",
   "area": "992",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "bef5bc9e6731eaa96862aa8c512092ea3cfec22bf74cf89237a8ab9d8639aa77"
+  ]
  },
  {
   "lot": "143/2",
@@ -2053,7 +2842,10 @@
   "addr_short": "пер. 1-й Моравский, 25/1",
   "addr_full": "пер. 1-й Моравский, 25/1",
   "area": "476",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "51c24cd3c2fbf2fd8f0d603939cf738ff92306580288c554f90d13bdf0b7bd06"
+  ]
  },
  {
   "lot": "143/3",
@@ -2061,7 +2853,10 @@
   "addr_short": "пер. 1-й Моравский, 25/2",
   "addr_full": "пер. 1-й Моравский, 25/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0332fd6f957ca44c96c318fcd9e4699348d6b4a07f559a907e64a971a0cc7d40"
+  ]
  },
  {
   "lot": "144/1",
@@ -2069,7 +2864,10 @@
   "addr_short": "пер. 4-й Дунайский, 10/2",
   "addr_full": "пер. 4-й Дунайский, 10/2",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9069b577d3fec2d79f1210b3dab85e6aea806720d49489145612fb45f63b3532"
+  ]
  },
  {
   "lot": "144/2",
@@ -2077,7 +2875,10 @@
   "addr_short": "пер. 4-й Дунайский, 10/1",
   "addr_full": "пер. 4-й Дунайский, 10/1",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "cd525237fb0cd15144bcfb491561e0a53b3479d0e9b48c7cae70a653a41b3786"
+  ]
  },
  {
   "lot": "145/1/2",
@@ -2085,7 +2886,10 @@
   "addr_short": "переулок 1-й Моравский, 27/1",
   "addr_full": "переулок 1-й Моравский, 27/1",
   "area": "448",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "530895887146d35e9154e60536c7d27ba02744af5366f32310b476d3491df821"
+  ]
  },
  {
   "lot": "145/3",
@@ -2093,7 +2897,10 @@
   "addr_short": "пер. 4-й Дунайский, 12/1",
   "addr_full": "пер. 4-й Дунайский, 12/1",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "308b7a12ca4e98b52aae0f86ce29a7bcc1665622cdde866e953117d8f9f63ce1"
+  ]
  },
  {
   "lot": "145/4",
@@ -2101,7 +2908,10 @@
   "addr_short": "пер. 4-й Дунайский, 12/2",
   "addr_full": "пер. 4-й Дунайский, 12/2",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "25ee1216d74df89051f1a7321cfeb319500d8967d9f70f33c04916f7dcc7eda7"
+  ]
  },
  {
   "lot": "146/1",
@@ -2109,7 +2919,10 @@
   "addr_short": "ул. Моравская, 4/1",
   "addr_full": "ул. Моравская, 4/1",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3ca4396ee1749c2202a8300ab16b113269bb27b6635f2d531ca9e9325fa81b6c"
+  ]
  },
  {
   "lot": "146/2",
@@ -2117,7 +2930,10 @@
   "addr_short": "ул. Моравская, 4/2",
   "addr_full": "ул. Моравская, 4/2",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0b0177e53e0904012b92489a53f236f8a92c6c816e61bbf886f06e72084ead01"
+  ]
  },
  {
   "lot": "146/3",
@@ -2125,7 +2941,13 @@
   "addr_short": "ул. Моравская, 6/1/2, 28/1",
   "addr_full": "ул. Моравская, 6/1/2, 28/1",
   "area": "456",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "04ca5fdab7866e81ebbf2f65e86764afb5ec3ca3c19c211e05ad3262b177da6b",
+   "a68f3ecdbce15bde7c2c634474040561ee6cf58a7c66f5ec1c7d70eb984cf7a3",
+   "45866bf4ab7a013598317b7273a3025a6ea3ba1a6a071a94ffc4d013b3ea063b",
+   "c63496ce4ad30e70a7286323d4490d11450679200d0381d56a97fbf80f2183ca"
+  ]
  },
  {
   "lot": "146/4",
@@ -2133,7 +2955,10 @@
   "addr_short": "ул. Моравская, 6/2",
   "addr_full": "ул. Моравская, 6/2",
   "area": "456",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "68fee761d6bd245de6cfd397e4b97e21ec7a84578f3879901b9eaf65ceccc22f"
+  ]
  },
  {
   "lot": "147/1",
@@ -2141,7 +2966,10 @@
   "addr_short": "пер. 1-й Моравский, 2/2",
   "addr_full": "пер. 1-й Моравский, 2/2",
   "area": "716",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "be9df5e41d989e5831ba747ed2090bf887e2b25c18ddacf172d8320b8f2aa926"
+  ]
  },
  {
   "lot": "147/2",
@@ -2149,7 +2977,10 @@
   "addr_short": "пер. 1-й Моравский, 2/1",
   "addr_full": "пер. 1-й Моравский, 2/1",
   "area": "904",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0855852661c06030b26a862a0fd605ce8c0c4cfd2e4b02ff3dcca150f143dfa2"
+  ]
  },
  {
   "lot": "148/1",
@@ -2157,7 +2988,10 @@
   "addr_short": "пер. 1-й Моравский, 4/2",
   "addr_full": "пер. 1-й Моравский, 4/2",
   "area": "611",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0c1e28c2a247f32aee215dd7ad2aaff81e70a2d9ec4cd0b01957bd7c59951a68"
+  ]
  },
  {
   "lot": "148/2",
@@ -2165,7 +2999,10 @@
   "addr_short": "пер. 1-й Моравский, 4/1",
   "addr_full": "пер. 1-й Моравский, 4/1",
   "area": "610",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6ffec1d5c2677f5164c432d0322189dbe9751b3f7a0dcca5e32949f222a73e94"
+  ]
  },
  {
   "lot": "149",
@@ -2173,7 +3010,11 @@
   "addr_short": "пер. 1-й Моравский, 6",
   "addr_full": "пер. 1-й Моравский, 6",
   "area": "1 221",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "406d4742b23221da40b3f1d3130e422bc70d6074af4b23ac0a311ae99be4dd23",
+   "a2686a9642ca5fdf852719567ba09e09fdc7bd21e408983ed53774cbf7ea2667"
+  ]
  },
  {
   "lot": "150/1",
@@ -2181,7 +3022,10 @@
   "addr_short": "пер. 1-й Моравский, 8/2",
   "addr_full": "пер. 1-й Моравский, 8/2",
   "area": "610",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d39a7e0204842373b05749a4ea76a62dae3b1038673b1e44907615f4411ec64b"
+  ]
  },
  {
   "lot": "150/2",
@@ -2189,7 +3033,10 @@
   "addr_short": "пер. 1-й Моравский, 8/1",
   "addr_full": "пер. 1-й Моравский, 8/1",
   "area": "611",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8bb4ed85581869a7828901465e76efcae7673af3a678d2ff7280137550e2d565"
+  ]
  },
  {
   "lot": "151/1",
@@ -2197,7 +3044,10 @@
   "addr_short": "пер. 1-й Моравский, 10/2",
   "addr_full": "пер. 1-й Моравский, 10/2",
   "area": "611",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "42259043114157b2a0edd076a1b1c522847d893d4402fb15893e21973123f3b0"
+  ]
  },
  {
   "lot": "151/2",
@@ -2205,7 +3055,10 @@
   "addr_short": "пер. 1-й Моравский, 10/1",
   "addr_full": "пер. 1-й Моравский, 10/1",
   "area": "611",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "42259043114157b2a0edd076a1b1c522847d893d4402fb15893e21973123f3b0"
+  ]
  },
  {
   "lot": "151/2/1",
@@ -2213,7 +3066,10 @@
   "addr_short": "пер. 1-й Моравский, 10/2",
   "addr_full": "пер. 1-й Моравский, 10/2",
   "area": "610",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "42259043114157b2a0edd076a1b1c522847d893d4402fb15893e21973123f3b0"
+  ]
  },
  {
   "lot": "152/1",
@@ -2221,7 +3077,10 @@
   "addr_short": "пер. 1-й Моравский, 12/2",
   "addr_full": "пер. 1-й Моравский, 12/2",
   "area": "611",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9f84490ba777c0815a7725580ad85e113853be3fd81882b7c366884dbdcc5654"
+  ]
  },
  {
   "lot": "152/2",
@@ -2229,7 +3088,10 @@
   "addr_short": "пер. 3-й Дунайский, 10",
   "addr_full": "пер. 3-й Дунайский, 10",
   "area": "1 498",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "bdd85dedb2d9633738188be339f0a280ef6e5b9fc93da38ad361372c6a89faa4"
+  ]
  },
  {
   "lot": "153/1",
@@ -2237,7 +3099,10 @@
   "addr_short": "пер. 1-й Моравский, 14/2",
   "addr_full": "пер. 1-й Моравский, 14/2",
   "area": "597",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5326323142493bcfa0d1049508cb240141506ecc311989bbb3dcfb9a55c8aa81"
+  ]
  },
  {
   "lot": "153/2",
@@ -2245,7 +3110,11 @@
   "addr_short": "пер. 1-й Моравский, 14/1",
   "addr_full": "пер. 1-й Моравский, 14/1",
   "area": "624",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "48a4ebc766dc52ddef98e128f7f9ce9ed2dbec79300eb4c352c5cf70464b651c",
+   "e7a1a9ade48e00e34ca7554424dd427b8718b52f79113d82e718110fcd024ec9"
+  ]
  },
  {
   "lot": "154/1",
@@ -2253,7 +3122,10 @@
   "addr_short": "пер. 1-й Моравский, 16/2",
   "addr_full": "пер. 1-й Моравский, 16/2",
   "area": "603",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fb66c03b565b17f77ef90b763d8dced16a7054fbb8b3f54aa988d2ef0a1bd2fe"
+  ]
  },
  {
   "lot": "154/2",
@@ -2261,7 +3133,10 @@
   "addr_short": "пер. 1-й Моравский, 16/1",
   "addr_full": "пер. 1-й Моравский, 16/1",
   "area": "618",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "14defd483b3114690d6fcf3307a31f79dc8e873bee04e55ccc20ac05c72fb7f6"
+  ]
  },
  {
   "lot": "155/2",
@@ -2269,7 +3144,10 @@
   "addr_short": "пер. 1-й Моравский, 18/2",
   "addr_full": "пер. 1-й Моравский, 18/2",
   "area": "615",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9d7ae3334bafb7d8d87de05cae30f57e55606fe3c184724f6fc3c10d2c1e3906"
+  ]
  },
  {
   "lot": "156/1",
@@ -2277,7 +3155,10 @@
   "addr_short": "пер. 1-й Моравский, 21/1",
   "addr_full": "пер. 1-й Моравский, 21/1",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "826ba986e70e32df58c6a7c664092c20bc9c4eb74367d3c30eb6eff01613ad28"
+  ]
  },
  {
   "lot": "156/2",
@@ -2285,7 +3166,10 @@
   "addr_short": "ул. Дунайская, 3/2",
   "addr_full": "ул. Дунайская, 3/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d0ece0f710cef4086a6136426c5af60f1a2ff561375bbb6ce947914f67788e69"
+  ]
  },
  {
   "lot": "156/3",
@@ -2293,7 +3177,10 @@
   "addr_short": "ул. Дунайская, 5/1",
   "addr_full": "ул. Дунайская, 5/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fce7e4cfc76c1ea9606594017e5074cca6bc1a8a46038b0c2f5fc98a80ab84c4"
+  ]
  },
  {
   "lot": "157/1",
@@ -2301,7 +3188,10 @@
   "addr_short": "пер. 1-й Моравский, 20/1",
   "addr_full": "пер. 1-й Моравский, 20/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2dfe08efc0ca78d992e1d40ffc45a832e46e9ba25e15941a3b3ef48c73036c2f"
+  ]
  },
  {
   "lot": "157/2",
@@ -2309,7 +3199,10 @@
   "addr_short": "пер. 1-й Моравский, 20/2",
   "addr_full": "пер. 1-й Моравский, 20/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2456cdfdabd2401a1eb84e8ef8cb180084c697aa5d54c69529b9e6371ffbc9aa"
+  ]
  },
  {
   "lot": "157/3",
@@ -2317,7 +3210,10 @@
   "addr_short": "пер. 1-й Моравский, 22/1",
   "addr_full": "пер. 1-й Моравский, 22/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c79b196ffd84a87c4b65d769f48036a162ddc51c252b1c589fff97058c36c137"
+  ]
  },
  {
   "lot": "158/1",
@@ -2325,7 +3221,10 @@
   "addr_short": "пер. 1-й Моравский, 22/2",
   "addr_full": "пер. 1-й Моравский, 22/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c8180bf7afcaa33b6876998946b743cda484a6ff2fedfe17edc0c07465c48df5"
+  ]
  },
  {
   "lot": "158/2",
@@ -2333,7 +3232,10 @@
   "addr_short": "пер. 1-й Моравский, 24/1",
   "addr_full": "пер. 1-й Моравский, 24/1",
   "area": "462",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "136f0324c0991e55fd3af914d217eaa2ded7c8c1b2674c2006ccea207a6d7660"
+  ]
  },
  {
   "lot": "158/3",
@@ -2341,7 +3243,10 @@
   "addr_short": "пер. 1-й Моравский, 24/2",
   "addr_full": "пер. 1-й Моравский, 24/2",
   "area": "462",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "136f0324c0991e55fd3af914d217eaa2ded7c8c1b2674c2006ccea207a6d7660"
+  ]
  },
  {
   "lot": "159/1",
@@ -2349,7 +3254,10 @@
   "addr_short": "пер. 1-й Моравский, 26/1",
   "addr_full": "пер. 1-й Моравский, 26/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b41e5f6f60b9351ef80e2506959e6dc2187756a2adfee28293f95d899872d214"
+  ]
  },
  {
   "lot": "159/2",
@@ -2357,7 +3265,10 @@
   "addr_short": "пер. 1-й Моравский, 26/2",
   "addr_full": "пер. 1-й Моравский, 26/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "cb571077b785350512f70804847938928a0c59363bec11a8c4d511025ed6a98a"
+  ]
  },
  {
   "lot": "159/3",
@@ -2365,7 +3276,11 @@
   "addr_short": "пер. 1-й Моравский, 28/1",
   "addr_full": "пер. 1-й Моравский, 28/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b053df158e09ec0fa59246147ed34b0836942848aaa89176a1b5aa2a1c1912ce",
+   "8d2d08514db63c1a22c9069683822124fa99032bec0188d1e6f29cb3f2e5e4f2"
+  ]
  },
  {
   "lot": "160/1",
@@ -2373,7 +3288,10 @@
   "addr_short": "переулок 1-й Моравский, 28/2",
   "addr_full": "переулок 1-й Моравский, 28/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "136e6b70491320dc90dfda635440ac3c0d9ee0e40b0bf48d3220923836830d34"
+  ]
  },
  {
   "lot": "160/2",
@@ -2381,7 +3299,10 @@
   "addr_short": "пер. 1-й Моравский, 30/1",
   "addr_full": "пер. 1-й Моравский, 30/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a13bd1af376e675aecf902c97da52ba3d587e81542a2005e59a8c1d911e3f1f6"
+  ]
  },
  {
   "lot": "160/3",
@@ -2389,7 +3310,10 @@
   "addr_short": "пер/ 1-й Моравский, 30/2",
   "addr_full": "пер/ 1-й Моравский, 30/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6f13296ce255f99d63a355ccf352e68e4c7db0d30fe4622ad0f3c0ce04759f4f"
+  ]
  },
  {
   "lot": "161/1",
@@ -2397,7 +3321,10 @@
   "addr_short": "пер. 1-й Моравский, 32/1",
   "addr_full": "пер. 1-й Моравский, 32/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2395ff4242ca1f1f86d58f32eae826e3d3d326c64cde2e9083da15bf13b225bd"
+  ]
  },
  {
   "lot": "161/2",
@@ -2405,7 +3332,10 @@
   "addr_short": "пер. 1-й Моравский, 32/2",
   "addr_full": "пер. 1-й Моравский, 32/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2395ff4242ca1f1f86d58f32eae826e3d3d326c64cde2e9083da15bf13b225bd"
+  ]
  },
  {
   "lot": "161/3",
@@ -2413,7 +3343,10 @@
   "addr_short": "пер. 1-й Моравский, 34/2",
   "addr_full": "пер. 1-й Моравский, 34/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f29766d4068ef5aa85cb2c3923b0f673ae9ef2b936e6936e403e1cffd18311fd"
+  ]
  },
  {
   "lot": "162/1",
@@ -2421,7 +3354,10 @@
   "addr_short": "пер. 1-й Моравский, 34/2",
   "addr_full": "пер. 1-й Моравский, 34/2",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "95dd37ddd4e63ca74c61303f0b82f67fbf8ee32a1ff0e3af2255a6b810d118b3"
+  ]
  },
  {
   "lot": "162/2",
@@ -2429,7 +3365,10 @@
   "addr_short": "пер. 1-й Моравский, 36/1",
   "addr_full": "пер. 1-й Моравский, 36/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8e210226dad1c6cbfa228bfddffaee6215aa1ec628adc14622076d90b6f649f0"
+  ]
  },
  {
   "lot": "162/3",
@@ -2437,7 +3376,10 @@
   "addr_short": "пер. 1-й Моравский, 36/2",
   "addr_full": "пер. 1-й Моравский, 36/2",
   "area": "461",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b44800d44624b6855640fcce7412af43e6530fb9765a58633f372a66e462be50"
+  ]
  },
  {
   "lot": "163/1",
@@ -2445,7 +3387,10 @@
   "addr_short": "пер. 1-й Моравский, 38/1",
   "addr_full": "пер. 1-й Моравский, 38/1",
   "area": "463",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5a1f7ffb57984ad95e3b1f951028aa04bdf8701578af335b2399c9539c8c7b2d"
+  ]
  },
  {
   "lot": "163/2",
@@ -2453,7 +3398,10 @@
   "addr_short": "пер. 1-й Моравский, 38/2",
   "addr_full": "пер. 1-й Моравский, 38/2",
   "area": "445",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "932c5bbdd22979347b497f09b01294ff8c765f64c8e654d962d1c4c1026fa9c7"
+  ]
  },
  {
   "lot": "163/3",
@@ -2461,7 +3409,10 @@
   "addr_short": "пер. 1-й Моравский, 40",
   "addr_full": "пер. 1-й Моравский, 40",
   "area": "815",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "57e5acee1d363f7c5d75dc73e4920f92cee4ac1f9f6c7f9dd6604bcdc6510179"
+  ]
  },
  {
   "lot": "164",
@@ -2469,7 +3420,10 @@
   "addr_short": "пер. 2-й Моравский, 1",
   "addr_full": "пер. 2-й Моравский, 1",
   "area": "1 452",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5d7856cfeb4517599bac536b1ba78fc918aca382b49349ec0749eb0b8ddb9ccd"
+  ]
  },
  {
   "lot": "166/1",
@@ -2477,7 +3431,10 @@
   "addr_short": "пер. 2-й Моравский, з/у 5",
   "addr_full": "пер. 2-й Моравский, з/у 5",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c57751fcb99f339554b7d69c585fd4cc46c3a644548d6b2d5562096671e84beb"
+  ]
  },
  {
   "lot": "167/1",
@@ -2485,7 +3442,11 @@
   "addr_short": "пер. 2-й Моравский, 9/1",
   "addr_full": "пер. 2-й Моравский, 9/1",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a5630d63b00df2910a55317488f6f0779f8ad16b52b5d7dfc9cda3d2a0587043",
+   "c62192b63a5a89ea420df5630fbba98ed3dc3377f54bfaf8f64f8cc6bfcc13e7"
+  ]
  },
  {
   "lot": "167/2",
@@ -2493,7 +3454,11 @@
   "addr_short": "пер. 2-й Моравский, 9/2",
   "addr_full": "пер. 2-й Моравский, 9/2",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a5630d63b00df2910a55317488f6f0779f8ad16b52b5d7dfc9cda3d2a0587043",
+   "c62192b63a5a89ea420df5630fbba98ed3dc3377f54bfaf8f64f8cc6bfcc13e7"
+  ]
  },
  {
   "lot": "168/2",
@@ -2501,7 +3466,10 @@
   "addr_short": "пер. 2-й Моравский, 13/1",
   "addr_full": "пер. 2-й Моравский, 13/1",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "30fa40996f6df0c562b82788eadb1c7d57401d6a86d18d62f54096ddfe23f0f0"
+  ]
  },
  {
   "lot": "168/3",
@@ -2509,7 +3477,10 @@
   "addr_short": "пер. 2-й Моравский, 13/2",
   "addr_full": "пер. 2-й Моравский, 13/2",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1cdc928809d6925efb3420cbcb3961c9abdb983a4172c869de5bdeaac8c639be"
+  ]
  },
  {
   "lot": "169/1/2",
@@ -2517,7 +3488,10 @@
   "addr_short": "пер. 2-й Моравский, 15",
   "addr_full": "пер. 2-й Моравский, 15",
   "area": "1 034",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "210ecf37544f2a3c5e50ef24afae98b7d5a8ae6a11cb6596f7452f38dd42f19e"
+  ]
  },
  {
   "lot": "169/3",
@@ -2525,7 +3499,10 @@
   "addr_short": "пер. 2-й Моравский, 17/1",
   "addr_full": "пер. 2-й Моравский, 17/1",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "589d3b0fe773b107f9400b8c92a1b86cda8e37e7b77314221380e4f36eea8104"
+  ]
  },
  {
   "lot": "170/1",
@@ -2533,7 +3510,10 @@
   "addr_short": "пер. 2-й Моравский, 17/2",
   "addr_full": "пер. 2-й Моравский, 17/2",
   "area": "517",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "12941249c2a4ccc6e81626b88c9c7e6be8549b593999a2fb308b45fbb75d0526"
+  ]
  },
  {
   "lot": "170/3",
@@ -2541,7 +3521,10 @@
   "addr_short": "пер. 2-й Моравский, 19/2",
   "addr_full": "пер. 2-й Моравский, 19/2",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7f1fa0f059658c6f3bff523ffd4dfb41f13616704fdbcb6c44bf032380ce3ca5"
+  ]
  },
  {
   "lot": "171/2",
@@ -2549,7 +3532,10 @@
   "addr_short": "пер. 2-й Моравский, 21/1",
   "addr_full": "пер. 2-й Моравский, 21/1",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6a56fae479896aa90848bafd7d6d0e41a767759bf5ff410619d0cc5783aff108"
+  ]
  },
  {
   "lot": "171/3",
@@ -2557,7 +3543,10 @@
   "addr_short": "пер. 2-й Моравский, 23/1",
   "addr_full": "пер. 2-й Моравский, 23/1",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2168487ea10c099a18e3a1b0b6d0bcdd64fbf9f3bc22da6e87e43fc0739f4bcc"
+  ]
  },
  {
   "lot": "172/1",
@@ -2565,7 +3554,12 @@
   "addr_short": "пер. 2-й Моравский, 23/2",
   "addr_full": "пер. 2-й Моравский, 23/2",
   "area": "517",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "020718a7f79e0db2d7cb29a5db12a38c1d21961c3d410eac3309cba0a92c680f",
+   "cc564e39507ee861192ac1e21a39d72ae3f0700ecb8c5369d46f1b976b5ea1b8",
+   "d028366bc5c36f4df0a340d2adf0a99836533ef7066cf23dcc1c86a34ad0b3f2"
+  ]
  },
  {
   "lot": "172/2",
@@ -2573,7 +3567,10 @@
   "addr_short": "пер. 2-й Моравский, 25",
   "addr_full": "пер. 2-й Моравский, 25",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "29062819a49a1bb362d92674e074471690a305193de3369385f639525c65c506"
+  ]
  },
  {
   "lot": "172/3",
@@ -2581,7 +3578,10 @@
   "addr_short": "пер. 2-й Моравский, 25А",
   "addr_full": "пер. 2-й Моравский, 25А",
   "area": "517",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f0e7bb3973d999dd2cffe93f6ccdca085e1cb888a3a09707393962ed877cd9dd"
+  ]
  },
  {
   "lot": "173/1",
@@ -2589,7 +3589,10 @@
   "addr_short": "ул. Дунайская, 5/2",
   "addr_full": "ул. Дунайская, 5/2",
   "area": "420",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "92cb628c1d585ae9be3ca667a9039394ddb7035801a33dc19cc86d4d2cd3c543"
+  ]
  },
  {
   "lot": "173/2",
@@ -2597,7 +3600,10 @@
   "addr_short": "ул. Дунайская, 7/1",
   "addr_full": "ул. Дунайская, 7/1",
   "area": "420",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "930ea5578f723b1c5ad4f604fbbabf6383fe5c7279f6e0b216d8f3e14aed7b1d"
+  ]
  },
  {
   "lot": "173/3",
@@ -2605,7 +3611,10 @@
   "addr_short": "ул. Дунайская, 7/2",
   "addr_full": "ул. Дунайская, 7/2",
   "area": "420",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "816879e98de87a308b338533aa38cb8f19359d4404e28df64efc8ebb114d9bb8"
+  ]
  },
  {
   "lot": "174/1",
@@ -2613,7 +3622,10 @@
   "addr_short": "пер. 2-й Моравский, 27/1",
   "addr_full": "пер. 2-й Моравский, 27/1",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5c0d0047392662022379f931253d62b7392c4a059ff74a9b3303f1abc922e723"
+  ]
  },
  {
   "lot": "174/2",
@@ -2621,7 +3633,10 @@
   "addr_short": "пер. 2-й Моравский, 27/2",
   "addr_full": "пер. 2-й Моравский, 27/2",
   "area": " ",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "9b097f7a821937659c255fb2031a036fa7d3ba483e5a13b49da63896921c8e9d"
+  ]
  },
  {
   "lot": "175/1",
@@ -2629,7 +3644,10 @@
   "addr_short": "пер. 2-й Моравский, 29/1",
   "addr_full": "пер. 2-й Моравский, 29/1",
   "area": "630",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b25550670c8ffca3553988bc5aa6effa3636aad210d688ede5726492e798c093"
+  ]
  },
  {
   "lot": "175/2",
@@ -2637,7 +3655,10 @@
   "addr_short": "пер. 2-й Моравский, 29/2",
   "addr_full": "пер. 2-й Моравский, 29/2",
   "area": "630",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7e26a6a8d77a7e3d74e70c1c6ccb369fdce8f8ac9ae67912959f58a66f4cf43b"
+  ]
  },
  {
   "lot": "176/1",
@@ -2645,7 +3666,10 @@
   "addr_short": "пер. 2-й Моравский, 31/1",
   "addr_full": "пер. 2-й Моравский, 31/1",
   "area": "525",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e7e9d230e25ba98ac7fb7eade9ff3745717f061129ae7dd2e9c0f4f3f01008e2"
+  ]
  },
  {
   "lot": "176/3",
@@ -2653,7 +3677,10 @@
   "addr_short": "пер. 2-й Моравский, 33/1",
   "addr_full": "пер. 2-й Моравский, 33/1",
   "area": "525",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8afdb61f4079a72c52b25a6ad260ef5720d096520edf6f0f0f1f531f07e733fd"
+  ]
  },
  {
   "lot": "177/1",
@@ -2661,7 +3688,10 @@
   "addr_short": "пер. 2-й Моравский, 33/2",
   "addr_full": "пер. 2-й Моравский, 33/2",
   "area": "525",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "78f391d6f4832c0d3fd37ca5bf1b00b468fe737472ee07e7a0daf1b7ebaaea3a"
+  ]
  },
  {
   "lot": "177/2",
@@ -2669,7 +3699,10 @@
   "addr_short": "пер. 2-й Моравский, 35/1",
   "addr_full": "пер. 2-й Моравский, 35/1",
   "area": "525",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e3f114dc99821883c0eef56d802350d5a95a6a9ae318f65e57a2f5543bbe6507"
+  ]
  },
  {
   "lot": "177/3",
@@ -2677,7 +3710,10 @@
   "addr_short": "пер. 1-й Моравский, 20/1",
   "addr_full": "пер. 1-й Моравский, 20/1",
   "area": "462",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8d03a55b7dfc4e20d29e3b6a124a7f7e9b7a3449974af9b8fba16c1c6aaab05f"
+  ]
  },
  {
   "lot": "178/1",
@@ -2685,7 +3721,10 @@
   "addr_short": "пер. 2-й Моравский, 37/1",
   "addr_full": "пер. 2-й Моравский, 37/1",
   "area": "629",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f39c955bde27167d689150d273a4a52c33f730c95ea8e62d00630bb7a56810bd"
+  ]
  },
  {
   "lot": "178/2",
@@ -2693,7 +3732,10 @@
   "addr_short": "пер. 2-й Моравский, 37/2",
   "addr_full": "пер. 2-й Моравский, 37/2",
   "area": "629",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "610ccc33424cd494a42e6466599c76f733693d2fe40074e799eddbbe938cb5f6"
+  ]
  },
  {
   "lot": "178/3",
@@ -2701,7 +3743,10 @@
   "addr_short": "пер. 2-й Моравский, з/у 39/1",
   "addr_full": "пер. 2-й Моравский, з/у 39/1",
   "area": "629",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f132e9d35c0baa9a5a15ca5e148a0ec33aea862324c72e76e8a1971bbb2dfa90"
+  ]
  },
  {
   "lot": "178/4",
@@ -2709,7 +3754,10 @@
   "addr_short": "пер. 2-й Моравский, 39/2",
   "addr_full": "пер. 2-й Моравский, 39/2",
   "area": "631",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0bb1a58ae4143ce22cc69d431373045f49daf1df239946e841c5cee879f055e1"
+  ]
  },
  {
   "lot": "181/1",
@@ -2717,7 +3765,10 @@
   "addr_short": "пер. 2-й Моравский, 2/1",
   "addr_full": "пер. 2-й Моравский, 2/1",
   "area": "737",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d66b0d7bf34e21e0e0648cc9c74e3a1d11431a71f9b8a8b41dde8ffc59a60b44"
+  ]
  },
  {
   "lot": "181/2",
@@ -2725,7 +3776,10 @@
   "addr_short": "пер. 2-й Моравский, 2/2",
   "addr_full": "пер. 2-й Моравский, 2/2",
   "area": "737",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "28e0e4690615aae8131c1deeb04c588e162a635ec8be4e66908d0fa2022e9184"
+  ]
  },
  {
   "lot": "182/1",
@@ -2733,7 +3787,10 @@
   "addr_short": "пер/ 2-й Моравский, 4/1",
   "addr_full": "пер/ 2-й Моравский, 4/1",
   "area": "459",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2a2437380a47f9d9ab31fcca6e1ad77855d8be694862f071d373c49fedbcec48"
+  ]
  },
  {
   "lot": "182/2",
@@ -2741,7 +3798,10 @@
   "addr_short": "пер. 2-й Моравский, 4/2",
   "addr_full": "пер. 2-й Моравский, 4/2",
   "area": "460",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8aff70caaaf39dafe89ebabe0fa7caec0517f8bfe70a28e17a71ef36a245ae86"
+  ]
  },
  {
   "lot": "182/3",
@@ -2749,7 +3809,10 @@
   "addr_short": "пер. 2-й Моравский, 6/1",
   "addr_full": "пер. 2-й Моравский, 6/1",
   "area": "218",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "06231926e6d2980b1d12a47cef6e95133f2b60e1380a187bbea3bf1d51894aa2"
+  ]
  },
  {
   "lot": "182/4",
@@ -2757,7 +3820,10 @@
   "addr_short": "пер. 2-й Моравский, 6",
   "addr_full": "пер. 2-й Моравский, 6",
   "area": "241",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "368a424c0ff068fca26c2bb6f6597db4a62e3b5c43dc0647749997adbc8dd5c0"
+  ]
  },
  {
   "lot": "183/2",
@@ -2765,7 +3831,10 @@
   "addr_short": "пер. 2-й Моравский, 8/1",
   "addr_full": "пер. 2-й Моравский, 8/1",
   "area": "509",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "ba6c436cde9588d413aab6b8c66a343a98f691a9fa14ec3687cc8ac923d717d4"
+  ]
  },
  {
   "lot": "183/3",
@@ -2773,7 +3842,10 @@
   "addr_short": "пер. 2-й Моравский, 8/2",
   "addr_full": "пер. 2-й Моравский, 8/2",
   "area": "549",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a1071a0733ef4a295940c954ff321b80ba64df2d21f03a9e2b54dd0cda48512d"
+  ]
  },
  {
   "lot": "184/1",
@@ -2781,7 +3853,10 @@
   "addr_short": "пер. 2-й Моравский, 10/2",
   "addr_full": "пер. 2-й Моравский, 10/2",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "4f7dbebe268b1baaaca9cc3177b05f9238de1e0dad4e9f9a7c6b9e626681d8b7"
+  ]
  },
  {
   "lot": "184/2",
@@ -2789,7 +3864,10 @@
   "addr_short": "пер. 2-й Моравский, 10/1",
   "addr_full": "пер. 2-й Моравский, 10/1",
   "area": "400",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "93c98f6337c47e0bf3633a0b7a2fcd94ba4334df2319c2159582ec7bf2f1f8a8"
+  ]
  },
  {
   "lot": "184/3",
@@ -2797,7 +3875,10 @@
   "addr_short": "пер. 3-й Моравский, 10/1",
   "addr_full": "пер. 3-й Моравский, 10/1",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7b38d1995d79e7f5691f32dc4a69f70ec007271bde7234645f9db15ad5e314ad"
+  ]
  },
  {
   "lot": "184/4",
@@ -2805,7 +3886,10 @@
   "addr_short": "пер. 3-й Моравский, 10/2",
   "addr_full": "пер. 3-й Моравский, 10/2",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "db70dbee4dcd10ef7633157a9d2bda0f5ed06345c91a0746a459d1417172b443"
+  ]
  },
  {
   "lot": "185/1",
@@ -2813,7 +3897,10 @@
   "addr_short": "пер. 2-й Моравский, 12/2",
   "addr_full": "пер. 2-й Моравский, 12/2",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "043479b2accc1fa2af71517f1088f1e020735493e70dfb6db07ab50932831d0f"
+  ]
  },
  {
   "lot": "185/2",
@@ -2821,7 +3908,10 @@
   "addr_short": "пер. 2-й Моравский, 12/1",
   "addr_full": "пер. 2-й Моравский, 12/1",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0ce06509314d22bedc052414b741f9b21d4b761e2372a68f50e4f71c311d8db0"
+  ]
  },
  {
   "lot": "185/3",
@@ -2829,7 +3919,10 @@
   "addr_short": "пер. 3-й Моравский, з/у 8/2",
   "addr_full": "пер. 3-й Моравский, з/у 8/2",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9217321eccca617b18da76d8a892e224f670d94be980c8f1a2762682c15832b9"
+  ]
  },
  {
   "lot": "185/4",
@@ -2837,7 +3930,10 @@
   "addr_short": "пер. 3-й Моравский, 8/1",
   "addr_full": "пер. 3-й Моравский, 8/1",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9071d519d3d1bea00e6fa857918118fed22e811c4100b5e3937d6d06450a425a"
+  ]
  },
  {
   "lot": "186/1",
@@ -2845,7 +3941,10 @@
   "addr_short": "пер. 2-й Моравский, 14/2",
   "addr_full": "пер. 2-й Моравский, 14/2",
   "area": "401",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "371dd88c2f30036ae538739cd383ba66732120a771d035efa48147f3383a6ad9"
+  ]
  },
  {
   "lot": "186/2",
@@ -2853,7 +3952,10 @@
   "addr_short": "пер. 2-й Моравский, 14/1",
   "addr_full": "пер. 2-й Моравский, 14/1",
   "area": "405",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "baaa008f9f40e0e64e5d9c4947879ea16b5147c765fe6383601c9ee89ce7940a"
+  ]
  },
  {
   "lot": "186/3",
@@ -2861,7 +3963,11 @@
   "addr_short": "пер. 3-й Моравский, 6/2",
   "addr_full": "пер. 3-й Моравский, 6/2",
   "area": "380",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "a9e24156ac662a917ea60265d6c744913ab015be582623a6e9086012dcb5efbd",
+   "e3eeb93a5336ca489396ebc671cc8778338ba5a79ffd66f33c9cf130ede78570"
+  ]
  },
  {
   "lot": "186/4",
@@ -2869,7 +3975,11 @@
   "addr_short": "пер. 3-й Моравский, 6/1",
   "addr_full": "пер. 3-й Моравский, 6/1",
   "area": "382",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "1342745da238525a3e6d5439b969bf9b4a7add42ca50a4a7a4daa505ac9a5405",
+   "56366ccc3e9d6adfb3a1f0b9c86befa034884a64864066277e2da53df382c0b7"
+  ]
  },
  {
   "lot": "187/1",
@@ -2877,7 +3987,10 @@
   "addr_short": "пер. 2-й Моравский, 16/2",
   "addr_full": "пер. 2-й Моравский, 16/2",
   "area": "400",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "d799c7cfae92d6cf4de439321e557e90d7d2628e6d1b1b3eecace95e6600ec47"
+  ]
  },
  {
   "lot": "187/2",
@@ -2885,7 +3998,10 @@
   "addr_short": "пер. 2-й Моравский, 16/1",
   "addr_full": "пер. 2-й Моравский, 16/1",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "39508fb11ca878528a37b95098d1cd8c6943c466ff8abebcf43e097042eda225"
+  ]
  },
  {
   "lot": "187/4",
@@ -2893,7 +4009,10 @@
   "addr_short": "пер. 3-й Моравский, 4/1",
   "addr_full": "пер. 3-й Моравский, 4/1",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5d0f929a7e33e458e676e64265253077e631fcdb679cd7e9580b1f2eda14011e"
+  ]
  },
  {
   "lot": "188/1",
@@ -2901,7 +4020,11 @@
   "addr_short": "пер. 2-й Моравский, 18/2",
   "addr_full": "пер. 2-й Моравский, 18/2",
   "area": "400",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "5f7be24536e4e8dfec08363e16af96892bf843601cf43ea444159fdcf1e32b3a",
+   "c8c6f4c91604f9a50131218c04981a0639afbfff318093e3116125592bfd2782"
+  ]
  },
  {
   "lot": "188/2",
@@ -2909,7 +4032,10 @@
   "addr_short": "пер. 2-й Моравский, 18/1",
   "addr_full": "пер. 2-й Моравский, 18/1",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e398672ed55badad35a363845dd971b4a7bf8cf385129c18074719be22636300"
+  ]
  },
  {
   "lot": "188/3",
@@ -2917,7 +4043,10 @@
   "addr_short": "пер. 3-й Моравский, 2/1",
   "addr_full": "пер. 3-й Моравский, 2/1",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fa953c54bc793e37ad72e3f909e1c9adf15562472dd0dc987529a7354d99dcac"
+  ]
  },
  {
   "lot": "188/4",
@@ -2925,7 +4054,10 @@
   "addr_short": "пер. 3-й Моравский, 2/2",
   "addr_full": "пер. 3-й Моравский, 2/2",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b6c3c1396753180c4180ed7b988aabafb169b9f17f3ea9af0eb796ea25ffa6fc"
+  ]
  },
  {
   "lot": "189/1",
@@ -2933,7 +4065,10 @@
   "addr_short": "пер. 2-й Моравский, 20/1",
   "addr_full": "пер. 2-й Моравский, 20/1",
   "area": "515",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f19c9c265958851060925f7a61ddf1035bb2069d18c0b3d8cc4cd66b85b9af1c"
+  ]
  },
  {
   "lot": "189/2",
@@ -2941,7 +4076,10 @@
   "addr_short": "пер. 2-й Моравский, 20/2",
   "addr_full": "пер. 2-й Моравский, 20/2",
   "area": "514",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6cfd9b40ee317b833f425d885c296a884d28da226a5de5c872370927283648e2"
+  ]
  },
  {
   "lot": "189/3",
@@ -2949,7 +4087,10 @@
   "addr_short": "пер. 2-й Моравский, 22/1",
   "addr_full": "пер. 2-й Моравский, 22/1",
   "area": "514",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ee62ece0bf7f2a44177574d8425685f4ed5969ae00c1ef6a951e135e4a093047"
+  ]
  },
  {
   "lot": "189/3",
@@ -2957,7 +4098,10 @@
   "addr_short": "ул. Дунайская, 4/1",
   "addr_full": "ул. Дунайская, 4/1",
   "area": "854",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "66a58f1eee7e4a772708c2a5e45d3dbf1bf211d485f301fb2c2ae061aa2cb315"
+  ]
  },
  {
   "lot": "190/1",
@@ -2965,7 +4109,10 @@
   "addr_short": "пер. 2-й Моравский, 22/2",
   "addr_full": "пер. 2-й Моравский, 22/2",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "4b21595b2e9add1b63d17a159ee4bbca39d00c018a29b323d6efa36cae535eb2"
+  ]
  },
  {
   "lot": "190/2",
@@ -2973,7 +4120,10 @@
   "addr_short": "пер. 2-й Моравский, 24/1",
   "addr_full": "пер. 2-й Моравский, 24/1",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0ae0cee7bbf0b626e4f6302c369b0ce7b89019541ec4de1e9859641df21f9a7f"
+  ]
  },
  {
   "lot": "190/3",
@@ -2981,7 +4131,10 @@
   "addr_short": "пер. 2-й Моравский, 24/2",
   "addr_full": "пер. 2-й Моравский, 24/2",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8c3be2268c9f83045097c43e0a5f7f0b94ee72fa45e3b863640a6aa021a1a351"
+  ]
  },
  {
   "lot": "191/1",
@@ -2989,7 +4142,11 @@
   "addr_short": "пер. 2-й Моравский, 26",
   "addr_full": "пер. 2-й Моравский, 26",
   "area": "1 100",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e01cfcabecdb8cc6abc9333bd7059346ab102e8d93ba86b6b670fbcedd642900",
+   "fa9f625116dd048fa86f52729e7e98c0522cd5f23131ad59c4e4e6832af996cb"
+  ]
  },
  {
   "lot": "191/2",
@@ -2997,7 +4154,10 @@
   "addr_short": "ул. Двинская, 1",
   "addr_full": "ул. Двинская, 1",
   "area": "1 095",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7b9ec4b0183286349647ca7d1fe02e6ff665ade2124846c0e9132099c264b4f7"
+  ]
  },
  {
   "lot": "193/1",
@@ -3005,7 +4165,10 @@
   "addr_short": "ул. Моравская, 14/2",
   "addr_full": "ул. Моравская, 14/2",
   "area": "675",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "008ff6ca6de24177f2ea84c9c1fd01270c9249bf11a550d34d0612912e757efc"
+  ]
  },
  {
   "lot": "193/2",
@@ -3013,7 +4176,10 @@
   "addr_short": "ул. Моравская, 14/1",
   "addr_full": "ул. Моравская, 14/1",
   "area": "697",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e512eef481a72197525c5469f1cd5f0f928ab06356ec64df367603da15cb437a"
+  ]
  },
  {
   "lot": "194/1",
@@ -3021,7 +4187,10 @@
   "addr_short": "ул. Моравская, 16/2",
   "addr_full": "ул. Моравская, 16/2",
   "area": "639",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1550602f7753f6cdca0b59fa33a3d308683e78d4cafc621795798a0f0d9c40d2"
+  ]
  },
  {
   "lot": "194/2",
@@ -3029,7 +4198,10 @@
   "addr_short": "ул. Моравская, 16/1",
   "addr_full": "ул. Моравская, 16/1",
   "area": "646",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "56cc721fe7ef8f8e22691cefba78a7e421bd59248e897d0838a137e8f321fee4"
+  ]
  },
  {
   "lot": "195/1",
@@ -3037,7 +4209,10 @@
   "addr_short": "ул. Моравская, 1",
   "addr_full": "ул. Моравская, 1",
   "area": "699",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "90871ee604faf5034f24fa747d6a846aea34665a1b4a27544e7fdde5401ea28c"
+  ]
  },
  {
   "lot": "195/2",
@@ -3045,7 +4220,10 @@
   "addr_short": "ул. Моравская, 1А",
   "addr_full": "ул. Моравская, 1А",
   "area": "800",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c86dea787fb8ac08d78fecd7b7da355bc021576305474fd6cae9cfd205017309"
+  ]
  },
  {
   "lot": "196/1",
@@ -3053,7 +4231,10 @@
   "addr_short": "ул. Моравская, 3/1",
   "addr_full": "ул. Моравская, 3/1",
   "area": "606",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1d4488db530b05157101a46185c65ff23ecf4645a2eb450efa3d345162599c12"
+  ]
  },
  {
   "lot": "196/2",
@@ -3061,7 +4242,10 @@
   "addr_short": "ул. Моравская, 3/2",
   "addr_full": "ул. Моравская, 3/2",
   "area": "606",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "345ae714e0cf8f2b4ff1e18c79d043ac2a135e9e5d9b1bddb7ef56428fe012d2"
+  ]
  },
  {
   "lot": "202/1",
@@ -3069,7 +4253,10 @@
   "addr_short": "ул. Дунайская, 9/1",
   "addr_full": "ул. Дунайская, 9/1",
   "area": "511",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "45463d774513b5a89044d28fc92c7268e1c77e68d2d85d86f5574277e969765c"
+  ]
  },
  {
   "lot": "202/2",
@@ -3077,7 +4264,10 @@
   "addr_short": "ул. Дунайская, 9/2",
   "addr_full": "ул. Дунайская, 9/2",
   "area": "509",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "087cc04cd1fd9135d3608fd44aa4cf84f800b6ff5600682d0919395dcaa55cb8"
+  ]
  },
  {
   "lot": "202/3",
@@ -3085,7 +4275,10 @@
   "addr_short": "пер. 2-й Двинский, 13",
   "addr_full": "пер. 2-й Двинский, 13",
   "area": "510",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "11fbfa77908d2a882ad8e6069a284959f43762fa479ba81c9d0827346d5c515f"
+  ]
  },
  {
   "lot": "203",
@@ -3093,7 +4286,10 @@
   "addr_short": "ул. Двинская, 2",
   "addr_full": "ул. Двинская, 2",
   "area": "1 008",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9586bb4ab0b17185a93dbdcfbccaec54e5c48bef26c4cf4c205d94a03e435404"
+  ]
  },
  {
   "lot": "203/3",
@@ -3101,7 +4297,10 @@
   "addr_short": "ул. Двинская, 4/1",
   "addr_full": "ул. Двинская, 4/1",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "76be86f3c609a363f1ba3578006551e36f660125dc583b4412ad12e2dde95154"
+  ]
  },
  {
   "lot": "204",
@@ -3109,7 +4308,10 @@
   "addr_short": "ул. Двинская, 3",
   "addr_full": "ул. Двинская, 3",
   "area": "2 140",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2b900cca685273086f49989b862ed4f51e9356d4ffb9d5e6e713c32908654cf9"
+  ]
  },
  {
   "lot": "205",
@@ -3117,7 +4319,10 @@
   "addr_short": "ул. Моравская, 18Б",
   "addr_full": "ул. Моравская, 18Б",
   "area": "550",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d7c2a0665b6854f969251c4aeeb864d31c8e7dc09c16286a40f57caf86fc6eb9"
+  ]
  },
  {
   "lot": "205/2",
@@ -3125,7 +4330,10 @@
   "addr_short": "ул. Моравская, 18А",
   "addr_full": "ул. Моравская, 18А",
   "area": "570",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2896b10bc2b1489e0bea42d48622634b4a4e6756b4af405f6450d294402fa1dc"
+  ]
  },
  {
   "lot": "205/3",
@@ -3133,7 +4341,10 @@
   "addr_short": "ул. Моравская, 18",
   "addr_full": "ул. Моравская, 18",
   "area": "539",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b816028ad50d0e80a070ee7e348aafa864046faa06212c88618487aa528f0efc"
+  ]
  },
  {
   "lot": "206",
@@ -3141,7 +4352,10 @@
   "addr_short": "ул. Моравская, 20",
   "addr_full": "ул. Моравская, 20",
   "area": "1 394",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6a023fd5e5438b3712cbcfd2470350d0502316e3cfebdf934dc1d67fd0ea7102"
+  ]
  },
  {
   "lot": "207/3",
@@ -3149,7 +4363,10 @@
   "addr_short": "пер. 3-й Моравский, 11/2",
   "addr_full": "пер. 3-й Моравский, 11/2",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "957b8132e4c1c077391812bcf1fae00329e52b4101dcb715375559c102768154"
+  ]
  },
  {
   "lot": "207/4",
@@ -3157,7 +4374,10 @@
   "addr_short": "пер. 3-й Моравский, 11/1",
   "addr_full": "пер. 3-й Моравский, 11/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0e0e85a2e63f4f9d73bc2c5bcbfcd748e6a179a1858c62af14cad74756725a7c"
+  ]
  },
  {
   "lot": "207/6",
@@ -3165,7 +4385,10 @@
   "addr_short": "пер. 3-й Моравский, 9/1",
   "addr_full": "пер. 3-й Моравский, 9/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b0bcb96a11290c7633d98a197bea38b7e6abd1ca329a0e236169e617ecccaa00"
+  ]
  },
  {
   "lot": "207/7",
@@ -3173,7 +4396,10 @@
   "addr_short": "пер. 3-й Моравский, 7/2",
   "addr_full": "пер. 3-й Моравский, 7/2",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0c2757c9018b2cef1bc82b26a8be441830e6609ce8ecadead6cace3e8a0d3bd2"
+  ]
  },
  {
   "lot": "207/8",
@@ -3181,7 +4407,10 @@
   "addr_short": "пер. 3-й Моравский, 7/1",
   "addr_full": "пер. 3-й Моравский, 7/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d3b417e87490a9254048a40d9b2c7332f8fcce7c7b0121e6f4ceca1c4a744a49"
+  ]
  },
  {
   "lot": "207/9",
@@ -3189,7 +4418,10 @@
   "addr_short": "пер. 3-й Моравский, 5/2",
   "addr_full": "пер. 3-й Моравский, 5/2",
   "area": "161",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "807c13a283395966c3961d102dcd0c550c507bd39792b6f25ed608758b9d1b76"
+  ]
  },
  {
   "lot": "207/10",
@@ -3197,7 +4429,10 @@
   "addr_short": "пер. 3-й Моравский, 5/1",
   "addr_full": "пер. 3-й Моравский, 5/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "cd3b36766280d31df2ae78b3297ff50017b373af0cce6648f349039c12ef6c06"
+  ]
  },
  {
   "lot": "207/11",
@@ -3205,7 +4440,10 @@
   "addr_short": "пер. 3-й Моравский, 3/2",
   "addr_full": "пер. 3-й Моравский, 3/2",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7cac4a75525bb2c0f81d6a47bf78ac08c7291a83f599333c756062e3759baa4e"
+  ]
  },
  {
   "lot": "207/13",
@@ -3213,7 +4451,10 @@
   "addr_short": "пер. 3-й Моравский, 1/2",
   "addr_full": "пер. 3-й Моравский, 1/2",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fdb2d040aff9ded59a49af09031c341e92be83533ea1b1287121c323daffe83c"
+  ]
  },
  {
   "lot": "207/14",
@@ -3221,7 +4462,10 @@
   "addr_short": "пер. 3-й Моравский, 1/1",
   "addr_full": "пер. 3-й Моравский, 1/1",
   "area": "169",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c331bf0024b05a12b8b50573531974a1dd3593dc8625f6b6ce5cd548c707a237"
+  ]
  },
  {
   "lot": "207/15",
@@ -3229,7 +4473,10 @@
   "addr_short": "ул. Моравская, 5/1",
   "addr_full": "ул. Моравская, 5/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0e51e040e13ddaa85a54310a3c43b96c55ff36192a2eea0f8c21b673537a7b7b"
+  ]
  },
  {
   "lot": "207/17",
@@ -3237,7 +4484,10 @@
   "addr_short": "ул. Моравская, 7/1",
   "addr_full": "ул. Моравская, 7/1",
   "area": "159",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5b5e12cdea3a9b9702473779aa33155913eadf416f324086817c7317e041c930"
+  ]
  },
  {
   "lot": "207/18",
@@ -3245,7 +4495,10 @@
   "addr_short": "ул. Моравская, 7/2",
   "addr_full": "ул. Моравская, 7/2",
   "area": "162",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b18c227fee1d3182cfaa6bc69a154e869023a377312eeb5db37ae60ddd69baa1"
+  ]
  },
  {
   "lot": "207/21",
@@ -3253,7 +4506,10 @@
   "addr_short": "ул. Моравская, 11/1",
   "addr_full": "ул. Моравская, 11/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "21352f112e5b642a702c1c05bcf62801ebefeb6ac9cc7b0283e82f7c0563b0f9"
+  ]
  },
  {
   "lot": "207/22",
@@ -3261,7 +4517,10 @@
   "addr_short": "ул. Моравская, 11/2",
   "addr_full": "ул. Моравская, 11/2",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9fc683f7c9f690149585f86c860887065cc6c3b992273fcd3d137dd675390392"
+  ]
  },
  {
   "lot": "207/23",
@@ -3269,7 +4528,10 @@
   "addr_short": "ул. Моравская, 13/1",
   "addr_full": "ул. Моравская, 13/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "aeeb837461f11ef2a538ef8c12c9d315182c67d20f5f142baf1e62c02efe9b5b"
+  ]
  },
  {
   "lot": "207/25",
@@ -3277,7 +4539,10 @@
   "addr_short": "ул. Моравская, 15/1",
   "addr_full": "ул. Моравская, 15/1",
   "area": "161",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "17479d25ec5cd28a4bef3da2811c4678beeb42ac4c6e841952f9404dd6c42268"
+  ]
  },
  {
   "lot": "207/30",
@@ -3285,7 +4550,11 @@
   "addr_short": "улица Моравская, 22/2",
   "addr_full": "улица Моравская, 22/2",
   "area": "191",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "c1d431b2e2cbc8256d01682015ba3b870c175ccbd7559ef21e1cccca0b6d69dd",
+   "97293d6bb0c2cb04db9559e9301c325fecdc62cc8890dc5f13372bda9494fb74"
+  ]
  },
  {
   "lot": "207/31",
@@ -3293,7 +4562,10 @@
   "addr_short": "ул. Моравская, 24/1",
   "addr_full": "ул. Моравская, 24/1",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3267c0da1d17388b1c2823c90b3b588b8ba0a5353f9e19e4bb56047b1ab7a4b1"
+  ]
  },
  {
   "lot": "207/32",
@@ -3301,7 +4573,10 @@
   "addr_short": "ул. Моравская, 24/2",
   "addr_full": "ул. Моравская, 24/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e28a47c7595788c6cbaa15066f2ad546d0570f8b526432d3cadfb83b6d8100a8"
+  ]
  },
  {
   "lot": "207/33",
@@ -3309,7 +4584,10 @@
   "addr_short": "ул. Моравская, 26/1",
   "addr_full": "ул. Моравская, 26/1",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "def9891c7fd2034ef8f1f700bf146ba0bbb15978cfab400c2930322d1c589dca"
+  ]
  },
  {
   "lot": "207/34",
@@ -3317,7 +4595,10 @@
   "addr_short": "ул. Моравская, 26/2, 10",
   "addr_full": "ул. Моравская, 26/2, 10",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6b844e768fab33d27ed5c768b959dbcc218145109e03d0b046186c35ad9e2d3f"
+  ]
  },
  {
   "lot": "207/36",
@@ -3325,7 +4606,8 @@
   "addr_short": "ул. Моравская, 28/2",
   "addr_full": "ул. Моравская, 28/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": []
  },
  {
   "lot": "207/37",
@@ -3333,7 +4615,10 @@
   "addr_short": "улица Моравская, 30/1",
   "addr_full": "улица Моравская, 30/1",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ca0678de74609e58b4faffab21fc44202f3f8b93b57f3fa4f2bb8948be9c5527"
+  ]
  },
  {
   "lot": "207/38",
@@ -3341,7 +4626,10 @@
   "addr_short": "пер. 2-й Моравский, 24/1",
   "addr_full": "пер. 2-й Моравский, 24/1",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "507f3654a10a6ecfaeafd3eb7ac4217cf645b8a996125bfe203945f95d80a888"
+  ]
  },
  {
   "lot": "207/39",
@@ -3349,7 +4637,10 @@
   "addr_short": "ул. Моравская, 32/1",
   "addr_full": "ул. Моравская, 32/1",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "06d41d1374e9ef398a827b1d51da0926a31f2c36d76da85f7b6d32c5abc3d0ba"
+  ]
  },
  {
   "lot": "207/40",
@@ -3357,7 +4648,10 @@
   "addr_short": "ул. Моравская, 32/2",
   "addr_full": "ул. Моравская, 32/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b6b2337722f03b6c27b17385b0dfbe5fdbc63f2f543e8cb82dfaea83871d6e43"
+  ]
  },
  {
   "lot": "207/41",
@@ -3365,7 +4659,10 @@
   "addr_short": "ул. Моравская, 34/2",
   "addr_full": "ул. Моравская, 34/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e426e1574bddd2489df5c0eac5a1910552584625ff7131cadaa15819386ada02"
+  ]
  },
  {
   "lot": "207/42",
@@ -3373,7 +4670,10 @@
   "addr_short": "ул. Моравская, 34/1",
   "addr_full": "ул. Моравская, 34/1",
   "area": "201",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b007f5abcc38513e7045a7dd795145d14588145802dcb357bfdef2929cd03d35"
+  ]
  },
  {
   "lot": "207/43",
@@ -3381,7 +4681,10 @@
   "addr_short": "пер/ 3-й Моравский, 15/1",
   "addr_full": "пер/ 3-й Моравский, 15/1",
   "area": "201",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ab40394d69dde05bf4b395cbdb3c772fb188437de13dfb1ca6bb9b6736499e95"
+  ]
  },
  {
   "lot": "207/44",
@@ -3389,7 +4692,10 @@
   "addr_short": "пер. 3-й Моравский, 15/2",
   "addr_full": "пер. 3-й Моравский, 15/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fa71a8303a9895e37f4ea1a6275d0a325b8b600cab382f37ea88066f21a5ec05"
+  ]
  },
  {
   "lot": "207/45",
@@ -3397,7 +4703,11 @@
   "addr_short": "пер. 3-й Моравский, 17/1",
   "addr_full": "пер. 3-й Моравский, 17/1",
   "area": "191",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "ca913255b033830bc44ebece448e26303d08f9014b8f318d13db9ec2107b6d95",
+   "b7262fb80970174a2043f2abcd99ee8827c6657279edd21d294ede14a3a654c1"
+  ]
  },
  {
   "lot": "207/46",
@@ -3405,7 +4715,10 @@
   "addr_short": "пер. 3-й Моравский, 17/2",
   "addr_full": "пер. 3-й Моравский, 17/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "824020046b80e3daea4ccc66d9104633556afd4078fde9579b41dd35dbf749c5"
+  ]
  },
  {
   "lot": "207/49",
@@ -3413,7 +4726,11 @@
   "addr_short": "пер. 3-й Моравский, 21/1",
   "addr_full": "пер. 3-й Моравский, 21/1",
   "area": "191",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "13d39ba05a09037aa3f0bc56e55b772c931b7d5fb9b42f494ba22e4691036bf4",
+   "b62f73ce83b1911768ad99bbda84cf63c3522c37330fdb9631365ab415a6fbaf"
+  ]
  },
  {
   "lot": "207/50",
@@ -3421,7 +4738,10 @@
   "addr_short": "пер. 3-й Моравский, 21/2",
   "addr_full": "пер. 3-й Моравский, 21/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "90f8484ab419a3af1e177f29a6e413d3c0532132ead7aae94f68382b60462581"
+  ]
  },
  {
   "lot": "207/51",
@@ -3429,7 +4749,10 @@
   "addr_short": "пер. 3-й Моравский, 23/1",
   "addr_full": "пер. 3-й Моравский, 23/1",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "df71e26ba3845d09022c6a210e3e12ed514c313480734b192631ae58c643d4c0"
+  ]
  },
  {
   "lot": "207/52",
@@ -3437,7 +4760,10 @@
   "addr_short": "пер. 3-й Моравский, 23/2",
   "addr_full": "пер. 3-й Моравский, 23/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "256d672a80ffd3f56af8df84062ef21e96e9ddc312a42da4b63902be5a76983c"
+  ]
  },
  {
   "lot": "207/54",
@@ -3445,7 +4771,11 @@
   "addr_short": "пер. 3-й Моравский, 25/2",
   "addr_full": "пер. 3-й Моравский, 25/2",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0b185189dd2fd32f7e9940a76dcf81e615c13a22d86eb8586f2ad51cbe0af0b7",
+   "2b7a4ca2313af5d00913dcd9eab2e14bf80878ff1b8a196748534a9ecc51a845"
+  ]
  },
  {
   "lot": "207/55",
@@ -3453,7 +4783,10 @@
   "addr_short": "пер. 3-й Моравский, 27/1",
   "addr_full": "пер. 3-й Моравский, 27/1",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "49b330aa7956b40d7c970f33c86505f50e6c92a04fe6a7d16b70076013c7731c"
+  ]
  },
  {
   "lot": "207/56",
@@ -3461,7 +4794,10 @@
   "addr_short": "пер. 3-й Моравский, 27/2",
   "addr_full": "пер. 3-й Моравский, 27/2",
   "area": "201",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a49866198ca5309aaae2c726ca6318c6f63dce9b043647afb6d8984de2aa72f5"
+  ]
  },
  {
   "lot": "212/1",
@@ -3469,7 +4805,10 @@
   "addr_short": "ул. Дунайская, 11/2",
   "addr_full": "ул. Дунайская, 11/2",
   "area": "510",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a70876971d1685511999708faf073705d4a4b30f06e0194d43ce9e5507e19ebe"
+  ]
  },
  {
   "lot": "212/2",
@@ -3477,7 +4816,10 @@
   "addr_short": "ул. Дунайская, 13/1",
   "addr_full": "ул. Дунайская, 13/1",
   "area": "510",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "92f65290b50c7b448711a321082e150eba8a6657c47bb295bc41c813f579050c"
+  ]
  },
  {
   "lot": "212/3",
@@ -3485,7 +4827,10 @@
   "addr_short": "ул. Дунайская, 13/2",
   "addr_full": "ул. Дунайская, 13/2",
   "area": "510",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6fc58693e4b5481d0bd845582a853f1ea6f89625a0a0030db3ecfa2a293620ca"
+  ]
  },
  {
   "lot": "213/1",
@@ -3493,7 +4838,10 @@
   "addr_short": "улица Двинская, 4/2",
   "addr_full": "улица Двинская, 4/2",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ee4b1d3a1f8d301db23d05077ecc129e2b6e35c1622774383a622c56d0484a09"
+  ]
  },
  {
   "lot": "213/2",
@@ -3501,7 +4849,10 @@
   "addr_short": "ул. Двинская, 6/1",
   "addr_full": "ул. Двинская, 6/1",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "bd4c8c7fcbd897ef6b020cb2a9c71ca2702cb32ccc63336d82d8fdc1a899ccbd"
+  ]
  },
  {
   "lot": "213/3",
@@ -3509,7 +4860,10 @@
   "addr_short": "ул. Двинская, 6/2",
   "addr_full": "ул. Двинская, 6/2",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "93cca308588624a7f46f27e8f2a21e45523a2090cabcbcf1a2ec9e1f4bf1469a"
+  ]
  },
  {
   "lot": "214",
@@ -3517,7 +4871,10 @@
   "addr_short": "пер. 3-й Моравский, 10/2",
   "addr_full": "пер. 3-й Моравский, 10/2",
   "area": "384",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2b900cca685273086f49989b862ed4f51e9356d4ffb9d5e6e713c32908654cf9"
+  ]
  },
  {
   "lot": "215/1",
@@ -3525,7 +4882,10 @@
   "addr_short": "ул. Дунайская, 15/1",
   "addr_full": "ул. Дунайская, 15/1",
   "area": "510",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "115e226136a77a65334c68c47bcd6aa436d6431b081fb20d531f91517934e25f"
+  ]
  },
  {
   "lot": "215/2",
@@ -3533,7 +4893,10 @@
   "addr_short": "ул. Дунайская, 15/2",
   "addr_full": "ул. Дунайская, 15/2",
   "area": "510",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1610f279990603d2499207c4e72f437f6b3752380b99133bf12eb4e009acbe84"
+  ]
  },
  {
   "lot": "216/1",
@@ -3541,7 +4904,10 @@
   "addr_short": "ул. Двинская, 8/1",
   "addr_full": "ул. Двинская, 8/1",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "815cf73f8a507499136cf9c990f04ece3f3ee00aaee8e67db6dfc1551d809c67"
+  ]
  },
  {
   "lot": "216/2",
@@ -3549,7 +4915,10 @@
   "addr_short": "ул. Двинская, 8/2",
   "addr_full": "ул. Двинская, 8/2",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5ecf3fd6c0df1f91c8d2932591548c15284434f4a00dd43e3cf6cc2852950da1"
+  ]
  },
  {
   "lot": "216/3",
@@ -3557,7 +4926,10 @@
   "addr_short": "ул. Двинская, 10/2",
   "addr_full": "ул. Двинская, 10/2",
   "area": "504",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3b5d929b95b4f6a2a8a60c10182d4a967dff3ef910730a8684790c1ac5527c73"
+  ]
  },
  {
   "lot": "217",
@@ -3565,7 +4937,10 @@
   "addr_short": "ул. Двинская, 7",
   "addr_full": "ул. Двинская, 7",
   "area": "1 726",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2b900cca685273086f49989b862ed4f51e9356d4ffb9d5e6e713c32908654cf9"
+  ]
  },
  {
   "lot": "218/2",
@@ -3573,7 +4948,10 @@
   "addr_short": "ул. Двинская, 28Б",
   "addr_full": "ул. Двинская, 28Б",
   "area": "510",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "90e66c4154309aa191b1f36648fcce189454aed8e25208beb3eb75fb5e391dcc"
+  ]
  },
  {
   "lot": "218/3",
@@ -3581,7 +4959,10 @@
   "addr_short": "ул. Двинская, 28",
   "addr_full": "ул. Двинская, 28",
   "area": "482",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "000b82b110c2f413964284a21368c08a54bad21e31909a5c4e6a0ee16474655c"
+  ]
  },
  {
   "lot": "218/5",
@@ -3589,7 +4970,10 @@
   "addr_short": "ул. Двинская, 26А",
   "addr_full": "ул. Двинская, 26А",
   "area": "478",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0f4c3fa316e29685f7f7aa06708aee14a8fe1c0e1d48fddcfe8c64f65b4205c7"
+  ]
  },
  {
   "lot": "219/1",
@@ -3597,7 +4981,10 @@
   "addr_short": "пер. 3-й Моравский, 12/2",
   "addr_full": "пер. 3-й Моравский, 12/2",
   "area": "234",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b8dc521c99954542f702d1c9e26c3956e298395a339e6ffa51d9774f29cd2bd4"
+  ]
  },
  {
   "lot": "219/2",
@@ -3605,7 +4992,10 @@
   "addr_short": "пер. 3-й Моравский, 12/1",
   "addr_full": "пер. 3-й Моравский, 12/1",
   "area": "235",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "632f551ad76180bbab84ed541b8d5a0b1da548a8de3c956efa6079e329161c79"
+  ]
  },
  {
   "lot": "219/3",
@@ -3613,7 +5003,10 @@
   "addr_short": "ул. Двинская, 26/2",
   "addr_full": "ул. Двинская, 26/2",
   "area": "233",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "70aad98f6eb039ca61fe70b53b3a08d16e0c35083fbb142a4d27b179b7193918"
+  ]
  },
  {
   "lot": "219/4",
@@ -3621,7 +5014,10 @@
   "addr_short": "ул. Двинская, 26/1",
   "addr_full": "ул. Двинская, 26/1",
   "area": "233",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "24051c6e6882c1eba905dc9b0b10be4605feea6eb42cbb5f485ff2c17132cb5c"
+  ]
  },
  {
   "lot": "220/1",
@@ -3629,7 +5025,10 @@
   "addr_short": "пер. 3-й Моравский, 16/1",
   "addr_full": "пер. 3-й Моравский, 16/1",
   "area": "234",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "26d57e80035958cd50f197f8895a922c731df6888deeb53670df2d4cf6c4fc3e"
+  ]
  },
  {
   "lot": "220/2",
@@ -3637,7 +5036,10 @@
   "addr_short": "пер. 3-й Моравский, 14/1",
   "addr_full": "пер. 3-й Моравский, 14/1",
   "area": "235",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "17cb7753484a46af9cbd759e71a6841185f94c04b3200bfaafea4860d42c5c72"
+  ]
  },
  {
   "lot": "220/3",
@@ -3645,7 +5047,10 @@
   "addr_short": "пер. 3-й Моравский, 14/2",
   "addr_full": "пер. 3-й Моравский, 14/2",
   "area": "235",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "17cb7753484a46af9cbd759e71a6841185f94c04b3200bfaafea4860d42c5c72"
+  ]
  },
  {
   "lot": "220/6",
@@ -3653,7 +5058,10 @@
   "addr_short": "ул. Двинская, 22/1",
   "addr_full": "ул. Двинская, 22/1",
   "area": "233",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "732dac0f5cc655338810f4a9ee7b741c705ab9a673a9aca583542aadd521b467"
+  ]
  },
  {
   "lot": "221/1",
@@ -3661,7 +5069,10 @@
   "addr_short": "пер. 3-й Моравский, 18/2",
   "addr_full": "пер. 3-й Моравский, 18/2",
   "area": "234",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "dfd072046a815afc52263c60d5e7b86c6f871a96c10785a25a971a7f772cf130"
+  ]
  },
  {
   "lot": "221/3",
@@ -3669,7 +5080,10 @@
   "addr_short": "пер. 3-й Моравский, 16/2",
   "addr_full": "пер. 3-й Моравский, 16/2",
   "area": "235",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c0428b59ea9538316b0dee8bf48e9d91d44e2f65bdc1a9cf17f4579397710a6d"
+  ]
  },
  {
   "lot": "221/4",
@@ -3677,7 +5091,10 @@
   "addr_short": "ул. Двинская, 22/2",
   "addr_full": "ул. Двинская, 22/2",
   "area": "233",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "732dac0f5cc655338810f4a9ee7b741c705ab9a673a9aca583542aadd521b467"
+  ]
  },
  {
   "lot": "221/5",
@@ -3685,7 +5102,10 @@
   "addr_short": "ул. Двинская, 20/2",
   "addr_full": "ул. Двинская, 20/2",
   "area": "234",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3fe29da3932b25917a224a1e61347bf1f99b36bca2eb9a87f95ff511aa95f004"
+  ]
  },
  {
   "lot": "221/6",
@@ -3693,7 +5113,10 @@
   "addr_short": "ул. Двинская, 20/1",
   "addr_full": "ул. Двинская, 20/1",
   "area": "233",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "fefad1cf16cf5abbff53a626ab56b7ced01299081c0b6020a9f9e39b75b9719f"
+  ]
  },
  {
   "lot": "222/1",
@@ -3701,7 +5124,11 @@
   "addr_short": "пер. 3-й Моравский, 20/2, 22/2",
   "addr_full": "пер. 3-й Моравский, 20/2, 22/2",
   "area": "234",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e9b2d1d5dc625464c6b345cb90adeefe3d535722947f7e658e8e05421c6b89a7",
+   "1da9157ec9f2ef90f45bffe9bdeb4b2ce5919b643871e23937d6f64d34a8c7ac"
+  ]
  },
  {
   "lot": "223/1",
@@ -3709,7 +5136,10 @@
   "addr_short": "пер. 3-й Моравский, 24/1",
   "addr_full": "пер. 3-й Моравский, 24/1",
   "area": "234",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "746c0609f04450190c735afcfadfe42d2cf8f1657f7ac444d6334fba0ac6d024"
+  ]
  },
  {
   "lot": "223/2",
@@ -3717,7 +5147,10 @@
   "addr_short": "пер. 3-й Моравский, 24/2",
   "addr_full": "пер. 3-й Моравский, 24/2",
   "area": "234",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "746c0609f04450190c735afcfadfe42d2cf8f1657f7ac444d6334fba0ac6d024"
+  ]
  },
  {
   "lot": "223/4",
@@ -3725,7 +5158,10 @@
   "addr_short": "ул. Двинская, 16/1",
   "addr_full": "ул. Двинская, 16/1",
   "area": "234",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "16bd61faab22a544f14fa5e6ab3cee0d2c229dbf2defc5d14a4e6a4657cdff14"
+  ]
  },
  {
   "lot": "224/2/3",
@@ -3733,7 +5169,10 @@
   "addr_short": "пер. 1-й Двинский, 3/5",
   "addr_full": "пер. 1-й Двинский, 3/5",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "e95bf7b838cb31299794116c7cb21e79abd1880459c6dd9f5a45f17a804635ff"
+  ]
  },
  {
   "lot": "224/2/3",
@@ -3741,7 +5180,10 @@
   "addr_short": "ул. Дунайская, 19",
   "addr_full": "ул. Дунайская, 19",
   "area": "1 097",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d099299b52c935041e3029548c14cbca2f2d2228b2729a9830deb87f4d983450"
+  ]
  },
  {
   "lot": "225/1",
@@ -3749,7 +5191,10 @@
   "addr_short": "ул. Двинская, 10/1",
   "addr_full": "ул. Двинская, 10/1",
   "area": "542",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7ce3e003d4f1cb22f83a483eac4946ca9223c4de5caca1d26b51f437df43b1ed"
+  ]
  },
  {
   "lot": "225/2",
@@ -3757,7 +5202,10 @@
   "addr_short": "ул. Двинская, з/у 12/1",
   "addr_full": "ул. Двинская, з/у 12/1",
   "area": "542",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2cff330f2125eb312d9957b628d6cef25da7fa77ce1d1fb8a0dc5b5e7208aa92"
+  ]
  },
  {
   "lot": "225/3",
@@ -3765,7 +5213,10 @@
   "addr_short": "ул. Двинская, 12/1",
   "addr_full": "ул. Двинская, 12/1",
   "area": "542",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f05ca85d4e1c3d48797dc883a7ffff7ada262c0ab115ec011e798b1fe4b30567"
+  ]
  },
  {
   "lot": "226",
@@ -3773,7 +5224,10 @@
   "addr_short": "ул. Двинская, 9",
   "addr_full": "ул. Двинская, 9",
   "area": "1 700",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "41771dd289823acfe62595dfe5a7ba83691037af1da158072830b656f6f97def"
+  ]
  },
  {
   "lot": "227/1",
@@ -3781,7 +5235,10 @@
   "addr_short": "ул. Двинская, 11",
   "addr_full": "ул. Двинская, 11",
   "area": "1130",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5a95b71d934d4489f3543f04f062fbbcc99fbf50970937e8fe309994d379dead"
+  ]
  },
  {
   "lot": "227/2",
@@ -3789,7 +5246,10 @@
   "addr_short": "ул. Двинская, 11А",
   "addr_full": "ул. Двинская, 11А",
   "area": "1 153",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a5504eda69361541862d92bc85e235131745f214b15316545e53e6d364a3fd8c"
+  ]
  },
  {
   "lot": "229/1",
@@ -3797,7 +5257,10 @@
   "addr_short": "ул. Двинская, 15/1",
   "addr_full": "ул. Двинская, 15/1",
   "area": "671",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f4190c79f337a7a071a2bd5e27b4e689e8d3d4c665d4c3f5c3ee238136356064"
+  ]
  },
  {
   "lot": "229/2",
@@ -3805,7 +5268,10 @@
   "addr_short": "ул. Двинская, 15/2",
   "addr_full": "ул. Двинская, 15/2",
   "area": "670",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "75ccaff8ffc2b8476f9cfc82a133f115a777674ca146d3a4ddda7ad04981ebe5"
+  ]
  },
  {
   "lot": "231",
@@ -3813,7 +5279,10 @@
   "addr_short": "пер. 4-й Дунайский, 21/2",
   "addr_full": "пер. 4-й Дунайский, 21/2",
   "area": "837",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "707cec2e9078f33501252a98e9a6336afa37ad179037470861d0cb6c16cec6f2"
+  ]
  },
  {
   "lot": "233/234",
@@ -3821,7 +5290,10 @@
   "addr_short": "ул. Ловатская, 34/32",
   "addr_full": "ул. Ловатская, 34/32",
   "area": "1 358",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "36dbf64fee44b786c31d21ee28995f34d53fcd0668817ed258f0b00c704335ec"
+  ]
  },
  {
   "lot": "235/1",
@@ -3829,7 +5301,10 @@
   "addr_short": "пер. 1-й Дунайский, 5",
   "addr_full": "пер. 1-й Дунайский, 5",
   "area": "500",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b6ced134c63db47c4572b1ebfad775db31eddf606a15739416b272f154db1d90"
+  ]
  },
  {
   "lot": "235/2",
@@ -3837,7 +5312,10 @@
   "addr_short": "пер. 1-й Дунайский, 5А",
   "addr_full": "пер. 1-й Дунайский, 5А",
   "area": "515",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d601c5e5ad168ea9bfd16128920edf24e386cd45ef88b8a0f65fe8e9d64aa0dd"
+  ]
  },
  {
   "lot": "235/4",
@@ -3845,7 +5323,10 @@
   "addr_short": "пер. 1-й Дунайский, 9/2",
   "addr_full": "пер. 1-й Дунайский, 9/2",
   "area": "515",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "67ff00311ffb7f4f423def2fc6dc60fa00f85d5f7b3ae9ec552917eee201ab86"
+  ]
  },
  {
   "lot": "236",
@@ -3853,7 +5334,10 @@
   "addr_short": "ул. Ловатская, 33",
   "addr_full": "ул. Ловатская, 33",
   "area": "788",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "d0651bedf96c0171d315327d073c04e1e7845886fbdf4c343f438aa4944a7a0b"
+  ]
  },
  {
   "lot": "238",
@@ -3861,7 +5345,10 @@
   "addr_short": "ул. Ловатская, 29",
   "addr_full": "ул. Ловатская, 29",
   "area": "964",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5b0412936e1623ca18d1fb80361cc9e8946e6c1c80198e98e13ecc9ee1f41d2f"
+  ]
  },
  {
   "lot": "240",
@@ -3869,7 +5356,10 @@
   "addr_short": "ул. Ловатская, 1А",
   "addr_full": "ул. Ловатская, 1А",
   "area": "870",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "76654b37a153b93d30d72faf77aef39cdea574c56fbfed6591b0df3c36a53bb1"
+  ]
  },
  {
   "lot": "240/1",
@@ -3877,7 +5367,10 @@
   "addr_short": "ул. Ловатская, 1",
   "addr_full": "ул. Ловатская, 1",
   "area": "985",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5985cc36d203b80528bb279ccee7890abfd163460aeb9458029f1e1a6e25a5a1"
+  ]
  },
  {
   "lot": "241/1",
@@ -3885,7 +5378,10 @@
   "addr_short": "ул. Ловатская, 3/1",
   "addr_full": "ул. Ловатская, 3/1",
   "area": "676",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ae56919a4de2583c4f3d4fb85e31c577f7ed9aaa27240a43339ceac39b8d226c"
+  ]
  },
  {
   "lot": "241/2",
@@ -3893,7 +5389,10 @@
   "addr_short": "ул. Ловатская, 3/2",
   "addr_full": "ул. Ловатская, 3/2",
   "area": "811",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0b185189dd2fd32f7e9940a76dcf81e615c13a22d86eb8586f2ad51cbe0af0b7"
+  ]
  },
  {
   "lot": "242",
@@ -3901,7 +5400,10 @@
   "addr_short": "ул. Ловатская, 5",
   "addr_full": "ул. Ловатская, 5",
   "area": "1 699",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f2f54a2873186bec0308c86af9c08e79ad03d06f83591a688af9a4193fafc0f3"
+  ]
  },
  {
   "lot": "244/1",
@@ -3909,7 +5411,10 @@
   "addr_short": "ул. Ловатская, 9/1",
   "addr_full": "ул. Ловатская, 9/1",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "0e1f1b72ed8cb184681ef8f6125349187a8cc6b21ed8a612a82a5026de14311e"
+  ]
  },
  {
   "lot": "244/2",
@@ -3917,7 +5422,10 @@
   "addr_short": "ул. Ловатская, 9/2",
   "addr_full": "ул. Ловатская, 9/2",
   "area": "487",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "c5233738d7b11a59688f2e0df2eacb1814d8817a65f0859e6f9e48199baaf41b"
+  ]
  },
  {
   "lot": "245/1",
@@ -3925,7 +5433,10 @@
   "addr_short": "ул. Ловатская, 11/1",
   "addr_full": "ул. Ловатская, 11/1",
   "area": "668",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "afb32bc93cfc9e22635e7642c9f7ec6bc4526134a739162b21a3a4dc851db9ef"
+  ]
  },
  {
   "lot": "245/2",
@@ -3933,7 +5444,10 @@
   "addr_short": "ул. Ловатская, 11/2",
   "addr_full": "ул. Ловатская, 11/2",
   "area": "654",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3f0c94b788a54f0795da277e5a74af3cf4c0d9ffe6a82ac7319b0cb45d826001"
+  ]
  },
  {
   "lot": "246/1",
@@ -3941,7 +5455,10 @@
   "addr_short": "ул. Ловатская, 13/1",
   "addr_full": "ул. Ловатская, 13/1",
   "area": "448",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "d72f7f16d5ee07c471d8b217e28bdd1d30f7510aabed970db1ad3e4aac34ae87"
+  ]
  },
  {
   "lot": "246/2",
@@ -3949,7 +5466,10 @@
   "addr_short": "ул. Ловатская, 13/2",
   "addr_full": "ул. Ловатская, 13/2",
   "area": "448",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "4cc3808de99f99a82779188cd471167ceb3469eac18e70bdc7f4d5ab1a4b43b7"
+  ]
  },
  {
   "lot": "247/1",
@@ -3957,7 +5477,10 @@
   "addr_short": "ул. Ловатская, 15/1",
   "addr_full": "ул. Ловатская, 15/1",
   "area": "490",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b57cadfd012e1ab7be6aa0452cf85edd865f7908640dd236f568d59230a35052"
+  ]
  },
  {
   "lot": "247/2",
@@ -3965,7 +5488,10 @@
   "addr_short": "ул. Ловатская, 15/2",
   "addr_full": "ул. Ловатская, 15/2",
   "area": "480",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3e77ad54bea2956f350e825c5304606cb8cdecaf1f905c397f1c73025efc37f4"
+  ]
  },
  {
   "lot": "248/1",
@@ -3973,7 +5499,10 @@
   "addr_short": "ул. Ловатская, 17/1",
   "addr_full": "ул. Ловатская, 17/1",
   "area": "468",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "5b0412936e1623ca18d1fb80361cc9e8946e6c1c80198e98e13ecc9ee1f41d2f"
+  ]
  },
  {
   "lot": "248/2",
@@ -3981,7 +5510,10 @@
   "addr_short": "ул. Ловатская, 17/2",
   "addr_full": "ул. Ловатская, 17/2",
   "area": "501",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ba6c436cde9588d413aab6b8c66a343a98f691a9fa14ec3687cc8ac923d717d4"
+  ]
  },
  {
   "lot": "249/1",
@@ -3989,7 +5521,10 @@
   "addr_short": "ул. Ловатская, 19(17)/1",
   "addr_full": "ул. Ловатская, 19(17)/1",
   "area": "468",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "1e905aeec23fcf73c93e5d9dd1cd3d06c702db42921c1c4ba6bc4df258ff0780"
+  ]
  },
  {
   "lot": "249/2",
@@ -3997,7 +5532,10 @@
   "addr_short": "ул. Ловатская, 19/2",
   "addr_full": "ул. Ловатская, 19/2",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b8f00ec2d25f38c2d0f1e591b3c3d3354f1cc03ced89444c9204281f1b89f65d"
+  ]
  },
  {
   "lot": "250",
@@ -4005,7 +5543,10 @@
   "addr_short": "ул. Ловатская, 21",
   "addr_full": "ул. Ловатская, 21",
   "area": "1 522",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "46d2de20ecf518561ef086a55d51daf9e093b9ef79d1d1886c9d83df9b4b196e"
+  ]
  },
  {
   "lot": "253/1",
@@ -4013,7 +5554,10 @@
   "addr_short": "ул. Ловатская, 6/2",
   "addr_full": "ул. Ловатская, 6/2",
   "area": "550",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "580569bf7db5ab364d7fa1409a2bb9d6160d9d74c91ff0db9b070e1636a40626"
+  ]
  },
  {
   "lot": "253/2",
@@ -4021,7 +5565,10 @@
   "addr_short": "ул. Ловатская",
   "addr_full": "ул. Ловатская",
   "area": "591",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "81803166ae1a0fb32cf4b5b1092b4f82f3b05d77a8b7feebccb3c04be0c4c913"
+  ]
  },
  {
   "lot": "254/1",
@@ -4029,7 +5576,10 @@
   "addr_short": "ул. Ловатская, 8/2",
   "addr_full": "ул. Ловатская, 8/2",
   "area": "553",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b252e2d7bbe3c5beaa42cfa042ceecc7a147808b8580cbc8655961b96a8bdb77"
+  ]
  },
  {
   "lot": "254/2",
@@ -4037,7 +5587,10 @@
   "addr_short": "ул. Ловатская, 8/1",
   "addr_full": "ул. Ловатская, 8/1",
   "area": "553",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "9986ca985cb714499aebb9216fb5df5d231d8650e7600c1bbcb2f8f4f9c8c16a"
+  ]
  },
  {
   "lot": "255",
@@ -4045,7 +5598,10 @@
   "addr_short": "пер. 4-й Дунайский, 19/2",
   "addr_full": "пер. 4-й Дунайский, 19/2",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ba74045b4886700f8966b6307a0cbeb520d25172e5c8998e4777898f27d54a39"
+  ]
  },
  {
   "lot": "256/2",
@@ -4053,7 +5609,10 @@
   "addr_short": "ул. Ловатская, 12/2",
   "addr_full": "ул. Ловатская, 12/2",
   "area": "552",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "b907035e60624089112c34086310c07296f79ee2886f419096bacfefff41cd70"
+  ]
  },
  {
   "lot": "257",
@@ -4061,7 +5620,10 @@
   "addr_short": "ул. Ловатская, 14",
   "addr_full": "ул. Ловатская, 14",
   "area": "1 365",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "21e2a26e4237f4ffed2dd8ab06acf410bf7e0130b998d56274102df162f0a969"
+  ]
  },
  {
   "lot": "258",
@@ -4069,7 +5631,10 @@
   "addr_short": "ул. Ловатская, 16",
   "addr_full": "ул. Ловатская, 16",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "26124d63c9fc5f3f83c9fb225a28f212e4d92c725122bb8101abac9c3a3bb79c"
+  ]
  },
  {
   "lot": "259/1",
@@ -4077,7 +5642,10 @@
   "addr_short": "ул. Ловатская, 18/2",
   "addr_full": "ул. Ловатская, 18/2",
   "area": "703",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7e832d5746d92cc91661e36cf693fbe4cb625b57c473a2e71d8ef1a7d4578fb5"
+  ]
  },
  {
   "lot": "259/2",
@@ -4085,7 +5653,10 @@
   "addr_short": "ул. Ловатская, 18/1",
   "addr_full": "ул. Ловатская, 18/1",
   "area": "716",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "795eda8580d0d99cf41faee375669c58b986abdc9ceeda85b1b1f317effde0f0"
+  ]
  },
  {
   "lot": "260",
@@ -4093,7 +5664,10 @@
   "addr_short": "пер. 1-й Дунайский, 3",
   "addr_full": "пер. 1-й Дунайский, 3",
   "area": "1 425",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "8bbc520e51fdd50acd874668107cdff2dfa7c9014d79b4be15d397fa9bb1a5e6"
+  ]
  },
  {
   "lot": "261",
@@ -4101,7 +5675,10 @@
   "addr_short": "пер. 1-й Дунайский, 1",
   "addr_full": "пер. 1-й Дунайский, 1",
   "area": "1 155",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7b989e0abc46706433ba6d89c7e31d54f9f47db4e085288d28ec25379ae05e04"
+  ]
  },
  {
   "lot": "261",
@@ -4109,7 +5686,11 @@
   "addr_short": "пер. 1-й Моравский, 28/1",
   "addr_full": "пер. 1-й Моравский, 28/1",
   "area": "462",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "648084e5264cbbbb1dd839af815a870ce9d9aee35f0458bb56d8aa8260cae3c7",
+   "7b989e0abc46706433ba6d89c7e31d54f9f47db4e085288d28ec25379ae05e04"
+  ]
  },
  {
   "lot": "262/2",
@@ -4117,7 +5698,10 @@
   "addr_short": "пер. 1-й Дунайский, 4/1",
   "addr_full": "пер. 1-й Дунайский, 4/1",
   "area": "534",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3858fca917cde05ea1c99dfab454a812e3a74f5f972c72e82e3c8c56488b644d"
+  ]
  },
  {
   "lot": "263",
@@ -4125,7 +5709,10 @@
   "addr_short": "ул Ловатская, 20",
   "addr_full": "ул Ловатская, 20",
   "area": "1 064",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "591f2f29e21e2554eee898a57d68bac4eaf7f21fab3aa0e816b8636f89f58284"
+  ]
  },
  {
   "lot": "264/1",
@@ -4133,7 +5720,10 @@
   "addr_short": "ул. Ловатская, 22",
   "addr_full": "ул. Ловатская, 22",
   "area": "1 298",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "06a6ff1f402129f80f4363f1ca0799a21e461d44bbdb24e43667ae15ea61a1e5"
+  ]
  },
  {
   "lot": "265/3",
@@ -4141,7 +5731,10 @@
   "addr_short": "ул. Ловатская, 24/1",
   "addr_full": "ул. Ловатская, 24/1",
   "area": "356",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "740b240e1fd89f8516f85b01f9c918c861069f59e284d82b0e1959604973bcb5"
+  ]
  },
  {
   "lot": "266/1",
@@ -4149,7 +5742,10 @@
   "addr_short": "ул. Ловатская, 26/2",
   "addr_full": "ул. Ловатская, 26/2",
   "area": "570",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "52b398def93367bab8a4c4174ff9bd9488d756975b1023f9f5cb9938c601e67e"
+  ]
  },
  {
   "lot": "266/2",
@@ -4157,7 +5753,10 @@
   "addr_short": "ул. Ловатская, 26/1",
   "addr_full": "ул. Ловатская, 26/1",
   "area": "652",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a33ca35bdae4248446ab7d168b82921621ff39db610768a428b9ed84a434a2e5"
+  ]
  },
  {
   "lot": "267/1",
@@ -4165,7 +5764,10 @@
   "addr_short": "ул. Ловатская, 28/2",
   "addr_full": "ул. Ловатская, 28/2",
   "area": "575",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "587f590fec76ee450339c9f3d80d342d29ec07cacfdedbb6014460ca66f597dc"
+  ]
  },
  {
   "lot": "267/2",
@@ -4173,7 +5775,11 @@
   "addr_short": "ул. Ловатская, 28/1",
   "addr_full": "ул. Ловатская, 28/1",
   "area": "484",
-  "owners": 2
+  "owners": 2,
+  "email_hashes": [
+   "ae6fcb8ef33a297d3c24bc76f1fffcbd50ab549f1cbe0118fe8590e16d7ae3c9",
+   "3abb28738c47992cd511bd67f69d14d2dcb4165ac8b4dcbfaf36a2d64d7f4759"
+  ]
  },
  {
   "lot": "268/1",
@@ -4181,7 +5787,10 @@
   "addr_short": "ул. Ловатская, 30/1",
   "addr_full": "ул. Ловатская, 30/1",
   "area": "714",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "740b240e1fd89f8516f85b01f9c918c861069f59e284d82b0e1959604973bcb5"
+  ]
  },
  {
   "lot": "268/2",
@@ -4189,7 +5798,10 @@
   "addr_short": "ул. Ловатская, 30/2",
   "addr_full": "ул. Ловатская, 30/2",
   "area": "714",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "f5d91cb62e7b686940d5b8caf2a3e54b4b5a95dc1ba8cefdbf9c35c3721d86e1"
+  ]
  },
  {
   "lot": "310",
@@ -4197,7 +5809,10 @@
   "addr_short": "кв-л 27, 33/1",
   "addr_full": "кв-л 27, 33/1",
   "area": "206.10",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "69be0db1d43ad8ec2240a5789a36f9d98fa640ff2fff8d1efdb0003cd6ddfacd"
+  ]
  },
  {
   "lot": "318/1",
@@ -4205,7 +5820,10 @@
   "addr_short": "пер. 3-й Двинский, 5",
   "addr_full": "пер. 3-й Двинский, 5",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "717986507743cda542d523e0153613301e5f86bd3d9700ab0e8e3141c7ba9674"
+  ]
  },
  {
   "lot": "318/2",
@@ -4213,7 +5831,10 @@
   "addr_short": "пер. 3-й Двинский, 7",
   "addr_full": "пер. 3-й Двинский, 7",
   "area": "399",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "700fa64ef2460cda7b3524793cd672d822ef7c6b17ce30354facb08afaa732e3"
+  ]
  },
  {
   "lot": "326/2",
@@ -4221,7 +5842,10 @@
   "addr_short": "пер. 3-й Двинский, 29А",
   "addr_full": "пер. 3-й Двинский, 29А",
   "area": "508",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2f109d6b1bb00cd3e28cec22d1a6773d39c6d57dace7a3ab841b44da2d92814c"
+  ]
  },
  {
   "lot": "364/2",
@@ -4229,7 +5853,10 @@
   "addr_short": "",
   "addr_full": "",
   "area": " ",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "741f3f3962528e5b415760ddd7545a07960f15fefeeedb6918343fd90f65fd48"
+  ]
  },
  {
   "lot": "365/1",
@@ -4237,7 +5864,11 @@
   "addr_short": "пер. 3-й Двинский, 2/2",
   "addr_full": "пер. 3-й Двинский, 2/2",
   "area": "394",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "2be5b54081f596dcc777ca1db8c59565fed167743a013b3be1fbc2335ece9b05",
+   "63fb1d1223fffca45fbbc87cf0dfbfd2f2c605fc5a1e50047473934573245918"
+  ]
  },
  {
   "lot": "380",
@@ -4245,7 +5876,10 @@
   "addr_short": "пер. 4-й Двинский, 24",
   "addr_full": "пер. 4-й Двинский, 24",
   "area": "1791",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6047a5842181c09bff431fe5a9a46604a6a2c3c587c068b182fea8cbf4d3354f"
+  ]
  },
  {
   "lot": "388/1",
@@ -4253,7 +5887,10 @@
   "addr_short": "ул. Двинская, 23",
   "addr_full": "ул. Двинская, 23",
   "area": "900",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "ac08a8ed0ef03fbf7c020d61fcc8b349b6e4732ff14f9b3a658d517ad427ed8d"
+  ]
  },
  {
   "lot": "394",
@@ -4261,7 +5898,10 @@
   "addr_short": "штаб",
   "addr_full": "штаб",
   "area": "500",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "7e1ce9dbec5e5c1b7983bf1b37d8010b8d4c8685f0a630eb094fcdaeb30349b0"
+  ]
  },
  {
   "lot": "1391",
@@ -4269,7 +5909,10 @@
   "addr_short": "пер. 4-й Двинский, 18",
   "addr_full": "пер. 4-й Двинский, 18",
   "area": "1 590",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a10cd8e4f40be3b57051f2ecabd64e84880e2c90fa2579cc266e2db840b1a70a"
+  ]
  },
  {
   "lot": "2290",
@@ -4277,7 +5920,10 @@
   "addr_short": "пер. 3-й Двинский, 15",
   "addr_full": "пер. 3-й Двинский, 15",
   "area": "394",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "dca63e31a7c32165b53a4ebe922458e63e2ec071d8bdeb1625546609cb6aea6a"
+  ]
  },
  {
   "lot": "2319",
@@ -4285,7 +5931,10 @@
   "addr_short": "пер. 2-й Двинский, 3",
   "addr_full": "пер. 2-й Двинский, 3",
   "area": "400",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "33f3b720251552de0569e763f49b4edf236aaf82a4928158eccd0ea859503f9d"
+  ]
  },
  {
   "lot": "3543",
@@ -4293,7 +5942,10 @@
   "addr_short": "пер. 4-й Двинский",
   "addr_full": "пер. 4-й Двинский",
   "area": "522",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "53bc980d52e1ee2fa8aeb1899f64689f36e3c8495a25be696fafe1428bb3b898"
+  ]
  },
  {
   "lot": "3580",
@@ -4301,7 +5953,10 @@
   "addr_short": "ул. Двинская",
   "addr_full": "ул. Двинская",
   "area": "679",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "bd3938a97e0e0caa580e151989df7da0e630fc13deea29ee05ec2ff79b2e36f8"
+  ]
  },
  {
   "lot": "3641",
@@ -4309,7 +5964,10 @@
   "addr_short": "пер. 4-й Двинский, 5",
   "addr_full": "пер. 4-й Двинский, 5",
   "area": "397",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "3cbb77cd426d95a4ea89ad92fd301a29eef71b4f3fd8aacc32f68c936bf9e39d"
+  ]
  },
  {
   "lot": "э1",
@@ -4317,7 +5975,10 @@
   "addr_short": "ул. Моравская, 12",
   "addr_full": "ул. Моравская, 12",
   "area": "500",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "a68a23daa509876da9661a263d3c108c236eb611ae5b0bbe7f3e8cd6e69e3278"
+  ]
  },
  {
   "lot": "э3",
@@ -4325,7 +5986,10 @@
   "addr_short": "ул. Моравская, 10А",
   "addr_full": "ул. Моравская, 10А",
   "area": "523",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "25f541b26929b6361b9eed28bd9677571fd8e20a4e25a837653df77b5709049c"
+  ]
  },
  {
   "lot": "э4",
@@ -4333,6 +5997,9 @@
   "addr_short": "ул. Моравская, 26/2, 10",
   "addr_full": "ул. Моравская, 26/2, 10",
   "area": "191",
-  "owners": 1
+  "owners": 1,
+  "email_hashes": [
+   "6b844e768fab33d27ed5c768b959dbcc218145109e03d0b046186c35ad9e2d3f"
+  ]
  }
 ]
