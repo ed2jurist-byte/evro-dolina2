@@ -109,6 +109,33 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
   header h1 { font-size: 1.1rem; }
   header p { font-size: 0.8rem; }
 }
+
+/* === Праздничное оформление и анимации для «Новостей» и «Важно» === */
+.ed2-post-card { position: relative; overflow: hidden; border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; border: 1px solid #e0e0e0; background: #fff; }
+.ed2-post-card.ed2-imp { background: #fff8e1; border-left: 4px solid #f9a825; }
+.ed2-theme-newyear { background: linear-gradient(135deg, #0d3b22 0%, #1b5e20 55%, #0f4c2c 100%) !important; color: #f9fbe7 !important; border: 2px solid #ffd54f !important; box-shadow: 0 6px 20px rgba(13,59,34,0.28); }
+.ed2-theme-newyear .ed2-post-date, .ed2-theme-newyear .ed2-post-title { color: #ffe082 !important; }
+.ed2-theme-christmas { background: linear-gradient(135deg, #102a5c 0%, #1e3a8a 55%, #172554 100%) !important; color: #f8fafc !important; border: 2px solid #fbbf24 !important; box-shadow: 0 6px 20px rgba(16,42,92,0.28); }
+.ed2-theme-christmas .ed2-post-date, .ed2-theme-christmas .ed2-post-title { color: #fde68a !important; }
+.ed2-theme-festive { background: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 55%, #991b1b 100%) !important; color: #fff7ed !important; border: 2px solid #fcd34d !important; box-shadow: 0 6px 20px rgba(127,29,29,0.25); }
+.ed2-theme-festive .ed2-post-date, .ed2-theme-festive .ed2-post-title { color: #fef08a !important; }
+.ed2-theme-newyear a, .ed2-theme-christmas a, .ed2-theme-festive a { color: #fde68a; }
+.ed2-garland { display: flex; justify-content: space-around; margin: -14px -16px 10px -16px; padding: 6px 8px 4px; background: rgba(0,0,0,0.18); border-bottom: 1px dashed rgba(255,215,0,0.45); }
+.ed2-bulb { width: 10px; height: 10px; border-radius: 50%; animation: ed2Twinkle 1.6s infinite alternate; box-shadow: 0 0 8px currentColor; }
+.ed2-bulb:nth-child(4n+1) { color: #ff5252; background: #ff5252; animation-delay: 0s; }
+.ed2-bulb:nth-child(4n+2) { color: #ffd740; background: #ffd740; animation-delay: 0.4s; }
+.ed2-bulb:nth-child(4n+3) { color: #40c4ff; background: #40c4ff; animation-delay: 0.8s; }
+.ed2-bulb:nth-child(4n+4) { color: #69f0ae; background: #69f0ae; animation-delay: 1.2s; }
+@keyframes ed2Twinkle { from { opacity: 0.35; transform: scale(0.85); } to { opacity: 1; transform: scale(1.18); } }
+.ed2-snow-layer { pointer-events: none; position: absolute; inset: 0; overflow: hidden; }
+.ed2-flake { position: absolute; top: -18px; color: rgba(255,255,255,0.82); font-size: 13px; animation: ed2Fall 7s linear infinite; user-select: none; }
+@keyframes ed2Fall { 0% { transform: translateY(0) rotate(0deg); opacity: 0.9; } 100% { transform: translateY(280px) rotate(360deg); opacity: 0.15; } }
+.ed2-post-media { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px; }
+.ed2-post-media img { max-width: 100%; max-height: 360px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.25); object-fit: contain; }
+.ed2-post-title { font-weight: 700; font-size: 1.05em; position: relative; z-index: 1; }
+.ed2-post-body { margin-top: 6px; line-height: 1.5; position: relative; z-index: 1; word-break: break-word; }
+.ed2-post-date { font-size: 0.82em; opacity: 0.8; position: relative; z-index: 1; }
+
 </style>
 <base target="_self">
 <style>
@@ -1055,35 +1082,87 @@ function renderSigningConfirmations(){
     }).join("");
 }
 
-/* ---------- новости ---------- */
+/* ---------- новости и «Важно» (с цветами, фото/GIF и праздничной анимацией) ---------- */
+function safeNewsHtml(raw, allowHtml){
+  var s = String(raw == null ? "" : raw);
+  if(!allowHtml && !/<(b|i|u|strong|em|span|mark|br|img|a|div|p|h[2-4])/i.test(s)){
+    return esc(s).replace(/\n/g,"<br>");
+  }
+  s = s.replace(/<(script|style|iframe|object|embed|form|input|button)[^>]*>[\s\S]*?<\/\1>/gi, "");
+  s = s.replace(/<(script|style|iframe|object|embed|form|input|button)[^>]*\/?>/gi, "");
+  s = s.replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "");
+  s = s.replace(/(href|src)\s*=\s*("|')\s*javascript:[^"']*\2/gi, '$1="#"');
+  return s;
+}
+function isImgUrl(u){
+  return /\.(png|jpe?g|gif|webp|svg)(\?.*)?$/i.test(String(u || ""));
+}
+function festiveDecor(theme){
+  if(!theme || theme === "default" || theme === "important") return "";
+  var bulbs = "";
+  for(var i=0;i<14;i++) bulbs += '<span class="ed2-bulb"></span>';
+  var flakes = '<div class="ed2-snow-layer">' +
+    '<span class="ed2-flake" style="left:6%;animation-duration:6.5s;animation-delay:0s">❄</span>' +
+    '<span class="ed2-flake" style="left:19%;animation-duration:8s;animation-delay:1.4s">✦</span>' +
+    '<span class="ed2-flake" style="left:34%;animation-duration:7.2s;animation-delay:0.7s">❄</span>' +
+    '<span class="ed2-flake" style="left:52%;animation-duration:9s;animation-delay:2.1s">•</span>' +
+    '<span class="ed2-flake" style="left:68%;animation-duration:6.8s;animation-delay:0.3s">❄</span>' +
+    '<span class="ed2-flake" style="left:82%;animation-duration:7.7s;animation-delay:1.8s">✦</span>' +
+    '<span class="ed2-flake" style="left:93%;animation-duration:8.4s;animation-delay:0.9s">❄</span>' +
+  '</div>';
+  return '<div class="ed2-garland">'+bulbs+'</div>' + flakes;
+}
+function renderPostCard(n, isImp){
+  var theme = String(n.theme || "").toLowerCase();
+  var cls = "ed2-post-card" + (isImp ? " ed2-imp" : "");
+  if(theme === "newyear" || theme === "christmas" || theme === "festive"){
+    cls += " ed2-theme-" + theme;
+  }
+  var atts = Array.isArray(n.attachments) ? n.attachments : (n.attachment_url ? [{name: n.attachment || "Файл", url: n.attachment_url}] : []);
+  if(n.image_url && !atts.some(function(a){ return a.url === n.image_url; })){
+    atts.unshift({name: n.image_name || "Изображение", url: n.image_url});
+  }
+  var imgsHtml = "", filesHtml = "";
+  atts.forEach(function(a){
+    var u = String(a.url || "");
+    if(!u) return;
+    if(isImgUrl(u)){
+      var szM = {small:"220px", medium:"360px", large:"560px", full:"100%"};
+      var mw = szM[String(n.image_size || "medium")] || "360px";
+      imgsHtml += '<img src="'+esc(u)+'" alt="'+esc(a.name || "Изображение")+'" loading="lazy" style="max-width:'+mw+';width:100%;height:auto;max-height:none;">';
+    } else {
+      filesHtml += '<a href="'+esc(u)+'" download target="_blank" style="display:inline-block;padding:6px 12px;background:#1976d2;color:#fff;border-radius:6px;text-decoration:none;font-size:0.88em">📥 '+esc(a.name || "Скачать файл")+'</a>';
+    }
+  });
+  var mediaHtml = (imgsHtml ? '<div class="ed2-post-media">'+imgsHtml+'</div>' : "") +
+                  (filesHtml ? '<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;position:relative;z-index:1;">'+filesHtml+'</div>' : "");
+  var bodyContent = n.html ? safeNewsHtml(n.html, true) : safeNewsHtml(n.text, !!n.is_html);
+  var titleContent = n.html_title ? safeNewsHtml(n.html_title, true) : esc(n.title);
+  return '<article class="'+cls+'">' + festiveDecor(theme) +
+    '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;">' +
+      '<div class="ed2-post-title">'+titleContent+'</div>' +
+      '<span class="ed2-post-date">'+esc(n.date || "")+'</span>' +
+    '</div>' +
+    '<div class="ed2-post-body">'+bodyContent+'</div>' +
+    mediaHtml +
+  '</article>';
+}
 function renderNews(){
   var nws = D.news || [];
   if(!Array.isArray(nws)) nws = [];
   var newsOnly = nws.filter(function(n){ return !n.type || n.type === 'news'; });
   var newsEl = $("news-block");
   if(newsEl){
-    if(newsOnly.length === 0){
-      newsEl.innerHTML = '<p style="color:#666;font-size:.9rem">Новостей пока нет.</p>';
-    } else {
-      newsEl.innerHTML = newsOnly.map(function(n){
-        var atts = Array.isArray(n.attachments) ? n.attachments : (n.attachment_url ? [{name: n.attachment || "Файл", url: n.attachment_url}] : []);
-        var att = atts.length ? '<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:6px;">' + atts.map(function(a){ return '<a href="'+esc(a.url)+'" download style="display:inline-block;padding:6px 12px;background:#1976d2;color:#fff;border-radius:4px;text-decoration:none;font-size:0.9em">📥 '+esc(a.name || "Скачать файл")+'</a>'; }).join("") + '</div>' : "";
-        return "<article style='border-bottom:1px solid #eee;padding:10px 0'><div style='display:flex;justify-content:space-between;align-items:baseline'><b>"+esc(n.title)+"</b><span style='color:#888;font-size:0.85em'>"+esc(n.date)+"</span></div><div style='margin-top:6px;white-space:pre-wrap;color:#333'>"+esc(n.text).replace(/\n/g,"<br>")+"</div>"+att+"</article>";
-      }).join('');
-    }
+    newsEl.innerHTML = newsOnly.length
+      ? newsOnly.map(function(n){ return renderPostCard(n, false); }).join("")
+      : '<p style="color:#666;font-size:.9rem">Новостей пока нет.</p>';
   }
   var impOnly = nws.filter(function(n){ return n.type === 'important'; });
   var importantBox = $("important-notices");
   if(importantBox){
-    if(impOnly.length === 0){
-      importantBox.innerHTML = '<p style="color: var(--muted); font-style: italic;">Объявлений пока нет.</p>';
-    } else {
-      importantBox.innerHTML = impOnly.map(function(n){
-        var atts = Array.isArray(n.attachments) ? n.attachments : (n.attachment_url ? [{name: n.attachment || "Файл", url: n.attachment_url}] : []);
-        var att = atts.length ? '<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:8px;">' + atts.map(function(a){ return '<a href="'+esc(a.url)+'" download target="_blank" style="color:#1976d2;text-decoration:none;font-size:0.9em">📎 Скачать: '+esc(a.name || "Файл")+'</a>'; }).join("") + '</div>' : "";
-        return '<div style="background:#fff8e1;border-left:4px solid #f9a825;padding:10px 12px;margin-bottom:8px;border-radius:4px;"><div style="font-weight:600;">'+esc(n.title)+'</div><div style="color:#555;font-size:0.9em;margin-top:4px;white-space:pre-wrap;">'+esc(n.text).replace(/\n/g,"<br>")+'</div>'+att+'<div style="color:#888;font-size:0.8em;margin-top:4px;">'+esc(n.date)+'</div></div>';
-      }).join("");
-    }
+    importantBox.innerHTML = impOnly.length
+      ? impOnly.map(function(n){ return renderPostCard(n, true); }).join("")
+      : '<p style="color: var(--muted); font-style: italic;">Объявлений пока нет.</p>';
   }
 }
 
