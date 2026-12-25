@@ -1128,7 +1128,8 @@ function renderPostCard(n, isImp){
     if(!u) return;
     if(isImgUrl(u)){
       var szM = {small:"220px", medium:"360px", large:"560px", full:"100%"};
-      var mw = szM[String(n.image_size || "medium")] || "360px";
+      var rawSz = String(n.image_size || "360px").trim();
+      var mw = szM[rawSz] || (/^\d+(px|%)$/i.test(rawSz) ? rawSz : "360px");
       imgsHtml += '<img src="'+esc(u)+'" alt="'+esc(a.name || "Изображение")+'" loading="lazy" style="max-width:'+mw+';width:100%;height:auto;max-height:none;">';
     } else {
       filesHtml += '<a href="'+esc(u)+'" download target="_blank" style="display:inline-block;padding:6px 12px;background:#1976d2;color:#fff;border-radius:6px;text-decoration:none;font-size:0.88em">📥 '+esc(a.name || "Скачать файл")+'</a>';
