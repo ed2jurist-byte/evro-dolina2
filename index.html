@@ -191,7 +191,7 @@ footer{text-align:center;font-size:.8rem;color:var(--muted);padding:22px 10px}
 <section id="meters">
   <div class="card">
     <h2>💧 Показания счётчиков воды</h2>
-    <p style="font-size:.87rem;color:var(--muted)">Рекомендуемый срок передачи показаний — до 25 числа ежемесячно.</p>
+    <p style="font-size:.87rem;color:var(--muted)">Рекомендуемый срок передачи показаний — с 15 до 25 числа каждого месяца.</p>
     <div class="note" style="background: #fff3e0; border-left-color: var(--amber); margin-bottom: 16px; padding: 16px; text-align: center;">
       <b style="color: #e65100; font-size: 1.05rem;">Передача показаний</b><br>
       <p style="margin: 8px 0; font-size: 0.9rem;">Для передачи показаний счётчиков ХВС, пожалуйста, воспользуйтесь официальной формой.</p>
@@ -816,7 +816,7 @@ function renderTasks(){
         return r && lotMatch(r.lot, p.lot) && (r.date || "").indexOf(month) === 0;
     });
     if (!hasCurrentMonthReading) {
-      t.push({cls:"urgent",tab:"meters",title:"Передайте показания за текущий месяц",sub:"Рекомендуемый срок — до 25 числа"});
+      t.push({cls:"urgent",tab:"meters",title:"Передайте показания за текущий месяц",sub:"Рекомендуемый срок — с 15 до 25 числа каждого месяца"});
     }
     var unsigned=docsForLot().filter(function(d){return !d.signed;});
     if(unsigned.length)
