@@ -1029,7 +1029,7 @@ function renderDocs(){
     return;
   }
   if(unauthBlock) unauthBlock.style.display="none";
-  if(!docs.length){el.innerHTML="<p style='color:#666;font-size:.9rem'>Документов по вашему участку нет.</p>";renderSigningConfirmations();return;}
+  if(!docs.length){el.innerHTML="<p style='color:#666;font-size:.9rem;margin-bottom:10px;'>Документов по вашему участку нет.</p><a class='btn' href='https://forms.yandex.ru/u/6aff18eb28697b4ecb544905' target='_blank' rel='noopener' style='text-decoration:none;display:inline-block;'>📄 Подписать через Яндекс Форму</a>";renderSigningConfirmations();return;}
   el.innerHTML=docs.map(function(d){
     var downloadBtn = d.url ? "<a class='btn outline' style='margin:0 0 8px 0; display:inline-block; font-size:.82rem' href='"+esc(d.url)+"' target='_blank' rel='noopener'>📥 Скачать документ</a><br>" : "";
     var action="";
