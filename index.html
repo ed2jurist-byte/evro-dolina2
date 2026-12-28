@@ -531,7 +531,14 @@ function findLotCard(lot){
   return list.length?list[0]:null;
 }
 function normCad(s){return String(s||"").replace(/\s+/g,"");}
-function normAddr(s){return String(s||"").toLowerCase().replace(/[\s.,]/g,"");}
+function normAddr(s){return String(s||"").toLowerCase().replace(/(?:^|[\s,])(?:д\.?|дом)(?=[\s.,]*\d)/g," ").replace(/[\s.,]/g,"");}
+function cadMatches(card, cad){
+  if(!card) return false;
+  var c = normCad(cad);
+  if(card.cadastre && normCad(card.cadastre)===c) return true;
+  if(Array.isArray(card.house_cadastres) && card.house_cadastres.some(function(h){ return normCad(h)===c; })) return true;
+  return !card.cadastre && (!Array.isArray(card.house_cadastres) || !card.house_cadastres.length);
+}
 
 /* ---------- автоподстановка участка ---------- */
 function applyLotAutofill(rawVal){
@@ -634,15 +641,15 @@ async function saveProfile(){
     if(!candidates.length) return show("reg_msg","err","Участок №"+p.lot+" не найден в реестре.");
     var card=null;
     candidates.forEach(function(x){
-      var cadOk = !x.cadastre || normCad(x.cadastre)===p.cad;
+      var cadOk = cadMatches(x, p.cad);
       var addrOk = !x.addr_short || normAddr(x.addr_short)===normAddr(p.addr);
       if(!card && cadOk && addrOk) card=x;
     });
     if(!card){
-      var anyCad = candidates.some(function(x){ return x.cadastre && normCad(x.cadastre)===p.cad; });
+      var anyCad = candidates.some(function(x){ return cadMatches(x, p.cad); });
       if(candidates.length===1){
-        if(candidates[0].cadastre && normCad(candidates[0].cadastre)!==p.cad)
-          return show("reg_msg","err","Кадастровый номер не соответствует участку №"+candidates[0].lot+".");
+        if(!cadMatches(candidates[0], p.cad))
+          return show("reg_msg","err","Кадастровый номер (участка или дома) не соответствует участку №"+candidates[0].lot+".");
         return show("reg_msg","err","Адрес участка не совпадает с реестром.");
       }
       if(anyCad) return show("reg_msg","err","Адрес участка не совпадает с выбранным кадастровым номером.");
