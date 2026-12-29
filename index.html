@@ -673,6 +673,7 @@ async function saveProfile(){
     p.id_status="Ожидает проверки ООО «ЭК «ЕД-2»";
   }
   localStorage.setItem("ed2_profile",JSON.stringify(p));
+  if(typeof window.trackEd2Event === "function") window.trackEd2Event("register_ok");
   show("reg_msg","ok","Регистрация завершена. Статус: "+p.id_status+".");
   renderAll();
 }
@@ -1340,20 +1341,41 @@ updateClock();
     return id;
   }
 
-  const payload = {
-    url: window.location.href,
-    referrer: document.referrer || 'Прямой заход',
-    visitorId: getVisitorId(),
-    screen: window.screen.width + 'x' + window.screen.height,
-    lang: navigator.language || ''
-  };
+  // [ИЗМЕНЕНО в файле: index.html | анонимный трекер событий 152-ФЗ (без ФИО, телефонов, e-mail, участков и кадастра)]
+  function sendEvent(eventName) {
+    const payload = {
+      event: String(eventName || 'visit'),
+      url: window.location.href.split('?')[0],
+      referrer: document.referrer || 'Прямой заход',
+      visitorId: getVisitorId(),
+      screen: window.screen.width + 'x' + window.screen.height,
+      lang: navigator.language || '',
+      ts: new Date().toISOString()
+    };
+    fetch(ENDPOINT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    }).catch(function () {});
+  }
+  window.trackEd2Event = sendEvent;
+  sendEvent('visit');
 
-  fetch(ENDPOINT_URL, {
-    method: 'POST',
-    mode: 'no-cors',
-    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-    body: JSON.stringify(payload)
-  }).catch(function () {});
+  // Автоотслеживание переходов в Яндекс Формы, отметки отправки и перехода к боту MAX
+  document.addEventListener('click', function (e) {
+    const a = e.target.closest('a[href], [data-mark-id]');
+    if (!a) return;
+    if (a.dataset && a.dataset.markId !== undefined) {
+      sendEvent('doc_mark_sent');
+      return;
+    }
+    const href = String(a.getAttribute('href') || '');
+    if (href.indexOf('6afe02459029026f2ec3f73f') !== -1) sendEvent('open_water_form');
+    else if (href.indexOf('6aff10e0b9e5ca834449b9b3') !== -1) sendEvent('open_appeal_form');
+    else if (href.indexOf('6aff18eb28697b4ecb544905') !== -1) sendEvent('open_sign_form');
+    else if (href.indexOf('id7751167800_1_bot') !== -1) sendEvent('open_max_bot');
+  });
 })();
 </script>
 <!-- Кнопка обратной связи в MAX -->
