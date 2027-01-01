@@ -1863,7 +1863,9 @@
   "addr_full": "пер. 2-й Дунайский, 25/1",
   "area": "440",
   "owners": 1,
-  "email_hashes": [],
+  "email_hashes": [
+   "55750e697e168579947776c36b7e4aa6974fb5a22b5672cc9c0c4526bff9d873"
+  ],
   "phone_hashes": []
  },
  {
@@ -3695,16 +3697,14 @@
   "house_cadastres": [
    "77:22:0020229:3066"
   ],
-  "addr_short": "пер. 4-й Дунайский, 5/1,16",
-  "addr_full": "пер. 4-й Дунайский, 5/1,16",
+  "addr_short": "пер. 4-й Дунайский, 5/1",
+  "addr_full": "пер. 4-й Дунайский, 5/1",
   "area": "512",
-  "owners": 3,
+  "owners": 2,
   "email_hashes": [
-   "fc904e8d87fac8f8f7417c840f7874ad8cfe81c1de85aaf7f54de139a82a5635",
    "01f54c38fb29e63cf6283454e6889b2034a4a259fb084bd0b0d28200b837d72d"
   ],
   "phone_hashes": [
-   "6fcf33d9621bab38e87ae3eb3b1e13bc091213a2fe2bb1a99f0222c7fd16ef5a",
    "89e2d21474c40feb898f858b940a2d42cf40a2891f949db96d6ca4f262d6d87e"
   ]
  },
@@ -6947,13 +6947,12 @@
   "lot": "207/30",
   "cadastre": "77:22:0020229:1573",
   "house_cadastres": [],
-  "addr_short": "улица Моравская, 22/2",
-  "addr_full": "улица Моравская, 22/2",
+  "addr_short": "ул. Моравская, 22/2",
+  "addr_full": "ул. Моравская, 22/2",
   "area": "191",
-  "owners": 2,
+  "owners": 1,
   "email_hashes": [
-   "c1d431b2e2cbc8256d01682015ba3b870c175ccbd7559ef21e1cccca0b6d69dd",
-   "97293d6bb0c2cb04db9559e9301c325fecdc62cc8890dc5f13372bda9494fb74"
+   "c1d431b2e2cbc8256d01682015ba3b870c175ccbd7559ef21e1cccca0b6d69dd"
   ],
   "phone_hashes": [
    "9003b488fc13e5da6f3a6a97a8f61d3ea1722bc4433b27876b985a5266abb07d"
